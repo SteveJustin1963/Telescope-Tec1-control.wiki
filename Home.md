@@ -30,4 +30,8 @@ TEC-1 Forth code and planetarium software (Stellarium) controled telescope.
 
 # References
 
+https://www.hackster.io/neil-pollard/sky-finder-a-lego-alexa-gadget-to-discover-the-night-sky-879e46
+
+
+
 # Iterate, new hypotheses or predictions
