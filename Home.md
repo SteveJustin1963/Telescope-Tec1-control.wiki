@@ -1,20 +1,23 @@
 Welcome to the tec-SCOPE wiki!
 
-# Abstract
+## Abstract
+Forth, Chuck Moore, Peter Forth, Z80, Telescope-Control
 
-# Introduction 
+
+## Introduction 
 TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
 (12.5 inch Newtown reflector ) via IO Board, tecAPUS, rotary encoders, stepper motors and gears to find or classify a star observation. Forth control of mounted camera for compositing, automation, tracking and remote work.
 
-# Observe and Question 
+## Observe and Question 
+"The Forth programming language was invented by Charles Moore for control of telescopes in observatories using small computers (Moore 1980). Lets prove him right in 2020..."Firth of Forth Z80 controlling telescopes"
 
-# Theory - Testable
+## Theory - Testable
 
-# Prediction
+## Prediction
 
-# Method 
+## Method 
 1. TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
-2. (12.5 inch Newtown reflector ) 
+2. 12.5 inch Newtown reflector, prefer 16 or 20 inch. 
 3. Parts 
 * IO Board
 * tec-APUS
@@ -59,5 +62,7 @@ https://create.arduino.cc/projecthub/dEskoG/rduinoscope-4d399c
 
 
 # Iterate, new hypotheses or predictions
+Prove using Win32forth and forth2020 code, with unknown i/o board
+
 
 
