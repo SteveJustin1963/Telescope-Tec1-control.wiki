@@ -51,6 +51,12 @@ PF; Your work with astronomy and forth is fantastic ! You can play with my littl
 # References
 https://www.hackster.io/neil-pollard/sky-finder-a-lego-alexa-gadget-to-discover-the-night-sky-879e46
 
+https://www.facebook.com/rDUINOScope/
+
+https://www.facebook.com/profile.php?id=150875201997704&ref=br_rs
+
+https://create.arduino.cc/projecthub/dEskoG/rduinoscope-4d399c
+
 
 # Iterate, new hypotheses or predictions
 
