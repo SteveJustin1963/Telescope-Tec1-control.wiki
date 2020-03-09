@@ -3,10 +3,16 @@ Welcome to the tec-SCOPE wiki!
 ## Abstract
 Forth, Z80, Telescope-Control
 
+## Dedication
+
+Az istenek áldásával
+
+In dedication to my late father, uram, Jusztin Istvan (Stephen Justin) 1932-2000 RIP, and his passage into astronomy back in Kiskunfélegyháza Magyarország (Hungary). He made his own telescope by hand, an 8 inch reflector with his friends. He served his country and flew the MIG-15's and also graduated in mechanical engineering and Tool-making. He emigrated to Australia in 1962 and by 1976 when I was 13 years old, after seeing a TV week advertisement "Make your own telescope! ... Astro Optical, Clarke Lane, Crows Nest, Sydney, NSW, Australia", I convinced my father for us to make a telescope. Three years later we proudly finished a our 12.5 inch reflector telescope.
+
+I also acknowledge "Kiskunfélegyházi Csillagászati Egyesület" with pride.
 
 ## Introduction 
-TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
-(12.5 inch Newtown reflector ) via IO Board, tecAPUS, rotary encoders, stepper motors and gears to find or classify a star observation. Forth control of mounted camera for compositing, automation, tracking and remote work.
+My love of the TEC-1 and Forth code with the new planetarium software called Stellarium, drives me to control my telescope, the 12.5 inch reflector so as to find and explore star observations. Adding photography for compositing will expand the experience as will automation, tracking and remote work.
 
 ## Observe and Question 
 "The Forth programming language was invented by Charles Moore for control of telescopes in observatories using small computers (Moore 1980). Lets prove him right in 2020..."Firth of Forth Z80 controlling telescopes"
@@ -32,17 +38,17 @@ TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
   * tcp/udp socket remote control
 
 
-# Test Journal
+## Test Journal
 
-# Report, figures, tables
+## Report, figures, tables
 
-# Results
+## Results
 
-# Discuss objectively, scientific significance 
+## Discuss objectively, scientific significance 
 
-# Conclusion 
+## Conclusion 
 
-# Acknowledgements
+## Acknowledgements
 Chuck Moore, John Hardy, Peter Forth
 
 https://www.facebook.com/peter.forth.583; I like very much to program in Win32forth. and also other forths too. I also like to help new programmers with questions around win32forth. Any case you need me you can contact me. Please tell me a bit about your interests in Astronomy and Forth !
@@ -52,7 +58,9 @@ SJ HI Peter, thanks for contacting me. I fell in love with Forth 2 months ago, p
 PF; Your work with astronomy and forth is fantastic ! You can play with my little "planetarium" and add features if you wish. I want to make a Celestial Sphere later and project the Stars on it. And probably later steer my Telescope through wifi, with nodemcu esp8266. https://github.com/PeterForth/Planetarium Please, write a bit of your  astronomy interest and Forth interest in the Win32forth group, as a presentation of you ! So the other members will see your activity and interest  and respond and want to be friends too... we have many Astronomers in that group ! they will love to hear from you
 
 
-# References
+## References
+https://www.facebook.com/Kiskunf%C3%A9legyh%C3%A1zi-Csillag%C3%A1szati-Egyes%C3%BClet-124849427661821/
+
 https://www.hackster.io/neil-pollard/sky-finder-a-lego-alexa-gadget-to-discover-the-night-sky-879e46
 
 https://www.facebook.com/rDUINOScope/
@@ -62,7 +70,7 @@ https://www.facebook.com/profile.php?id=150875201997704&ref=br_rs
 https://create.arduino.cc/projecthub/dEskoG/rduinoscope-4d399c
 
 
-# Iterate, new hypotheses or predictions
+## Iterate, new hypotheses or predictions
 Redo using Win32forth and forth2020 code, with unknown i/o board
 
 
