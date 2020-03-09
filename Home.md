@@ -63,7 +63,7 @@ https://create.arduino.cc/projecthub/dEskoG/rduinoscope-4d399c
 
 
 # Iterate, new hypotheses or predictions
-Re- Prove using Win32forth and forth2020 code, with unknown i/o board
+Redo using Win32forth and forth2020 code, with unknown i/o board
 
 
 
