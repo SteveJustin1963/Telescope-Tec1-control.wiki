@@ -12,7 +12,8 @@ In dedication to my late father, uram, Jusztin Istvan (Stephen Justin) 1932-2000
 I also acknowledge "Kiskunfélegyházi Csillagászati Egyesület" with pride.
 
 ## Introduction 
-My love of the TEC-1 and Forth code with the new planetarium software called Stellarium, drives me to control my telescope, the 12.5 inch reflector so as to find and explore star observations. Adding photography for compositing will expand the experience as will automation, tracking and remote work.
+My love of the 1983 TEC-1 and ye old Forth code is time to make old things work again. Now with planetarium software such as Stellarium, I hope to drive and control my old telescope, to find and explore stars again in a new way.
+
 
 ## Observe and Question 
 "The Forth programming language was invented by Charles Moore for control of telescopes in observatories using small computers (Moore 1980). Lets prove him right in 2020..."Firth of Forth Z80 controlling telescopes"
