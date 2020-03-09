@@ -1,4 +1,4 @@
-Welcome to the 16.5-tecSCOPE wiki!
+Welcome to the tec-SCOPE wiki!
 
 # Abstract
 
