@@ -1,7 +1,7 @@
 Welcome to the tec-SCOPE wiki!
 
 ## Abstract
-Forth, Z80, Telescope-Control
+Forth, TEC-1, Z80, Telescope-Control
 
 ## Dedication
 
