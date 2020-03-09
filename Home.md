@@ -8,15 +8,28 @@ TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
 
 # Observe and Question 
 
-# Theory - testable
+# Theory - Testable
 
 # Prediction
 
 # Method 
-TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
-(12.5 inch Newtown reflector ) via IO Board, tecAPUS, rotary encoders, stepper motors and gears to find or classify a star observation. Forth control of mounted camera for compositing, automation, tracking and remote work.
+1. TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
+2. (12.5 inch Newtown reflector ) 
+3. Parts 
+* IO Board
+* tec-APUS
+* Rotary encoders
+* Stepper motors and gears 
+4. Forth control 
+5. Additional, 
+* mounted camera for compositing
+* automation tasks
+  * timer to position 
+  * tracking 
+  * tcp/udp socket remote control
 
-# Test
+
+# Test Journal
 
 # Report, figures, tables
 
