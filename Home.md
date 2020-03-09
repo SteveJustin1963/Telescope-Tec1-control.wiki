@@ -1,7 +1,7 @@
 Welcome to the tec-SCOPE wiki!
 
 ## Abstract
-Forth, Chuck Moore, Peter Forth, Z80, Telescope-Control
+Forth, Z80, Telescope-Control
 
 
 ## Introduction 
@@ -43,6 +43,7 @@ TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
 # Conclusion 
 
 # Acknowledgements
+Chuck Moore, John Hardy, Peter Forth
 
 https://www.facebook.com/peter.forth.583; I like very much to program in Win32forth. and also other forths too. I also like to help new programmers with questions around win32forth. Any case you need me you can contact me. Please tell me a bit about your interests in Astronomy and Forth !
 
@@ -62,7 +63,7 @@ https://create.arduino.cc/projecthub/dEskoG/rduinoscope-4d399c
 
 
 # Iterate, new hypotheses or predictions
-Prove using Win32forth and forth2020 code, with unknown i/o board
+Re- Prove using Win32forth and forth2020 code, with unknown i/o board
 
 
 
