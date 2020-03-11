@@ -12,7 +12,7 @@ In dedication to my late father, uram, Jusztin Istvan (Stephen Justin) 1932-2000
 I also acknowledge "Kiskunfélegyházi Csillagászati Egyesület" with pride.
 
 ## Introduction 
-My love of the 1983 TEC-1 and ye old Forth code is time to make old things work again. Now with planetarium software such as Stellarium, I hope to drive and control my old telescope, to find and explore stars again in a new way.
+My love of the 1983 TEC-1 and ye old Forth code its time to make old things work again. Now with planetarium software such as Stellarium, I hope to drive and control my old telescope, to find and explore stars again in a new way.
 
 
 ## Observe and Question 
