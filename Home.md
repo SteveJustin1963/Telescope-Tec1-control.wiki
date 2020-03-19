@@ -70,6 +70,8 @@ https://www.facebook.com/profile.php?id=150875201997704&ref=br_rs
 
 https://create.arduino.cc/projecthub/dEskoG/rduinoscope-4d399c
 
+https://github.com/ForthWin/Forth2020UsersGroup/blob/master/ASTROLAB.F?fbclid=IwAR1WDOtVrYgl-IU7aDVg-y2659sf4HU1BfC0qWDlf0LNyo6Y_k4kRzJZ4yA
+
 
 ## Iterate, new hypotheses or predictions
 Redo using Win32Forth and Forth2020 code, with i/o board
