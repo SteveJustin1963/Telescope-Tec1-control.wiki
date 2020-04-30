@@ -25,18 +25,17 @@ A TEC-1 under Forth control can drive a small telescope and simultaneously inter
 1. Its will work but will not be easy.
 
 ## Method 
-2. Test with small cardboard mock up, then my 12.5" Newtonian reflector, later a 16 or 20 inch. 
+2. Test with small cardboard mock up, next my 12.5" Newtonian reflector, next a big DIY via club participation.
 3. Parts 
 * IO, https://github.com/SteveJustin1963/tec-IO
-* Serial, https://github.com/SteveJustin1963/tec-APUS
+* Serial and APU, https://github.com/SteveJustin1963/tec-APUS
 * Rotary encoders, addon or inside motor
 * Gears, telescope shafts, and maybe in motors to increase torque
 * Stepper motors, https://github.com/SteveJustin1963/tec-Stepper-Motor-Control
 4. Forth control
 * ASM routines
-* forth routines
+* Forth routines
 * Stellarium routines
-* high level menus 
 5. Additional 
 * mounted camera for photo compositing
 * automation 
