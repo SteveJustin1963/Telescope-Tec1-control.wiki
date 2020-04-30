@@ -26,10 +26,11 @@ My love of the 1983 TEC-1 and ye old Forth code its time to make old things work
 1. TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
 2. 12.5 inch Newtown reflector, prefer 16 or 20 inch. 
 3. Parts 
-* IO Board
+* IO Board, 
 * tec-APUS
 * Rotary encoders
-* Stepper motors and gears 
+* Gears, large to drive telescope shafts
+* Stepper motors (with/without gears built in), https://github.com/SteveJustin1963/tec-Stepper-Motor-Control
 4. Forth control 
 5. Additional, 
 * mounted camera for compositing
