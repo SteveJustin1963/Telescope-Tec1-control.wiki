@@ -16,25 +16,30 @@ My love of the 1983 TEC-1 and ye old Forth code its time to make old things work
 
 
 ## Observe and Question 
-"The Forth programming language was invented by Charles Moore for control of telescopes in observatories using small computers (Moore 1980). Lets prove him right in 2020..."Firth of Forth Z80 controlling telescopes"
+"The Forth programming language was invented by Charles Moore for control of telescopes in observatories using small computers (Moore 1980). Let's prove him right ...using Firth of Forth on the TEC-1 Z80 controlling a DIY telescope.
 
 ## Theory - Testable
+A TEC-1 under Forth control can drive a small telescope and simultaneously interface with planetarium software such as Stellarium. 
 
 ## Prediction
+1. Its will work but will not be easy.
 
 ## Method 
-1. TEC-1 Forth code and planetarium software (Stellarium) controlled telescope.
-2. 12.5 inch Newtown reflector, prefer 16 or 20 inch. 
+2. Test with small cardboard mock up, then my 12.5" Newtonian reflector, later a 16 or 20 inch. 
 3. Parts 
-* IO Board, 
-* tec-APUS
-* Rotary encoders
-* Gears, large to drive telescope shafts
-* Stepper motors (with/without gears built in), https://github.com/SteveJustin1963/tec-Stepper-Motor-Control
-4. Forth control 
-5. Additional, 
-* mounted camera for compositing
-* automation tasks
+* IO, https://github.com/SteveJustin1963/tec-IO
+* Serial, https://github.com/SteveJustin1963/tec-APUS
+* Rotary encoders, addon or inside motor
+* Gears, telescope shafts, and maybe in motors to increase torque
+* Stepper motors, https://github.com/SteveJustin1963/tec-Stepper-Motor-Control
+4. Forth control
+* ASM routines
+* forth routines
+* Stellarium routines
+* high level menus 
+5. Additional 
+* mounted camera for photo compositing
+* automation 
   * timer to position 
   * tracking 
   * tcp/udp socket remote control
@@ -51,7 +56,9 @@ My love of the 1983 TEC-1 and ye old Forth code its time to make old things work
 ## Conclusion 
 
 ## Acknowledgements
-Chuck Moore, John Hardy, Peter Forth
+* Chuck Moore
+* John Hardy, Ken Stone
+* Peter Forth
 
 https://www.facebook.com/peter.forth.583; I like very much to program in Win32forth. and also other forths too. I also like to help new programmers with questions around win32forth. Any case you need me you can contact me. Please tell me a bit about your interests in Astronomy and Forth !
 
