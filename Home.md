@@ -1,5 +1,3 @@
-Welcome to the tec-SCOPE wiki!
-
-## Journal
+tec-SCOPE Journal
 
 
