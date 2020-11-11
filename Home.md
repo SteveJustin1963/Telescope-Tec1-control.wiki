@@ -1,3 +1,3 @@
-tec-SCOPE Journal
+## Journal
 
 
