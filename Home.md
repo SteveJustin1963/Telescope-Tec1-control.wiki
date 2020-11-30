@@ -74,7 +74,7 @@ http://stellarium.org/
 
 https://www.hackster.io/neil-pollard/sky-finder-a-lego-alexa-gadget-to-discover-the-night-sky-879e46
 
-https://www.facebook.com/rDUINOScope/
+
 
 https://www.facebook.com/profile.php?id=150875201997704&ref=br_rs
 
@@ -85,7 +85,7 @@ https://github.com/ForthWin/Forth2020UsersGroup/blob/master/ASTROLAB.F?fbclid=Iw
 
 ## Iterate, new hypotheses or predictions
 Redo using a small moden PLC with forth 
-
+https://www.facebook.com/rDUINOScope/
 
 
 
