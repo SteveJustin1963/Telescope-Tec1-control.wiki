@@ -64,6 +64,9 @@ A TEC-1 under Forth control can drive a small telescope and simultaneously inter
 PF; Your work with astronomy and forth is fantastic ! You can play with my little "planetarium" and add features if you wish. I want to make a Celestial Sphere later and project the Stars on it. And probably later steer my Telescope through wifi, with nodemcu esp8266. https://github.com/PeterForth/Planetarium Please, write a bit of your  astronomy interest and Forth interest in the Win32forth group, as a presentation of you ! So the other members will see your activity and interest  and respond and want to be friends too... we have many Astronomers in that group ! they will love to hear from you  https://www.facebook.com/peter.forth.583; I like very much to program in Win32forth. and also other forths too. I also like to help new programmers with questions around win32forth. Any case you need me you can contact me. Please tell me a bit about your interests in Astronomy and Forth !
 
 ## References
+
+https://joecreager.com/control-an-h-bridge-with-forth/
+
 https://www.facebook.com/groups/623556744820045
 
 https://www.facebook.com/groups/2225595150855239
