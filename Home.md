@@ -31,7 +31,7 @@ A TEC-1 under Forth control can drive a small telescope and simultaneously inter
 "It will work but will not be easy".   
 
 ## Method 
-1. run Firth on the TEC-1
+1. run Firth on the TEC-1 https://github.com/SteveJustin1963/tec-FORTH
 2. write forth control code add ASM code
   * timer
   * position send / find; and to Stellarium
