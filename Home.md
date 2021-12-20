@@ -19,6 +19,7 @@ In dedication to my late father, uram, Jusztin Istvan (Stephen Justin) 1932-2000
 - https://create.arduino.cc/projecthub/dEskoG/rduinoscope-4d399c
 - https://github.com/ForthWin/Forth2020UsersGroup/blob/master/ASTROLAB.F?fbclid=IwAR1WDOtVrYgl-IU7aDVg-y2659sf4HU1BfC0qWDlf0LNyo6Y_k4kRzJZ4yA
 - https://makezine.com/projects/build-a-backyard-dobsonian-telescope/
+- https://www.celestron.com/pages/celestron-pwi-telescope-control-software
 
 ## Journal
 
