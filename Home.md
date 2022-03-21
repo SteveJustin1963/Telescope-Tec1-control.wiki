@@ -1,10 +1,12 @@
+cj = Craig Jones
+
 sj
 - hi am considering adding a second bitbang port on mint
 - will be for the telescope project tec-scope. need some advice. 
 - two rotary encodes feed four data ports which mint will convert to x and y then turn this into x200 async asci codes like gcode in printers 
 - to tell stellerium where the telescope is pointing.
 
-CJ
+cj
 - OK, so you have serial streams of x and y data coming into the TEC? 
 - I wouldn't use another bitbang, I'd use 2 x 6850's with interrupts.
 - I have done the circular buffered serial interrupt code for the 6850, no big deal to have two instances. 
