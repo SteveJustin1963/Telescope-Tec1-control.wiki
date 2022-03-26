@@ -10,9 +10,11 @@ Peter Forth
 - Please tell me a bit of your interests in Astronomy and Forth !
 - your work with astronomy and forth is fantastic! 
 - you can play with my little "planetarium" and add features if you wish. 
-- I want to make a Celestial Sphere later and project the Stars on it. And probably later steer my Telescope through wifi, with nodemcu esp8266.
+- I want to make a Celestial Sphere later and project the Stars on it. And probably later steer my Telescope through wifi, 
+with nodemcu esp8266.
 - https://github.com/PeterForth/Planetarium
-- Please, write a bit of your astronomy interest and Forth interest in the Win32forth group, as a presentation of you! So the other members will see your activity and interest and respond and want to be friends too... we have many Astronomers in that group!
+- Please, write a bit of your astronomy interest and Forth interest in the Win32forth group, as a presentation of you! 
+So the other members will see your activity and interest and respond and want to be friends too... we have many Astronomers in that group!
 - Michel has an astronomy project on ForthWin also. 
 - Iruata souza is astrophysicist 
 - Roland Herrera is also hobby astronomer, 
@@ -35,7 +37,8 @@ Craig Jones
 sj
 - hi am considering adding a second bitbang port on mint
 - will be for the telescope project tec-scope. need some advice. 
-- two rotary encodes feed four data ports which mint will convert to x and y then turn this into x200 async asci codes like gcode in printers 
+- two rotary encodes feed four data ports which mint will convert to x and y then turn 
+this into x200 async asci codes like gcode in printers 
 - to tell stellerium where the telescope is pointing.
 
 cj
@@ -104,7 +107,8 @@ Estimated delivery Mon 2 May - Fri 17 Jun
 - Maximum mechanical speed: 5000 R / min
 - Response frequency: 0-20KHz
 - Cable length: 1.5 meter
-- Notice:AB 2phase output must not be directly connected with VCC, otherwise, will burn the output triode, because different batches, and may not have the terminal
+- Notice:AB 2phase output must not be directly connected with VCC, otherwise, will burn the output triode, 
+because different batches, and may not have the terminal
    
 ### connection:
 
@@ -112,7 +116,8 @@ Estimated delivery Mon 2 May - Fri 17 Jun
 ### Application:
 - Is used to measure the rotational speed, Angle and acceleration of the object and the length measurement
 Suitable for intelligent control of various displacement measurement, 
-- automatic fixed-length leather automatic guillotine machines, steel cut length control, civil measured height human scale, Students racing robots
+- automatic fixed-length leather automatic guillotine machines, steel cut length control, civil measured 
+height human scale, Students racing robots
 
 
 ### Package included:
