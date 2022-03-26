@@ -53,7 +53,7 @@ cj
 
 
 ### ordered encoder
-`
+```
 ORDER DATE
 23 Mar, 2022
 ORDER NUMBER
@@ -77,7 +77,7 @@ Feedback needed
 Feedback received
 ITEM PRICE:
 AU $42.36
-
+```
 
 ## Encoder spec
 ![](https://github.com/SteveJustin1963/tec-SCOPE/blob/master/pics/3-23-2.png)
