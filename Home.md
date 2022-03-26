@@ -10,16 +10,20 @@ Peter Forth
 - Please tell me a bit of your interests in Astronomy and Forth !
 - your work with astronomy and forth is fantastic! 
 - you can play with my little "planetarium" and add features if you wish. 
-- I want to make a Celestial Sphere later and project the Stars on it. And probably later steer my Telescope through wifi, 
+- I want to make a Celestial Sphere later and project the Stars on it. And probably later steer my 
+Telescope through wifi, 
 with nodemcu esp8266.
 - https://github.com/PeterForth/Planetarium
-- Please, write a bit of your astronomy interest and Forth interest in the Win32forth group, as a presentation of you! 
-So the other members will see your activity and interest and respond and want to be friends too... we have many Astronomers in that group!
+- Please, write a bit of your astronomy interest and Forth interest in the Win32forth group, as a 
+presentation of you! 
+So the other members will see your activity and interest and respond and want to be friends too... 
+we have many Astronomers in that group!
 - Michel has an astronomy project on ForthWin also. 
 - Iruata souza is astrophysicist 
 - Roland Herrera is also hobby astronomer, 
 - so we have lots of people interested, in astronomy graphs. 
-- Write anything on the group inviting them to make a project together or telling the rest you are a star lover too. 
+- Write anything on the group inviting them to make a project together or telling the rest you 
+are a star lover too. 
 - I can imagine this will start up a nice interchange , and friendship !
 - Michel Jean the professor from Canada started an own Stellarium (little) on ForthWin... 
 - do not know how far he went. Of course we have Stellarium which is marvelous. 
@@ -49,9 +53,11 @@ cj
 - Then is it 3 serial ports?
 
 sj
-- the x and are not serial streams sorry, they a two pairs of phase shifted dc pulses. 600 pulse pairs per revolution. 
+- the x and are not serial streams sorry, they a two pairs of phase shifted dc pulses. 
+600 pulse pairs per revolution. 
 - this will be geared to a larger disk on the shaft of the telescope. 
-- as the telescope is moved the out of phase pulse pair from x is fed to 2 ports and y pulse pair is fed to the next 2 ports. 
+- as the telescope is moved the out of phase pulse pair from x is fed to 2 ports and y pulse pair is fed to 
+the next 2 ports. 
 - this info is maths converted in mint to astronomy conordiants then into ascii codes 
 - that are up loaded via a second com port to a laptop running a serial plug in for free stellerium 
 - which then moves the cross hairs on the star map. 
@@ -103,7 +109,8 @@ Estimated delivery Mon 2 May - Fri 17 Jun
 - Power source: DC5-24V
 - Shaft: 6*13mm/0.23*0.51"
 - Size: 38*35.5mm/1.49*1.39"
-- Output :AB 2phase output rectangular orthogonal pulse circuit, the output for the NPN open collector output type
+- Output :AB 2phase output rectangular orthogonal pulse circuit, the output for the NPN open 
+collector output type
 - Maximum mechanical speed: 5000 R / min
 - Response frequency: 0-20KHz
 - Cable length: 1.5 meter
