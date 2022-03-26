@@ -7,24 +7,23 @@ Az Istenek áldásával and in dedication to my late father, uram Jusztin Istvan
 feb2019
 ```
 Peter Forth
-Please tell me a bit of your interests in Astronomy and Forth !
-
-your work with astronomy and forth is fantastic !
-Peter
-you can play with my little "planetarium" and add features if you whish
-Peter
-I want to make a Celestial Sphere later and project the Stars on it. And probably later steer my Telescope through wifi, with nodemcu esp8266.
-Peter
-https://github.com/PeterForth/Planetarium
-Peter
-Please, write a bit of your  astronomy interest and Forth interest in the Win32forth group, as a presentation of you !
-Peter
-So the other members will see your activity and interest and respond and want to be friends too... we have many Astronomers in that group !
-
-Michel has an astronomy project on ForthWin also. Iruata souza is astrophysicist and Roland Herrera is also hobby astronomer, so we have lots of people interested, in astronomy graphs. Write anything on the group inviting them to make a project together or telling the rest you are a star lover too. I can imagine this will start up a nice interchange , and friendship !
-
-Michel Jean the professor from Canada started an own Stellarium (little) on ForthWin... do not know how far he went. Of course we have Stellarium which is marvelous. But then you tell me what else we would need for this project advance. I have Arduino Mega2560 , I use them to controll a Mearm Robot and other things, I think it can be easy to control a stepper motor drive for 2axis for the telescope mount.
-
+- Please tell me a bit of your interests in Astronomy and Forth !
+- your work with astronomy and forth is fantastic! 
+- you can play with my little "planetarium" and add features if you wish. 
+- I want to make a Celestial Sphere later and project the Stars on it. And probably later steer my Telescope through wifi, with nodemcu esp8266.
+- https://github.com/PeterForth/Planetarium
+- Please, write a bit of your astronomy interest and Forth interest in the Win32forth group, as a presentation of you! So the other members will see your activity and interest and respond and want to be friends too... we have many Astronomers in that group!
+- Michel has an astronomy project on ForthWin also. 
+- Iruata souza is astrophysicist 
+- Roland Herrera is also hobby astronomer, 
+- so we have lots of people interested, in astronomy graphs. 
+- Write anything on the group inviting them to make a project together or telling the rest you are a star lover too. 
+- I can imagine this will start up a nice interchange , and friendship !
+- Michel Jean the professor from Canada started an own Stellarium (little) on ForthWin... 
+- do not know how far he went. Of course we have Stellarium which is marvelous. 
+- But then you tell me what else we would need for this project advance. 
+- I have Arduino Mega2560, I use them to controll a Mearm Robot and other things, 
+- I think it can be easy to control a stepper motor drive for 2axis for the telescope mount.
 
 
 ```
