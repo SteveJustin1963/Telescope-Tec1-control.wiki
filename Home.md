@@ -50,23 +50,11 @@ cj
 - I will leave the implementation in MINT to John.
 - Obviously MINT will need to become bigger if it has to handle APU and serial buffered comms!
 
-sj
-- cant get bigger must fit in 2k. haha!!! 🤪
-- i know its hard. but John is a genius
 
-cj
-- i know its hard. Johns a genius
-- And very determined to get it to fit in 2k!
-
-sj
-- well then theres two camps. tec-1d and southern cross for ram size
-- so much to do. am so glad ur helping.
-
-cj
-- thumbs up
 
 ### ordered encoder
-RDER DATE
+`
+ORDER DATE
 23 Mar, 2022
 ORDER NUMBER
 12-08416-96632
