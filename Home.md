@@ -62,21 +62,10 @@ SOLD BY
 eoxxwdit-3username, click for member's profile
 ORDER TOTAL
 AU $46.60
-Leave Feedback100/200/360/400/500/600P/R Photoelectric Incremental Rotary Encoder 5V-24V.eo
-100/200/360/400/500/600P/R Photoelectric Incremental Rotary Encoder 5V-24V.eo
-100/200/360/400/500/600P/R Photoelectric Incremental Rotary Encoder 5V-24V.eo
-(324848724842)
 Size: 600p/r
 Quantity: 2
 Estimated delivery Mon 2 May - Fri 17 Jun
- 
-This item has been sent.
-Paid on 25 Mar 2022
-Posted on 23/03/22
-Feedback needed
-Feedback received
-ITEM PRICE:
-AU $42.36
+
 ```
 
 ## Encoder spec
