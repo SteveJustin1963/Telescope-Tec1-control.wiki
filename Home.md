@@ -57,7 +57,9 @@ Az Istenek áldásával and in dedication to my late father, uram Jusztin Istvan
 - https://www.google.com.au/sky/
 - https://edu.kde.org/kstars/
 - https://www.indilib.org/
-- 
+
+- https://www.tiesncuffs.com.au/pages/custom-embroidered-patches?gclid=Cj0KCQjw-daUBhCIARIsALbkjSZYO9V_ij_ypJlVEb1Inib6CAAIR20-39V1JrN4Nm-13fe0FwE5aqgaAheQEALw_wcB
+
 - https://github.com/SteveJustin1963/tec-Stepper-Motor-Control
 - https://www.facebook.com/rDUINOScope/
 - https://github.com/PeterForth/Planetarium 
