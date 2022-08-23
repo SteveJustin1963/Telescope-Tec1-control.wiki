@@ -77,6 +77,9 @@ Az Istenek áldásával and in dedication to my late father, uram Jusztin Istvan
 - https://www.celestron.com/pages/celestron-pwi-telescope-control-software
 - https://www.astronomywa.net.au/different-types-of-telescope-mounts.html
 - https://onstep.groups.io/g/main/wiki/4414
+- https://www.ngc7000.com/telescope-motorization.htm
+- https://www.ngc7000.com/docu-skypikit/EN/EN_200226_DobsonPushtoBoard.pdf
+
 
 
 
