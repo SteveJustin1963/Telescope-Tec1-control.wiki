@@ -80,6 +80,8 @@ Az Istenek áldásával and in dedication to my late father, uram Jusztin Istvan
 - https://www.ngc7000.com/telescope-motorization.htm
 - https://www.ngc7000.com/docu-skypikit/EN/EN_200226_DobsonPushtoBoard.pdf
 
+encoder counter chip
+- https://www.usdigital.com/products/accessories/interfaces/ics/
 
 
 
