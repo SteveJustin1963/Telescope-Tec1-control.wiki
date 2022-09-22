@@ -41,16 +41,6 @@ the next 2 ports. this info is maths converted in mint to astronomy conordiants 
 - 
 
 
-### Iterate
-- from a map location slew scope to that position, issues x.200 commands that tec1 turns into x an y and then into motor control
-- track a position in motion. compensate for earths rotation. satellite tracking different problem
-- joystick slew scope to new positions 
-- remote control over modem, using defined protocols, TCS - Telescope Control System
-- camera mount + camera
-- photo compositing on pc
-- MINT code with and without APU help
-- 7 Congruent Circles In A Regular Hexagon, use microwave oven glass.
-![circle-32_42926_lg](https://user-images.githubusercontent.com/58069246/191688868-d8030041-259c-4365-8445-d773df714613.gif)
 
 ### poor mans encoder and motor drive in one, 
 - with a two motions mount, altitude (vertical) and azimuth (horizontal)
@@ -64,6 +54,21 @@ the next 2 ports. this info is maths converted in mint to astronomy conordiants 
 - with Equatorial mounts and properly aligned can be aimed at a celestial object and guided manually or one control/motor.
 
 ![](https://github.com/SteveJustin1963/tec-SCOPE/blob/master/pics/shaft-cont-1.png)
+
+
+
+
+### Iterate
+- from a map location slew scope to that position, issues x.200 commands that tec1 turns into x an y and then into motor control
+- track a position in motion. compensate for earths rotation. satellite tracking different problem
+- joystick slew scope to new positions 
+- remote control over modem, using defined protocols, TCS - Telescope Control System
+- camera mount + camera
+- photo compositing on pc
+- MINT code with and without APU help
+- 7 Congruent Circles In A Regular Hexagon, use microwave oven glass.
+![circle-32_42926_lg](https://user-images.githubusercontent.com/58069246/191688868-d8030041-259c-4365-8445-d773df714613.gif)
+
 
 ### References
 - https://www.google.com.au/sky/
