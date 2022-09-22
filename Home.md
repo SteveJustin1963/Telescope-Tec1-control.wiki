@@ -37,6 +37,8 @@
 - camera mount + camera
 - photo compositing on pc
 - MINT code with and without APU help
+- 7 Congruent Circles In A Regular Hexagon, use microwave oven glass.
+![circle-32_42926_lg](https://user-images.githubusercontent.com/58069246/191688868-d8030041-259c-4365-8445-d773df714613.gif)
 
 ### poor mans encoder and motor drive in one, 
 - with a two motions mount, altitude (vertical) and azimuth (horizontal)
