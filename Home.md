@@ -74,9 +74,7 @@ the next 2 ports. this info is maths converted in mint to astronomy conordiants 
 - https://www.google.com.au/sky/
 - https://edu.kde.org/kstars/
 - https://www.indilib.org/
-
 - https://www.tiesncuffs.com.au/pages/custom-embroidered-patches?gclid=Cj0KCQjw-daUBhCIARIsALbkjSZYO9V_ij_ypJlVEb1Inib6CAAIR20-39V1JrN4Nm-13fe0FwE5aqgaAheQEALw_wcB
-
 - https://github.com/SteveJustin1963/tec-Stepper-Motor-Control
 - https://www.facebook.com/rDUINOScope/
 - https://github.com/PeterForth/Planetarium 
@@ -97,7 +95,7 @@ the next 2 ports. this info is maths converted in mint to astronomy conordiants 
 - https://www.ngc7000.com/telescope-motorization.htm
 - https://www.ngc7000.com/docu-skypikit/EN/EN_200226_DobsonPushtoBoard.pdf
 
-encoder counter chip
+### encoder counter chip
 - https://www.usdigital.com/products/accessories/interfaces/ics/
 
 
