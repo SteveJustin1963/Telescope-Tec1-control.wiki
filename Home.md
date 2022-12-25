@@ -27,6 +27,9 @@ It is not clear what I mean by the "?" symbol reading a serial port or how to im
 I always intended to add buffered serial interrupts to the MINT code, and the first version was designed to run on a basic TEC-1 system with 2k of memory. I have completed the buffered serial interrupt code, but it has not yet been incorporated into the MINT code. It may be necessary to increase the size of the MINT code to handle both the APU and serial buffered communications. I will leave the implementation of these features to John.
 
 ## 1.2.2019 
-chat Peter Forth re planetarium s/w https://github.com/PeterForth/Planetarium and nodemcu esp8266. Win32forth group, members Astronomers; Michel has an astronomy project on ForthWin also. Iruata souza is astrophysicist . Roland Herrera is also hobby astronomer, so we have lots of people interested, in astronomy graphs. 
-Michel Jean the professor from Canada started an own Stellarium on ForthWin. I have Arduino Mega2560, I use them to controll a Mearm Robot and other things, I think it can be easy to control a stepper motor drive for 2axis for the telescope mount.
+chat Peter Forth:
+I am interested in using the Planetarium software and the NodeMCU ESP8266 for an astronomy project. I am a member of the Win32forth group, which includes astronomers such as Michel, Iruata Souza, and Roland Herrera. Michel Jean, a professor from Canada, has started his own version of Stellarium on ForthWin.
 
+I own an Arduino Mega2560, which I have used to control a Mearm robot and other projects. I believe it would be easy to use this device to control a stepper motor drive for a 2-axis telescope mount.
+
+There are many people in the group who are interested in astronomy and creating graphs related to celestial objects. I am excited to work on this project and learn more about astronomy and the use of technology in this field.
