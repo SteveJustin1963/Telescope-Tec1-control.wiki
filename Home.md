@@ -9,6 +9,8 @@ Last week, I purchased an old DIY 8-inch reflector telescope for a project I am 
 
 This will be the first test for my astronomy project and I am excited to explore the celestial objects that can be viewed through it. I am looking forward to learning more about telescopes and the technology used to observe the night sky. I hope to use the skills I gain from this project to further my understanding of astronomy and share my knowledge with others in the field.
 
+spec 8 inch mirror is 200mm, focal length is 1m therefor its 1000/200=5 or F5
+
 ## 22.9.22 
 I am currently investigating different methods for counting rotary encoder movement, including the use of a counter with a flip-flop circuit. I am considering the pros and cons of using interrupts versus other methods, and also exploring the potential use of DC motors versus stepper motors.
 
