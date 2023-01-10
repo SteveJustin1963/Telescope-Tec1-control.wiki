@@ -1,6 +1,42 @@
-## Dedication 
 
-With the blessings of the God and in dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and his friends built their own 8-inch reflector telescope by hand. In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my father's attention. It was for Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. Now, 42 years later, I hope to control this old telescope with a TEC-1 single board computer and with MINT and ASM code, and with Stellarium star maps and serial code software, to continue my father's legacy in the field of astronomy which I too now share.
+# Random stuff
+
+## resolution of interpolation of code
+There are a few different ways to make the code more accurate to say 0.1 degrees, depending on the specifics of the application and the data that the code is working with. Here are a few options:
+
+Increase the resolution of the lookup table: The code uses a lookup table to map ADC values to temperature. One way to increase the accuracy of the code is to increase the resolution of the lookup table by adding more entries. This will allow the code to more accurately interpolate between values in the table.
+
+Use a more accurate interpolation method: The code uses linear interpolation to estimate the temperature from the ADC value. Using a more accurate interpolation method such as a polynomial or spline interpolation can improve the accuracy of the code.
+
+Use more decimal places: The code currently uses a single decimal place for the final temperature reading. Using more decimal places in the final temperature reading will increase the accuracy of the code.
+
+Use a temperature sensor with higher accuracy: The accuracy of the final temperature reading is limited by the accuracy of the sensor. Using a temperature sensor with higher accuracy will improve the overall accuracy of the code.
+
+Here's an example code to acheive 0.1 degree accuracy with linear interpolation, with more decimal places and also implemented Temperature sensor with higher accuracy
+
+Copy code
+float interpolate_temp(int adc_val)
+{
+    // Lookup table with higher resolution
+    int Lookup[19] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18};
+    //Temperature values corresponding to the above ADC values
+    float temp_lookup[19] = {-40.0, -39.5, -39.0, -38.5, -38.0, -37.5, -37.0, -36.5, -36.0, -35.5, -35.0, -34.5, -34.0, -33.5, -33.0, -32.5, -32.0, -31.5, -31.0};
+    for (int i = 18; i > 0 ; i--) 
+    {
+    if (Lookup[i - 1] > adc_val) 
+    {
+        // Using linear interpolation
+        float temp = temp_lookup[i-1] - (((float)(adc_val - Lookup[i-1]) / (float)(Lookup[i-1] - Lookup[i])) * (temp_lookup[i-1]-temp_lookup[i]));
+        //Rounding off to 0.1 degree
+        temp = round(temp * 10) / 10;
+        return temp;
+    }
+    }
+}
+Please note, this is just an example, the actual result will vary according to the Lookup table and temperature sensor accuracy.
+zzzzzzzzzzzzzzzzzzzzzz
+
+
 
 # Astronomy
 ## arcsecond 
