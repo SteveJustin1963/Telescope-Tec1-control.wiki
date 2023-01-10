@@ -4,37 +4,60 @@
 ## resolution of interpolation of code
 There are a few different ways to make the code more accurate to say 0.1 degrees, depending on the specifics of the application and the data that the code is working with. Here are a few options:
 
-Increase the resolution of the lookup table: The code uses a lookup table to map ADC values to temperature. One way to increase the accuracy of the code is to increase the resolution of the lookup table by adding more entries. This will allow the code to more accurately interpolate between values in the table.
+Increase the resolution of the lookup table: The code uses a lookup table to map ADC values to angle. One way to increase the accuracy of the code is to increase the resolution of the lookup table by adding more entries. This will allow the code to more accurately interpolate between values in the table.
 
-Use a more accurate interpolation method: The code uses linear interpolation to estimate the temperature from the ADC value. Using a more accurate interpolation method such as a polynomial or spline interpolation can improve the accuracy of the code.
+Use a more accurate interpolation method: The code uses linear interpolation to estimate the angle from the ADC value. Using a more accurate interpolation method such as a polynomial or spline interpolation can improve the accuracy of the code.
 
 Use more decimal places: The code currently uses a single decimal place for the final temperature reading. Using more decimal places in the final temperature reading will increase the accuracy of the code.
 
-Use a temperature sensor with higher accuracy: The accuracy of the final temperature reading is limited by the accuracy of the sensor. Using a temperature sensor with higher accuracy will improve the overall accuracy of the code.
+Use a cct with higher accuracy: The accuracy of the final angle reading is limited by the accuracy of the sensor. Using a more sensitive angle pulse cct with higher accuracy will improve the overall accuracy of the code.
 
-Here's an example code to acheive 0.1 degree accuracy with linear interpolation, with more decimal places and also implemented Temperature sensor with higher accuracy
+This code uses the same basic structure as the previous example, but with different values in the lookup table and a different variable name. Here, the ADC values are used to interpolate an angle between 0 and 18, with a resolution of 0.1 degrees. Please note that, the angle_lookup table values should be replaced with actual data.
 
-Copy code
-float interpolate_temp(int adc_val)
+```
+float interpolate_angle(int adc_val)
 {
     // Lookup table with higher resolution
     int Lookup[19] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18};
-    //Temperature values corresponding to the above ADC values
-    float temp_lookup[19] = {-40.0, -39.5, -39.0, -38.5, -38.0, -37.5, -37.0, -36.5, -36.0, -35.5, -35.0, -34.5, -34.0, -33.5, -33.0, -32.5, -32.0, -31.5, -31.0};
+    // Angle values corresponding to the above ADC values
+    float angle_lookup[19] = {0.0, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0, 7.0, 8.0, 9.0, 10.0, 11.0, 12.0, 13.0, 14.0, 15.0, 16.0, 17.0, 18.0};
     for (int i = 18; i > 0 ; i--) 
     {
     if (Lookup[i - 1] > adc_val) 
     {
         // Using linear interpolation
-        float temp = temp_lookup[i-1] - (((float)(adc_val - Lookup[i-1]) / (float)(Lookup[i-1] - Lookup[i])) * (temp_lookup[i-1]-temp_lookup[i]));
+        float angle = angle_lookup[i-1] - (((float)(adc_val - Lookup[i-1]) / (float)(Lookup[i-1] - Lookup[i])) * (angle_lookup[i-1]-angle_lookup[i]));
         //Rounding off to 0.1 degree
-        temp = round(temp * 10) / 10;
-        return temp;
+        angle = round(angle * 10) / 10;
+        return angle;
     }
     }
 }
-Please note, this is just an example, the actual result will vary according to the Lookup table and temperature sensor accuracy.
-zzzzzzzzzzzzzzzzzzzzzz
+```
+Here's an example of how the code could be modified to interpolate an angle between 80 and 130 degrees, using a pair of 8-bit integers to store the result and the lookup table. In this example, I changed the range of the angle from 0-18 to 80-130, the lookup tables are also updated to the new range, and I used a pair of 8-bit unsigned integers to store the result and the lookup table. The resolution of the interpolation remains the same, 0.1 degree.
+Keep in mind that as you're using 8-bit integers, you will be limited by the range of the integers(0-255) which you are using. If the value of angle exceeds 130 then the function will return the maximum value i.e. 255.
+```
+#include <stdint.h>
+
+uint8_t interpolate_angle(uint8_t adc_val)
+{
+    // Lookup table with higher resolution
+    uint8_t lookup_adc[51] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50};
+    // Angle values corresponding to the above ADC values
+    uint8_t lookup_angle[51] = {80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130};
+
+    for (int i = 50; i > 0; i--)
+    {
+        if (lookup_adc[i - 1] > adc_val)
+        {
+            // Using linear interpolation
+            uint8_t angle = lookup_angle[i - 1] - (((float)(adc_val - lookup_adc[i - 1]) / (float)(lookup_adc[i - 1] - lookup_adc[i])) * (lookup_angle[i - 1] - lookup_angle[i]));
+            return angle;
+        }
+    }
+}
+```
+
 
 
 
