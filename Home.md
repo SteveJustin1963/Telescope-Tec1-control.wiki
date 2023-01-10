@@ -57,6 +57,111 @@ uint8_t interpolate_angle(uint8_t adc_val)
     }
 }
 ```
+## Polynomial interpolation 
+is a method of estimating the value of a function at a certain point, given a set of data points that the function passes through. The basic idea behind polynomial interpolation is to fit a polynomial function of degree n (where n is the number of data points) through the n data points, such that the polynomial function passes through all of the data points. The polynomial function can then be used to estimate the value of the function at any point within the range of the data points. For example, if we have a set of data points (x0, y0), (x1, y1), ..., (xn, yn), we can fit a polynomial function of degree n through these data points. The polynomial function can be represented by the equation:
+```
+p(x) = a0 + a1*x + a2*x^2 + ... + an*x^n
+```
+where a0, a1, ..., an are the coefficients of the polynomial that need to be determined.
+
+There are different methods to find the coefficients of polynomial like
+
+- Newton's Divided Differences : Here you'll use the concept of recursive formula to find the polynomial coefficients.
+- Least Squares : Here you will try to minimize the difference between the function f(x) and the polynomial function p(x) by minimizing the sum of the square of the differences between them.
+
+Once the coefficients are found, the polynomial function can be used to estimate the value of the function at any point within the range of the data points. One of the advantage of polynomial interpolation is that the polynomial function can be used to estimate the value of the function at any point, even outside the range of the data points, although the accuracy of the estimation will be reduced outside the range. One of the major disadvantage of polynomial interpolation is Runge's phenomenon. Where a polynomial that is a good fit to a set of data at the center of the data will produce large oscillations (Runge's phenomenon) near the boundaries. It is generally more pronounced when the degree of the polynomial is high. Thus polynomial interpolation is a powerful method for estimating the value of a function at a certain point, given a set of data points. It can be applied to both equally and unequally spaced data points and can give accurate results if the function is well represented by a polynomial of low degree. However, it can be sensitive to the distribution of the data points and can produce large oscillations near the boundaries.
+
+To code this, use the Newton's Divided Differences method for polynomial interpolation. The function takes an ADC value as input, then it uses the x and y arrays to store the data points. The arrays are passed to the function, which uses them to compute the polynomial coefficients and estimate the angle at the input ADC value. It loops through the arrays, the outer loop is used to calculate the divided difference of the data points and the inner loop is used to calculate the interpolated value. Still you'll need to replace the x and y arrays with your own data points and also make sure that your polynomial degree doesn't exceed the amount of data points you have. As the data points are known and fixed it is also called as a Lagrange Interpolation.
+```
+#include <cmath>
+
+float interpolate_angle(float adc_val)
+{
+    // Data points
+    float x[] = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18};
+    float y[] = {80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98};
+    int n = sizeof(x) / sizeof(x[0]);
+    float a[n];
+    for (int i = 0; i < n; i++)
+        a[i] = y[i];
+    for (int j = 1; j < n; j++)
+        for (int i = 0; i < n - j; i++)
+            a[i] = (a[i + 1] - a[i]) / (x[i + j] - x[i]);
+    float result = a[0];
+    float term = 1;
+    for (int i = 0; i < n - 1; i++) {
+        term = term * (adc_val - x[i]);
+        result = result + a[i + 1] * term;
+    }
+    return result;
+}
+```
+## Spline interpolation 
+is a method for estimating the value of a function at a certain point, given a set of data points that the function passes through. The basic idea behind spline interpolation is to fit a smooth piecewise polynomial function through the data points, such that the polynomial function is continuous, and its first and second derivatives are also continuous at the points where the polynomials are joined together.
+
+In contrast to polynomial interpolation, where a single polynomial function is fit through all the data points, spline interpolation uses multiple polynomial functions, each fitting a subset of the data points. The polynomials are joined together at the data points, creating a smooth curve that passes through all the data points.
+
+There are several types of spline interpolation, such as:
+- Linear spline interpolation : In this method, a straight line is used to interpolate between each pair of data points. It is simple to use but the interpolated function does not have any smoothness property.
+- Quadratic spline interpolation: Here, Quadratic polynomials are used to interpolate between data points. The interpolated function has a continuous first derivative, but not a continuous second derivative.
+- Cubic spline interpolation: Cubic polynomials are used to interpolate between the data points. The interpolated function has a continuous first and second derivative, providing a smooth curve that passes through all the data points.
+- Natural spline : In this type of spline, the second derivative of the polynomial function is set to zero at the endpoints. It tends to provide a more smooth curve compared to the cubic spline.
+- Cubic spline interpolation is the most widely used method. It is widely used in computer graphics, numerical analysis, and other fields where a smooth interpolation is desired. One of the major advantage of spline interpolation is that it provides a smooth curve that passes through all the data points, so it preserves the local features of the data.
+
+Spline interpolation has one major disadvantage, which is that it requires more computation to find the polynomial functions than polynomial interpolation, especially when the number of data points is large.
+
+In summary, spline interpolation is a powerful method for estimating the value of a function at a certain point, given a set of data points. It provides a smooth curve that passes through all the data points, preserving the local features of the data. However, it requires more computation than polynomial interpolation, especially when the number of data points is large.
+
+To code the natural cubic spline interpolation method. The function takes an ADC value as input and uses it to estimate the angle. It utilizes x and y arrays to store the data points. It first finds the differences between consecutive data points and then the slopes of the tangents at the data points using this difference and the y values. Then it uses these values to calculate the second derivative at the data points using the tridiagonal matrix algorithm. Finally, it uses this second derivative to interpolate the angle at the input ADC value. And you'll need to replace the x and y arrays with your own data points to use it. Also, note that the spline interpolation techniques like this are relatively more complex and computationally expensive as compared to polynomial interpolation or linear interpolation methods.
+```
+#include <algorithm>
+#include <vector>
+#include <cmath>
+
+using namespace std;
+
+float interpolate_angle(float adc_val)
+{
+    // Data points
+    vector<float> x = {0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18};
+    vector<float> y = {80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98};
+    int n = x.size();
+    vector<float> h, b, d, alpha, c(n), l(n), u(n), z(n);
+    h.resize(n);
+    b.resize(n);
+    d.resize(n);
+    alpha.resize(n);
+    for (int i = 0; i < n - 1; i++)
+        h[i] = x[i + 1] - x[i];
+    for (int i = 1; i < n - 1; i++)
+        alpha[i] = 3 * (y[i + 1] - y[i]) / h[i] - 3 * (y[i] - y[i - 1]) / h[i - 1];
+    l[0] = 1;
+    u[0] = 0;
+    z[0] = 0;
+    for (int i = 1; i < n - 1; i++) {
+        l[i] = 2 * (x[i + 1] - x[i - 1]) - h[i - 1] * u[i - 1];
+        u[i] = h[i] / l[i];
+        z[i] = (alpha[i] - h[i - 1] * z[i - 1]) / l[i];
+    }
+    l[n - 1] = 1;
+    c[n - 1] = 0;
+    for (int i = n - 2; i >= 0; i--) {
+        c[i] = z[i] - u[i] * c[i + 1];
+        b[i] = (y[i + 1] - y[i]) / h[i] - h[i] * (c[i + 1] + 2 * c[i]) / 3;
+        d[i] = (c[i + 1] - c[i]) / (3 * h[i]);
+    }
+    int k = 0;
+    for (int i = 0; i < n - 1; i++) {
+        if (adc_val >= x[i] && adc_val <= x[i + 1]) {
+            k = i;
+            break;
+        }
+    }
+    float result = y[k] + (adc_val - x[k]) * b[k] + (adc_val - x[k]) * (adc_val - x[k]) * c[k] + (adc_val - x[k]) * (adc_val - x[k]) * (adc_val - x[k]) * d[k];
+    return result;
+}
+```
+
 
 
 
