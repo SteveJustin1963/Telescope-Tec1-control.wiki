@@ -12,7 +12,7 @@ Use more decimal places: The code currently uses a single decimal place for the 
 
 Use a cct with higher accuracy: The accuracy of the final angle reading is limited by the accuracy of the sensor. Using a more sensitive angle pulse cct with higher accuracy will improve the overall accuracy of the code.
 
-This code uses the same basic structure as the previous example, but with different values in the lookup table and a different variable name. Here, the ADC values are used to interpolate an angle between 0 and 18, with a resolution of 0.1 degrees. Please note that, the angle_lookup table values should be replaced with actual data.
+This code uses the same basic structure as the previous example, but with different values in the lookup table and a different variable name. Here, the ADC values are used to interpolate an angle between 0 and 18, with a resolution of 0.1 degrees. Please note that, the angle_lookup table values should be replaced with actual data. `interpol_1.c`
 
 ```
 float interpolate_angle(int adc_val)
@@ -35,7 +35,7 @@ float interpolate_angle(int adc_val)
 }
 ```
 Here's an example of how the code could be modified to interpolate an angle between 80 and 130 degrees, using a pair of 8-bit integers to store the result and the lookup table. In this example, I changed the range of the angle from 0-18 to 80-130, the lookup tables are also updated to the new range, and I used a pair of 8-bit unsigned integers to store the result and the lookup table. The resolution of the interpolation remains the same, 0.1 degree.
-Keep in mind that as you're using 8-bit integers, you will be limited by the range of the integers(0-255) which you are using. If the value of angle exceeds 130 then the function will return the maximum value i.e. 255.
+Keep in mind that as you're using 8-bit integers, you will be limited by the range of the integers(0-255) which you are using. If the value of angle exceeds 130 then the function will return the maximum value i.e. 255. `interpol_2.c`
 ```
 #include <stdint.h>
 
@@ -72,6 +72,8 @@ There are different methods to find the coefficients of polynomial like
 Once the coefficients are found, the polynomial function can be used to estimate the value of the function at any point within the range of the data points. One of the advantage of polynomial interpolation is that the polynomial function can be used to estimate the value of the function at any point, even outside the range of the data points, although the accuracy of the estimation will be reduced outside the range. One of the major disadvantage of polynomial interpolation is Runge's phenomenon. Where a polynomial that is a good fit to a set of data at the center of the data will produce large oscillations (Runge's phenomenon) near the boundaries. It is generally more pronounced when the degree of the polynomial is high. Thus polynomial interpolation is a powerful method for estimating the value of a function at a certain point, given a set of data points. It can be applied to both equally and unequally spaced data points and can give accurate results if the function is well represented by a polynomial of low degree. However, it can be sensitive to the distribution of the data points and can produce large oscillations near the boundaries.
 
 To code this, use the Newton's Divided Differences method for polynomial interpolation. The function takes an ADC value as input, then it uses the x and y arrays to store the data points. The arrays are passed to the function, which uses them to compute the polynomial coefficients and estimate the angle at the input ADC value. It loops through the arrays, the outer loop is used to calculate the divided difference of the data points and the inner loop is used to calculate the interpolated value. Still you'll need to replace the x and y arrays with your own data points and also make sure that your polynomial degree doesn't exceed the amount of data points you have. As the data points are known and fixed it is also called as a Lagrange Interpolation.
+`interpol_poly_new_1.c`
+
 ```
 #include <cmath>
 
@@ -108,11 +110,10 @@ There are several types of spline interpolation, such as:
 - Natural spline : In this type of spline, the second derivative of the polynomial function is set to zero at the endpoints. It tends to provide a more smooth curve compared to the cubic spline.
 - Cubic spline interpolation is the most widely used method. It is widely used in computer graphics, numerical analysis, and other fields where a smooth interpolation is desired. One of the major advantage of spline interpolation is that it provides a smooth curve that passes through all the data points, so it preserves the local features of the data.
 
-Spline interpolation has one major disadvantage, which is that it requires more computation to find the polynomial functions than polynomial interpolation, especially when the number of data points is large.
-
-In summary, spline interpolation is a powerful method for estimating the value of a function at a certain point, given a set of data points. It provides a smooth curve that passes through all the data points, preserving the local features of the data. However, it requires more computation than polynomial interpolation, especially when the number of data points is large.
+Spline interpolation has one major disadvantage, which is that it requires more computation to find the polynomial functions than polynomial interpolation, especially when the number of data points is large. Thus, spline interpolation is a powerful method for estimating the value of a function at a certain point, given a set of data points. It provides a smooth curve that passes through all the data points, preserving the local features of the data. However, it requires more computation than polynomial interpolation, especially when the number of data points is large.
 
 To code the natural cubic spline interpolation method. The function takes an ADC value as input and uses it to estimate the angle. It utilizes x and y arrays to store the data points. It first finds the differences between consecutive data points and then the slopes of the tangents at the data points using this difference and the y values. Then it uses these values to calculate the second derivative at the data points using the tridiagonal matrix algorithm. Finally, it uses this second derivative to interpolate the angle at the input ADC value. And you'll need to replace the x and y arrays with your own data points to use it. Also, note that the spline interpolation techniques like this are relatively more complex and computationally expensive as compared to polynomial interpolation or linear interpolation methods.
+`interpol_nat_cubic_spline_1.c`
 ```
 #include <algorithm>
 #include <vector>
