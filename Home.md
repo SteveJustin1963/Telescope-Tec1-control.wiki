@@ -9,6 +9,9 @@ we need a 555 cct to measure cap vale and turn it into pulses, then in the same 
 ## Convert a DVD/CD-ROM lens mechanism into an eyepiece 
 - https://www.instructables.com/How-to-make-a-eyepiece-for-telescope/
 ![image](https://user-images.githubusercontent.com/58069246/211810295-89b8375f-4bbb-4390-8c8d-e2ea61d7648e.png)
+![image](https://user-images.githubusercontent.com/58069246/211817426-755ec785-08d5-4dfc-9d82-04b2c97553e2.png)
+![image](https://user-images.githubusercontent.com/58069246/211817479-856412fa-585b-47e9-81f4-f2d0382ea6da.png)
+
 
 A lens used in a CD-ROM (Compact Disc Read-Only Memory) drive has several important characteristics that are designed to optimize the performance of the drive. Some of these characteristics include:
 - Numerical Aperture (NA): The numerical aperture of a lens is a measure of its ability to gather light and focus it onto the disc. A higher numerical aperture means that the lens can gather more light and produce a brighter, more focused image of the disc.
