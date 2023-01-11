@@ -1,5 +1,13 @@
-
 # Random stuff
+
+## alternative to counting pulses from variable R, use a cap, C
+- https://www.instructables.com/Simple-Capaitance-Meter/
+
+convert code to c `count-scm.c`
+
+
+
+
 
 ## resolution of interpolation of code
 There are a few different ways to make the code more accurate to say 0.1 degrees, depending on the specifics of the application and the data that the code is working with. Here are a few options:
