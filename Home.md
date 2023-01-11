@@ -37,17 +37,17 @@ The numerical aperture of the lens used in a DVD drive is typically around 0.6 -
 It is also important to note that DVD drives use a laser diode to read the disc data, and the wavelength of the laser diode used in DVD drives (655nm) is different from the wavelength of the laser diode used in CD-ROM drives (780nm), and that also affects the design of the lens used in DVD drives.
 
 The Apparent Field of View (AFoV) of an eyepiece is the angular size of the sky, in degrees, that appears in the eyepiece. It can be calculated using the formula:
+
 ```
 AFoV = 2 * arcsin (NA / (2 * f / D))
-
 where:
-
 NA is the numerical aperture of the eyepiece
 f is the focal ratio of the telescope (f/D)
 D is the diameter of the objective lens or primary mirror (in this case, 200 mm)
 For a telescope with a focal ratio of f/5 and a 200 mm primary mirror, the focal length is:
 f = D / f/D = 200mm / 5 = 40mm
-``
+```
+
 For a numerical aperture of 0.45:
 ```
 AFoV = 2 * arcsin (0.45 / (2 * 40 / 200)) = 2 * arcsin (0.45 / 0.4) = 2 * arcsin (1.125) = approximately 46.0 degrees
