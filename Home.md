@@ -11,6 +11,7 @@ we need a 555 cct to measure cap vale and turn it into pulses, then in the same 
 ![image](https://user-images.githubusercontent.com/58069246/211810295-89b8375f-4bbb-4390-8c8d-e2ea61d7648e.png)
 ![image](https://user-images.githubusercontent.com/58069246/211817426-755ec785-08d5-4dfc-9d82-04b2c97553e2.png)
 ![image](https://user-images.githubusercontent.com/58069246/211817479-856412fa-585b-47e9-81f4-f2d0382ea6da.png)
+![image](https://user-images.githubusercontent.com/58069246/211818405-93306d5c-035f-47c6-898a-ecb0deb14043.png)
 
 
 A lens used in a CD-ROM (Compact Disc Read-Only Memory) drive has several important characteristics that are designed to optimize the performance of the drive. Some of these characteristics include:
@@ -70,6 +71,41 @@ For a telescope with an f/5 focal ratio and a 200 mm primary mirror, an AFoV of 
 However, as previously stated, AFoV varies between different eyepieces designs, some eyepieces designs can have a wider FOV, such as the wide-angle eyepieces, others can have a smaller FOV but with better sharpness, such as the orthoscopic eyepieces.
 
 Keep in mind that the apparent field of view is just one of the many factors that determine the quality of an eyepiece and a telescope. Other factors such as sharpness, distortion, and eye relief are also important to consider.
+
+## Photo Detector Array, 
+also known as a photodetector array or optical pick-up, is a device used in CD-ROM drives to read the data stored on a compact disc. The array typically consists of a laser diode, a collimator lens, and a photodiode array. The laser diode emits a focused beam of light onto the surface of the disc. The collimator lens is used to ensure that the light beam is parallel and has a consistent width as it travels across the disc. The photodiode array is located behind the collimator lens and is responsible for detecting the reflected light from the disc. The photodiode array is typically made up of several individual photodiodes, each with its own lens and detector. These individual photodiodes are arranged in a line or pattern and work together to detect the light reflected from the disc. As the disc spins, the beam of light scans across the disc, and the photodiode array detects the variations in the reflected light caused by the data stored on the disc. The data is then sent to the drive's electronics, where it is decoded and sent to the computer. 
+
+## Specifications of a photodiode array 
+can vary depending on the manufacturer and the type of CD-ROM drive it is used in. Some common specifications include:
+- Number of photodiodes: The array typically has several individual photodiodes, with a higher number allowing for a more precise reading of the data on the disc.
+- Sensitivity: This is a measure of how well the array can detect light. A higher sensitivity means that the array is able to detect weaker reflections from the disc, which is important for reading data on lower quality discs.
+Wavelength range: The wavelength range refers to the range of light frequencies that the array can detect. For CD-ROM drives, this is typically in the near infrared range (around 780nm).
+- Spectral response: This refers to the range of light frequencies that the array can detect and is typically given as a graph.
+The size of the array: this depends on the size of the lens used in the CD-ROM drive, some arrays are bigger than others to cover a larger area of the disc.
+- Some other specifications that may be provided by the manufacturer include the dark current, noise, and linearity of the array. These specifications can affect the performance of the array and the overall quality of the data read from the disc.
+
+It is possible that a photodiode array used in a CD-ROM drive could be repurposed for photon measurements in astronomy, but it would likely not be the optimal solution. Photodiode arrays used in CD-ROM drives are designed to read data stored on compact discs, which requires a different set of specifications and characteristics than those needed for photon measurements in astronomy.
+
+For example, in astronomy, the measurement should be performed in a low light condition, where a high sensitivity and low noise are important specifications. However, CD-ROM drives are usually optimized for reading data in relatively bright environments.
+
+Additionally, the wavelength range and spectral response of a photodiode array used in a CD-ROM drive may not be well-suited for the range of light frequencies typically encountered in astronomical measurements.
+
+In summary, a photodiode array used in a CD-ROM drive would not be an ideal solution for photon measurements in astronomy, but it's not impossible to repurpose it and use it for this specific application with the proper modifications and calibration. it would be advisable to use a dedicated device that is specifically designed for the task of photon measurements.
+
+There are several alternatives to a photodiode array that can be used for astronomical measurements, depending on the specific requirements of the application. Some examples include:
+- CCD (charge-coupled device): A CCD is a type of image sensor that can be used to capture images of stars and galaxies. They are widely used in astronomical telescopes and can be sensitive to a wide range of wavelengths, from the ultraviolet to the infrared.
+- CMOS (complementary metal-oxide-semiconductor): CMOS sensors are similar to CCDs but they are typically less expensive, they consume less power, and they can operate at higher speeds, which makes them suitable for high-speed imaging and low-light conditions.
+- Photomultiplier tubes (PMT): PMTs are used to detect very weak light signals, and are commonly used in low-light-level applications like in spectroscopy, timing measurements, and scintillation counting. They are very sensitive to light and can detect single photons.
+- APD (Avalanche Photodiodes): APDs are similar to photodiodes, but they are designed to detect weak light signals by amplifying the electrical current generated by the incoming photons. They are also used for low-light-level applications like spectroscopy, Timing measurements, and scintillation counting.
+- ICCD (intensified charge-coupled device): An ICCD is a type of image sensor that uses a device called an intensifier to amplify the weak light signals that are captured by the CCD. This makes them well-suited for low-light-level applications, and for capturing fast-moving objects.
+- EMCCD (electron multiplying CCD): An EMCCD is similar to an ICCD, but it uses a different technique to amplify the light signals captured by the CCD. This results in even higher sensitivity and low noise, making them ideal for very low-light-level applications.
+- sCMOS (Scientific complementary metal-oxide-semiconductor): A scientific CMOS sensor is a new sensor technology that is designed to provide high resolution, low noise, and high frame rate in a single package, which makes them well suited for scientific applications like Astronomy.
+- SPAD (Single Photon Avalanche Diode): SPADs are similar to APDs, but they are designed to detect single photons with a high efficiency, very high sensitivity and low noise, which makes them well suited for applications like Time-of-flight imaging, LIDAR and Spectroscopy.
+
+Each one has its own unique characteristics, capabilities, and limitations, with different advantages and disadvantages, so the choice of sensor depends on the specific requirements of the application, such as the wavelength range and sensitivity needed, the speed of data acquisition, and the budget available.
+
+
+
 
 ## Telescope Eyepiece 
 is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by increasing the apparent size of the image that the objective lens or mirror forms, which makes the image appear closer and larger.
