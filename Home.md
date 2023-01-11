@@ -36,7 +36,37 @@ The numerical aperture of the lens used in a DVD drive is typically around 0.6 -
 
 It is also important to note that DVD drives use a laser diode to read the disc data, and the wavelength of the laser diode used in DVD drives (655nm) is different from the wavelength of the laser diode used in CD-ROM drives (780nm), and that also affects the design of the lens used in DVD drives.
 
+The Apparent Field of View (AFoV) of an eyepiece is the angular size of the sky, in degrees, that appears in the eyepiece. It can be calculated using the formula:
+```
+AFoV = 2 * arcsin (NA / (2 * f / D))
 
+where:
+
+NA is the numerical aperture of the eyepiece
+f is the focal ratio of the telescope (f/D)
+D is the diameter of the objective lens or primary mirror (in this case, 200 mm)
+For a telescope with a focal ratio of f/5 and a 200 mm primary mirror, the focal length is:
+f = D / f/D = 200mm / 5 = 40mm
+``
+For a numerical aperture of 0.45:
+```
+AFoV = 2 * arcsin (0.45 / (2 * 40 / 200)) = 2 * arcsin (0.45 / 0.4) = 2 * arcsin (1.125) = approximately 46.0 degrees
+```
+
+For a numerical aperture of 0.7
+```
+AFoV = 2 * arcsin (0.7 / (2 * 40 / 200)) = 2 * arcsin (0.7 / 0.4) = 2 * arcsin (1.75) = approximately 66.7 degrees
+```
+
+It's worth noting that this formula is an approximation, and that actual apparent field of view can vary due to different factors such as lens quality, manufacturing variations and lens coatings. The formula only gives an estimate of the field of view, that can be considered as a reference.
+
+The Apparent Field of View (AFoV) of an eyepiece can vary depending on the design and quality of the eyepiece, as well as the focal ratio and aperture of the telescope it is used with. Generally, professional telescope eyepieces have a wider apparent field of view than standard eyepieces.
+
+For a telescope with an f/5 focal ratio and a 200 mm primary mirror, an AFoV of 46-67 degrees, as calculated previously, can be considered within the normal range for an eyepiece with a standard design and quality. For comparison, a professional eyepiece used with this telescope can have an AFoV of around 60-70 degrees or more, depending on the specific eyepiece and the manufacturers design.
+
+However, as previously stated, AFoV varies between different eyepieces designs, some eyepieces designs can have a wider FOV, such as the wide-angle eyepieces, others can have a smaller FOV but with better sharpness, such as the orthoscopic eyepieces.
+
+Keep in mind that the apparent field of view is just one of the many factors that determine the quality of an eyepiece and a telescope. Other factors such as sharpness, distortion, and eye relief are also important to consider.
 
 ## Telescope Eyepiece 
 is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by increasing the apparent size of the image that the objective lens or mirror forms, which makes the image appear closer and larger.
