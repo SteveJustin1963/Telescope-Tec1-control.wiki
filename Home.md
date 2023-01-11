@@ -6,12 +6,58 @@
 
 we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
 
-## Eyepiece 
 ## Convert a DVD/CDrom lens mechanism into an eyepiece 
 - https://www.instructables.com/How-to-make-a-eyepiece-for-telescope/
 ![image](https://user-images.githubusercontent.com/58069246/211810295-89b8375f-4bbb-4390-8c8d-e2ea61d7648e.png)
 
+A lens used in a CD-ROM (Compact Disc Read-Only Memory) drive has several important characteristics that are designed to optimize the performance of the drive. Some of these characteristics include:
 
+Numerical Aperture (NA): The numerical aperture of a lens is a measure of its ability to gather light and focus it onto the disc. A higher numerical aperture means that the lens can gather more light and produce a brighter, more focused image of the disc.
+
+Focal Length: The focal length of a lens is the distance between the lens and the point where the light is focused. A shorter focal length allows the lens to have a wider field of view, while a longer focal length produces a narrower field of view but can magnify the image more.
+
+Wavefront Distortion: The lens in a CD-ROM drive must be designed to minimize wavefront distortion, which is the deviation of the shape of a wavefront from a perfect spherical shape. Wavefront distortion can cause the light to be focused incorrectly, resulting in a blurry or distorted image of the disc.
+
+Spherical Aberration: Spherical aberration is an optical effect that occurs when light passing through a lens is not brought to a perfect focus. This effect can cause a loss of sharpness in the image and make it harder for the drive to read the disc correctly.
+
+Astigmatism: Astigmatism is another optical effect that occurs when the lens is not able to focus all of the light on a single point. This effect can cause distortion of the image, making it harder for the drive to read the disc correctly.
+
+Chromatic Aberration: Chromatic Aberration is an effect caused by the lens failing to focus all the different colours of light at the same point. This can cause a colour fringe around the object.
+
+These characteristics are essential to the proper function of a CD-ROM drive. A lens with a high numerical aperture, a short focal length, and minimal wavefront distortion, spherical aberration, astigmatism and chromatic aberration will produce a clear, sharp image of the disc that can be read accurately by the drive.
+
+The focal length of a lens used in a CD-ROM drive is typically in the range of 6 mm to 15 mm. This is a relatively short focal length which allows the lens to have a wide field of view and to be able to focus on a large area of the disc at once. This is important for a CD-ROM drive because it needs to be able to scan the entire surface of the disc quickly in order to read the data stored on it.
+
+The lens in a CD-ROM drive is typically a double-Gauss design which combines two simple lens groups arranged in a negative-positive-negative configuration, this lens design is known to be compact and well suited for wide-angle applications.
+
+The numerical aperture of the lens used in a CD-ROM drive is generally around 0.45, this allows it to gather enough light to produce a bright, focused image of the disc.
+
+It is important to note that some of the characteristics of the lens such as its focal length and numerical aperture might vary depending on the exact design of the drive, as well as on the production batch, but in general the values stated are within the expected ranges for a CD-ROM drive lens.
+
+The focal length of the lens used in a DVD drive is similar to that of a CD-ROM drive, typically ranging from 6 mm to 15 mm. Like CD-ROM drives, DVD drives need to be able to scan a wide area of the disc quickly in order to read the data stored on it, so a wide field of view is important.
+
+However, DVD drives use a different technology to read the disc called multi-beam optics. This technology uses multiple, closely spaced beams to scan the disc, allowing the drive to read multiple data tracks at once. This requires a more complex and expensive lens assembly than what is used in CD-ROM drives.
+
+The numerical aperture of the lens used in a DVD drive is typically around 0.6 - 0.7 which is a bit higher than CD-ROM drive. This allows it to gather more light and produce a brighter, more focused image of the disc. This is important because DVD disc have much more data and smaller pits than CD and they have to be read accurately.
+
+It is also important to note that DVD drives use a laser diode to read the disc data, and the wavelength of the laser diode used in DVD drives (655nm) is different from the wavelength of the laser diode used in CD-ROM drives (780nm), and that also affects the design of the lens used in DVD drives.
+
+
+
+## Telescope Eyepiece 
+is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by increasing the apparent size of the image that the objective lens or mirror forms, which makes the image appear closer and larger.
+
+The magnification of an eyepiece is determined by the ratio of the telescope's focal length to the focal length of the eyepiece. For example, an eyepiece with a focal length of 10 mm used in a telescope with a focal length of 1000 mm would have a magnification of 100x (1000/10). This means that an object viewed through the telescope would appear 100 times closer than it would with the naked eye.
+
+The field of view (FOV) of an eyepiece is another important characteristic. It is defined as the angular size of the area of the sky that can be seen through the eyepiece. The FOV is determined by the design of the eyepiece and its optics. Eyepieces with a wide field of view will allow you to see more of the sky at once, but the image may appear less sharp than with an eyepiece with a narrower field of view. A common measure of FOV is the Apparent Field of View (AFoV), is the angular size of the sky, in degrees, that appears in the eyepiece.
+
+An eyepiece is typically composed of multiple lens elements, some eyepiece designs include Plössl, Kellner and Orthoscopic. Each of these designs have their own advantages and disadvantages, such as level of sharpness, distortion, or field of view.
+
+An interesting feature of some eyepiece designs is the ability to adjust the eye relief, which is the distance between the eyepiece and the observer's eye for which the full field of view is visible. This is useful for eyeglass wearers, or anyone who has trouble getting their eye close enough to the eyepiece.
+
+The construction of an eyepiece has an important impact on the visual performance, some eyepieces are made of high-quality glass, while others are made of plastic. Eyepieces that are made of high-quality glass will typically have better visual performance, and will be more durable, but they may be more expensive.
+
+Finally, there are also a variety of eyepiece accessories such as barlow lens, or a T-adapter for eyepiece projection photography, that can enhance the functionality of a telescope eyepiece.
 
 
 
