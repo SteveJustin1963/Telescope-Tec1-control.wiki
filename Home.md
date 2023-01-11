@@ -2,8 +2,9 @@
 
 ## alternative to counting pulses from variable R, use a cap, C
 - https://www.instructables.com/Simple-Capaitance-Meter/
+- convert code to c `count-scm.c`
 
-convert code to c `count-scm.c`
+we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
 
 
 
