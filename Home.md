@@ -1,6 +1,6 @@
 # Random stuff
 
-## alternative to counting pulses from variable R, use a cap, C
+## Alternative to counting pulses from variable R, use a cap, C
 - https://www.instructables.com/Simple-Capaitance-Meter/
 - convert code to c `count-scm.c`
 
@@ -10,7 +10,7 @@ we need a 555 cct to measure cap vale and turn it into pulses, then in the same 
 
 
 
-## resolution of interpolation of code
+## Resolution of interpolation of code
 There are a few different ways to make the code more accurate to say 0.1 degrees, depending on the specifics of the application and the data that the code is working with. Here are a few options:
 
 Increase the resolution of the lookup table: The code uses a lookup table to map ADC values to angle. One way to increase the accuracy of the code is to increase the resolution of the lookup table by adding more entries. This will allow the code to more accurately interpolate between values in the table.
@@ -177,7 +177,7 @@ float interpolate_angle(float adc_val)
 
 
 # Astronomy
-## arcsecond 
+## Arcsecond 
 An arcsecond is a unit of angular measurement that is equal to 1/60 of an arcminute and 1/3600 of a degree. In other words, there are 3600 arcseconds in one degree.
 
 Arcseconds are commonly used in astronomy to express small angles or angular separations. For example, the angular diameter of the Moon as seen from the Earth is approximately 0.5 degrees, or 30 arcminutes, or 1800 arcseconds. The resolution of a telescope or other optical instrument is often expressed in arcseconds, with higher numbers indicating better resolution.
