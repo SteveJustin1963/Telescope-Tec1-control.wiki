@@ -11,18 +11,12 @@ we need a 555 cct to measure cap vale and turn it into pulses, then in the same 
 ![image](https://user-images.githubusercontent.com/58069246/211810295-89b8375f-4bbb-4390-8c8d-e2ea61d7648e.png)
 
 A lens used in a CD-ROM (Compact Disc Read-Only Memory) drive has several important characteristics that are designed to optimize the performance of the drive. Some of these characteristics include:
-
-Numerical Aperture (NA): The numerical aperture of a lens is a measure of its ability to gather light and focus it onto the disc. A higher numerical aperture means that the lens can gather more light and produce a brighter, more focused image of the disc.
-
-Focal Length: The focal length of a lens is the distance between the lens and the point where the light is focused. A shorter focal length allows the lens to have a wider field of view, while a longer focal length produces a narrower field of view but can magnify the image more.
-
-Wavefront Distortion: The lens in a CD-ROM drive must be designed to minimize wavefront distortion, which is the deviation of the shape of a wavefront from a perfect spherical shape. Wavefront distortion can cause the light to be focused incorrectly, resulting in a blurry or distorted image of the disc.
-
-Spherical Aberration: Spherical aberration is an optical effect that occurs when light passing through a lens is not brought to a perfect focus. This effect can cause a loss of sharpness in the image and make it harder for the drive to read the disc correctly.
-
-Astigmatism: Astigmatism is another optical effect that occurs when the lens is not able to focus all of the light on a single point. This effect can cause distortion of the image, making it harder for the drive to read the disc correctly.
-
-Chromatic Aberration: Chromatic Aberration is an effect caused by the lens failing to focus all the different colours of light at the same point. This can cause a colour fringe around the object.
+- Numerical Aperture (NA): The numerical aperture of a lens is a measure of its ability to gather light and focus it onto the disc. A higher numerical aperture means that the lens can gather more light and produce a brighter, more focused image of the disc.
+- Focal Length: The focal length of a lens is the distance between the lens and the point where the light is focused. A shorter focal length allows the lens to have a wider field of view, while a longer focal length produces a narrower field of view but can magnify the image more.
+- Wavefront Distortion: The lens in a CD-ROM drive must be designed to minimize wavefront distortion, which is the deviation of the shape of a wavefront from a perfect spherical shape. Wavefront distortion can cause the light to be focused incorrectly, resulting in a blurry or distorted image of the disc.
+- Spherical Aberration: Spherical aberration is an optical effect that occurs when light passing through a lens is not brought to a perfect focus. This effect can cause a loss of sharpness in the image and make it harder for the drive to read the disc correctly.
+- Astigmatism: Astigmatism is another optical effect that occurs when the lens is not able to focus all of the light on a single point. This effect can cause distortion of the image, making it harder for the drive to read the disc correctly.
+- Chromatic Aberration: Chromatic Aberration is an effect caused by the lens failing to focus all the different colours of light at the same point. This can cause a colour fringe around the object.
 
 These characteristics are essential to the proper function of a CD-ROM drive. A lens with a high numerical aperture, a short focal length, and minimal wavefront distortion, spherical aberration, astigmatism and chromatic aberration will produce a clear, sharp image of the disc that can be read accurately by the drive.
 
