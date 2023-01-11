@@ -104,6 +104,30 @@ There are several alternatives to a photodiode array that can be used for astron
 
 Each one has its own unique characteristics, capabilities, and limitations, with different advantages and disadvantages, so the choice of sensor depends on the specific requirements of the application, such as the wavelength range and sensitivity needed, the speed of data acquisition, and the budget available.
 
+## CMOS sensor 
+would likely be the easiest to experiment with and use with a low power computer.
+CMOS sensors are relatively inexpensive, easy to interface with, and consume less power than CCDs or ICCDs. Additionally, they can operate at high speeds and can be easily integrated into a variety of devices. This makes them well-suited for use in low power, portable or embedded systems.
+Another reason why CMOS sensors could be the easiest to work with, is because of its low noise and high resolution, which provides a good image quality even at low light levels. The software required to operate the sensor can be relatively simple, and it could be run on a low power computer.
+The best option would depend on the specific requirements of the application, such as the wavelength range and sensitivity needed, the speed of data acquisition, and the budget. 
+
+## OV9726
+- S/N ratio: 37 dB
+- dynamic range: 69 dB
+- sensitivity: 1300 mV/(lux-sec)
+
+## OV2640 
+- S/N ratio	40dB
+- Dynamic Range	50dB
+- Sensitivity	0.6V/Lux-sec
+
+The most important feature for astronomy is sensitivity, as this determines how much light the sensor can detect. In this comparison, the OV9726 has a higher sensitivity of 1300 mV/(lux-sec) compared to the OV2640 which has a sensitivity of 0.6V/Lux-sec. Therefore, the OV9726 would be the better choice for star gazing performance.
+
+## ISO 
+is a measure of the sensitivity of a digital camera's sensor to light. A higher ISO value usually means the camera can capture more light, resulting in a brighter image. However, increasing the ISO can also cause more noise in the image, and thus can be a tradeoff when taking photos in low-light conditions. In astronomy, CMOS sensors are often used in astrophotography. The increased sensitivity of the sensor to light allows for much longer exposures, which is necessary to capture faint astronomical objects. Increasing the ISO can reduce the amount of time needed to capture a good image, but it can also introduce more noise. So it is important to find the right balance between exposure time and ISO in order to get the best image, and every camera increases noise in a different way. Some slowly ramp it up, others make a big jump after a particular setting.
+
+
+
+
 
 
 
