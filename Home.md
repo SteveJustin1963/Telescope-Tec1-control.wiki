@@ -6,6 +6,13 @@
 
 we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
 
+## Eyepiece 
+## Convert a DVD/CDrom lens mechanism into an eyepiece 
+- https://www.instructables.com/How-to-make-a-eyepiece-for-telescope/
+![image](https://user-images.githubusercontent.com/58069246/211810295-89b8375f-4bbb-4390-8c8d-e2ea61d7648e.png)
+
+
+
 
 
 
