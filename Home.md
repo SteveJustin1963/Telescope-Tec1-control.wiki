@@ -436,7 +436,8 @@ To see detail in an object, you will need a magnification that is high enough to
 ## encoder counter chip
 - https://www.usdigital.com/products/accessories/interfaces/ics/
 
-
+## Lucky-Imaging 
+- https://github.com/SteveJustin1963/tec-SCOPE-Lucky-Imaging
 
 
 ## Iterate
