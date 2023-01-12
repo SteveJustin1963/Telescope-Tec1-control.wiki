@@ -519,3 +519,6 @@ I am interested in using the Planetarium software and the NodeMCU ESP8266 for an
 I own an Arduino Mega2560, which I have used to control a Mearm robot and other projects. I believe it would be easy to use this device to control a stepper motor drive for a 2-axis telescope mount.
 
 There are many people in the group who are interested in astronomy and creating graphs related to celestial objects. I am excited to work on this project and learn more about astronomy and the use of technology in this field.
+
+## Ref
+- https://asa.astronomy.org.au/
