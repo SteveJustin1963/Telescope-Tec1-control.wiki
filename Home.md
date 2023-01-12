@@ -6,6 +6,9 @@
 
 we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
 
+## encoder counter chip
+- https://www.usdigital.com/products/accessories/interfaces/ics/
+
 ## Convert a DVD/CD-ROM lens mechanism into an eyepiece 
 - https://www.instructables.com/How-to-make-a-eyepiece-for-telescope/
 ![image](https://user-images.githubusercontent.com/58069246/211810295-89b8375f-4bbb-4390-8c8d-e2ea61d7648e.png)
@@ -433,8 +436,7 @@ To see detail in an object, you will need a magnification that is high enough to
 
 
 
-## encoder counter chip
-- https://www.usdigital.com/products/accessories/interfaces/ics/
+
 
 ## Lucky-Imaging 
 - https://github.com/SteveJustin1963/tec-SCOPE-Lucky-Imaging
