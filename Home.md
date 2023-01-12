@@ -101,6 +101,7 @@ There are several alternatives to a photodiode array that can be used for astron
 - EMCCD (electron multiplying CCD): An EMCCD is similar to an ICCD, but it uses a different technique to amplify the light signals captured by the CCD. This results in even higher sensitivity and low noise, making them ideal for very low-light-level applications.
 - sCMOS (Scientific complementary metal-oxide-semiconductor): A scientific CMOS sensor is a new sensor technology that is designed to provide high resolution, low noise, and high frame rate in a single package, which makes them well suited for scientific applications like Astronomy.
 - SPAD (Single Photon Avalanche Diode): SPADs are similar to APDs, but they are designed to detect single photons with a high efficiency, very high sensitivity and low noise, which makes them well suited for applications like Time-of-flight imaging, LIDAR and Spectroscopy.
+- PIN photodiode. The Osram BPW34
 
 Each one has its own unique characteristics, capabilities, and limitations, with different advantages and disadvantages, so the choice of sensor depends on the specific requirements of the application, such as the wavelength range and sensitivity needed, the speed of data acquisition, and the budget available.
 
@@ -122,13 +123,60 @@ The best option would depend on the specific requirements of the application, su
 
 The most important feature for astronomy is sensitivity, as this determines how much light the sensor can detect. In this comparison, the OV9726 has a higher sensitivity of 1300 mV/(lux-sec) compared to the OV2640 which has a sensitivity of 0.6V/Lux-sec. Therefore, the OV9726 would be the better choice for star gazing performance.
 
+
 ## ISO 
 is a measure of the sensitivity of a digital camera's sensor to light. A higher ISO value usually means the camera can capture more light, resulting in a brighter image. However, increasing the ISO can also cause more noise in the image, and thus can be a tradeoff when taking photos in low-light conditions. In astronomy, CMOS sensors are often used in astrophotography. The increased sensitivity of the sensor to light allows for much longer exposures, which is necessary to capture faint astronomical objects. Increasing the ISO can reduce the amount of time needed to capture a good image, but it can also introduce more noise. So it is important to find the right balance between exposure time and ISO in order to get the best image, and every camera increases noise in a different way. Some slowly ramp it up, others make a big jump after a particular setting.
 
+## PIN photodiode. Osram BPW34
+- https://www.farnell.com/datasheets/2046123.pdf
 
+The BPW34 is a type of photodiode that can be used for astronomical experiments. Based on the provided specifications, it has several characteristics that make it suitable for astronomical optical experiments:
 
+High breakdown voltage (V(BR)): With a minimum breakdown voltage of 60V, the BPW34 can handle high electrical stress, making it suitable for use in high-voltage applications such as astronomical experiments.
 
+Low reverse dark current: The reverse dark current is the current that flows through the photodiode when it is not exposed to light. With a minimum reverse dark current of 2nA, the BPW34 has a low dark current, which means that it is less likely to produce noise in the images.
 
+High sensitivity: The BPW34 has a high sensitivity of 0.6V/Lux-sec, which means that it can detect weak light signals, making it suitable for low-light-level applications such as astronomical experiments.
+
+Wide wavelength range: The BPW34 has a wide wavelength range of 430 to 1100nm, which means that it can detect light across a wide range of frequencies, making it suitable for capturing images of objects that emit light in different wavelength ranges.
+
+High noise equivalent power: The BPW34 has a low noise equivalent power of 4 x 10^-14 W/√Hz, which means that it is able to detect very weak light signals with a low noise level.
+
+On the other hand, it also has a couple of limitations. One of them is the small range of the angle of half sensitivity of ±65 degrees, which means that this photodiode does not have a wide field of view, limiting its use for capturing images of large areas of the sky. Additionally, it has a relatively high power consumption.
+
+Overall, the BPW34 appears to be a suitable choice for astronomical experiments, as it has a high breakdown voltage, low reverse dark current, high sensitivity, and a wide wavelength range, which allows for capturing images of objects in different wavelength ranges. However, the small range of angle of half sensitivity and high power consumption are important factors that should be considered.
+
+## Single Star, variable light
+experiment 
+- Choose a distant star that is known to be variable, such as 
+  - Algol, https://en.wikipedia.org/wiki/Algol
+  - Mira, https://en.wikipedia.org/wiki/Mira
+  - Epsilon Aurigae, https://en.wikipedia.org/wiki/Epsilon_Aurigae
+- Mount the BPW34 photodiode on a telescope, and aim it at the chosen star.
+- Use a filter that limits the light to the wavelength range of 430 to 1100nm, to match the BPW34 sensitivity range.
+- Use a data acquisition system to record the electrical current flowing through the photodiode as a function of time.
+- Take data for a period of several months, at regular intervals (for example, once a week).
+- Analyze the data to determine the variability of the light emitted by the star. Look for patterns in the data that indicate regular changes in brightness, such as periodic variability.
+- Compare the results to previous studies of the same star to see if there are any differences in the variability.
+- Repeat the experiment using other filters to study the variability of the star's light at different wavelengths.
+
+This experiment allows you to study the variability of the light emitted by a distant star, which can provide insights into the physical processes taking place within the star. Additionally, it allows you to test the ability of the BPW34 photodiode to detect weak light signals over a wide wavelength range and compare the results with other studies.
+
+## Double Star System 
+experiment 
+- Choose a double star system that is known to be variable, such as 
+  - Castor, https://en.wikipedia.org/wiki/Castor_(star)
+  - Mizar, https://en.wikipedia.org/wiki/Mizar
+- Mount the BPW34 photodiode on a telescope, and aim it at the chosen double star system.
+- Use a filter that limits the light to the wavelength range of 430 to 1100nm, to match the BPW34 sensitivity range.
+- Use a data acquisition system to record the electrical current flowing through the photodiode as a function of time.
+- Take data for a period of several months, at regular intervals (for example, once a week).
+- Analyze the data to determine the variability of the light emitted by the double star system. Look for patterns in the data that indicate regular changes in brightness, such as periodic variability.
+- Compare the data for each star individually, in order to understand the contribution of each star to the variability.
+- Repeat the experiment using different filters to study the variability of the double star system at different wavelengths.
+- Compare the results of this experiment with previous studies of the same double star system.
+
+This experiment allows you to study the variability of light emitted by a double star system to gain insight into the physical processes taking place within the stars, while testing the ability of the BPW34 photodiode to detect weak light signals over a wide wavelength range and comparing the results with other studies, instruments such as CCD camera, and even with the naked eye to get a better understanding of the performance of the sensor and the influence of the other factors in the final results.
 
 
 ## Telescope Eyepiece 
