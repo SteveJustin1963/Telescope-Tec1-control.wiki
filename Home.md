@@ -129,6 +129,8 @@ is a measure of the sensitivity of a digital camera's sensor to light. A higher 
 
 ## PIN photodiode. Osram BPW34
 - https://www.farnell.com/datasheets/2046123.pdf
+![image](https://user-images.githubusercontent.com/58069246/211954551-80435a5a-b534-43ae-8664-3f3e462bf82b.png)
+
 
 The BPW34 is a type of photodiode that can be used for astronomical experiments. Based on the provided specifications, it has several characteristics that make it suitable for astronomical optical experiments:
 
