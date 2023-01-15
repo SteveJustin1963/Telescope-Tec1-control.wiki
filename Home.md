@@ -17,7 +17,8 @@ we need a 555 cct to measure cap vale and turn it into pulses, then in the same 
 ![image](https://user-images.githubusercontent.com/58069246/211818405-93306d5c-035f-47c6-898a-ecb0deb14043.png)
 
 
-A lens used in a CD-ROM (Compact Disc Read-Only Memory) drive has several important characteristics that are designed to optimize the performance of the drive. Some of these characteristics include:
+## A lens used in a CD-ROM 
+(Compact Disc Read-Only Memory) drive has several important characteristics that are designed to optimize the performance of the drive. Some of these characteristics include:
 - Numerical Aperture (NA): The numerical aperture of a lens is a measure of its ability to gather light and focus it onto the disc. A higher numerical aperture means that the lens can gather more light and produce a brighter, more focused image of the disc.
 - Focal Length: The focal length of a lens is the distance between the lens and the point where the light is focused. A shorter focal length allows the lens to have a wider field of view, while a longer focal length produces a narrower field of view but can magnify the image more.
 - Wavefront Distortion: The lens in a CD-ROM drive must be designed to minimize wavefront distortion, which is the deviation of the shape of a wavefront from a perfect spherical shape. Wavefront distortion can cause the light to be focused incorrectly, resulting in a blurry or distorted image of the disc.
@@ -407,6 +408,30 @@ It is important to note that the angular diameter of Mars as seen from the Earth
 
 ## Earth
 The speed of Earth's rotation, or the angular velocity of the Earth, is approximately 0.00417 degrees per second. This is equivalent to approximately 15 arcseconds per second. The Earth's rotational speed is not constant, and can vary slightly due to a number of factors such as the gravitational pull of the Moon and the Sun, the distribution of mass within the Earth, and the Earth's axial tilt. However, the overall rotational speed of the Earth is relatively constant over time, and the variations are small enough that they are not noticeable to most people. The Earth's rotational speed determines the length of a day, which is defined as the time it takes for the Earth to make one complete rotation on its axis. The length of a day is approximately 24 hours, or 86400 seconds. This means that the Earth's rotational speed is approximately 15 arcseconds per second, or 86400 seconds per day.
+
+## The Rayleigh limit 
+is the smallest size of an object that can be resolved by a telescope or other imaging system. It is determined by the wavelength of light being used and the diameter of the telescope's aperture. The formula for the Rayleigh limit is:
+`θ = 1.22 * λ / D` where θ is the angular resolution, λ is the wavelength of light, and D is the diameter of the telescope's aperture.
+The smaller the value of θ, the greater the resolving power of the telescope. However, the Rayleigh limit is often not the limiting factor in determining a telescope's resolution, as other factors such as atmospheric turbulence and the quality of the optics can also come into play.
+
+## eg 
+The angular resolution (θ) for a telescope with an aperture of 200mm and an f-ratio of f/5 can be calculated using the Rayleigh limit formula:
+`θ = 1.22 * λ / D` where λ is the wavelength of light, and D is the diameter of the telescope's aperture.
+For visible light with a wavelength of 550 nanometers:
+```
+θ = 1.22 * 550 * 10^-9 m / (200 * 10^-3 m)
+θ = 2.2 * 10^-6 radians
+```
+So the angular resolution of the telescope is 2.2 * 10^-6 radians. This is the smallest angle at which two point sources can be distinguished as separate in the telescope.
+
+Please note that this is a theoretical resolution, real-world resolution is limited by factors such as atmospheric turbulence and the quality of the optics, which can lower the resolution.
+
+## convert the angular resolution in radians to arc seconds, 
+you can use the following conversion factor:
+`1 radian = (180/π) * 3600 arc seconds` So,
+`2.2 * 10^-6 radians = (2.2 * 10^-6) * (180/π) * 3600 arc seconds = 0.39 arc seconds`. 
+So the angular resolution of the telescope with an aperture of 200mm and an f-ratio of f/5 is `0.39 arc seconds`. This means that two point sources can be distinguished as separate if they are separated by an angle of 0.39 arc seconds or greater in the telescope.
+
 
 ## Field of view (FOV) 
 is a measure of the amount of sky that is visible through a telescope or other optical instrument at a given moment. It is usually expressed in degrees, arcminutes, or arcseconds. The field of view is determined by a combination of factors, including the focal length of the telescope, the size of the eyepiece, and the eyepiece's field of view. A larger field of view allows you to see a wider area of the sky at once, while a smaller field of view allows you to see a narrower, more detailed area.
