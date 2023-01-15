@@ -28,24 +28,15 @@ we need a 555 cct to measure cap vale and turn it into pulses, then in the same 
 
 These characteristics are essential to the proper function of a CD-ROM drive. A lens with a high numerical aperture, a short focal length, and minimal wavefront distortion, spherical aberration, astigmatism and chromatic aberration will produce a clear, sharp image of the disc that can be read accurately by the drive.
 
-The focal length of a lens used in a CD-ROM drive is typically in the range of 6 mm to 15 mm. This is a relatively short focal length which allows the lens to have a wide field of view and to be able to focus on a large area of the disc at once. This is important for a CD-ROM drive because it needs to be able to scan the entire surface of the disc quickly in order to read the data stored on it.
+## The focal length of a lens used in a CD-ROM drive 
+is typically in the range of `6 mm to 15 mm`. This is a relatively short focal length which allows the lens to have a wide field of view and to be able to focus on a large area of the disc at once. This is important for a CD-ROM drive because it needs to be able to scan the entire surface of the disc quickly in order to read the data stored on it. The lens in a CD-ROM drive is typically a double-Gauss design which combines two simple lens groups arranged in a negative-positive-negative configuration, this lens design is known to be compact and well suited for wide-angle applications. The `numerical aperture` of the lens used in a CD-ROM drive is generally around `0.45`, this allows it to gather enough light to produce a bright, focused image of the disc. It is important to note that some of the characteristics of the lens such as its focal length and numerical aperture might vary depending on the exact design of the drive, as well as on the production batch, but in general the values stated are within the expected ranges for a CD-ROM drive lens. 
 
-The lens in a CD-ROM drive is typically a double-Gauss design which combines two simple lens groups arranged in a negative-positive-negative configuration, this lens design is known to be compact and well suited for wide-angle applications.
-
-The numerical aperture of the lens used in a CD-ROM drive is generally around 0.45, this allows it to gather enough light to produce a bright, focused image of the disc.
-
-It is important to note that some of the characteristics of the lens such as its focal length and numerical aperture might vary depending on the exact design of the drive, as well as on the production batch, but in general the values stated are within the expected ranges for a CD-ROM drive lens.
-
-The focal length of the lens used in a DVD drive is similar to that of a CD-ROM drive, typically ranging from 6 mm to 15 mm. Like CD-ROM drives, DVD drives need to be able to scan a wide area of the disc quickly in order to read the data stored on it, so a wide field of view is important.
-
-However, DVD drives use a different technology to read the disc called multi-beam optics. This technology uses multiple, closely spaced beams to scan the disc, allowing the drive to read multiple data tracks at once. This requires a more complex and expensive lens assembly than what is used in CD-ROM drives.
-
-The numerical aperture of the lens used in a DVD drive is typically around 0.6 - 0.7 which is a bit higher than CD-ROM drive. This allows it to gather more light and produce a brighter, more focused image of the disc. This is important because DVD disc have much more data and smaller pits than CD and they have to be read accurately.
-
+## The focal length of the lens used in a DVD drive 
+is similar to that of a CD-ROM drive, typically ranging from 6 mm to 15 mm. Like CD-ROM drives, DVD drives need to be able to scan a wide area of the disc quickly in order to read the data stored on it, so a wide field of view is important. However, DVD drives use a different technology to read the disc called multi-beam optics. This technology uses multiple, closely spaced beams to scan the disc, allowing the drive to read multiple data tracks at once. This requires a more complex and expensive lens assembly than what is used in CD-ROM drives. The `numerical aperture` of the lens used in a DVD drive is typically around `0.6 - 0.7` which is a `bit higher than CD-ROM drive`. This allows it to `gather more light` and produce a brighter, more focused image of the disc. This is important because DVD disc have much more data and smaller pits than CD and they have to be read accurately.
 It is also important to note that DVD drives use a laser diode to read the disc data, and the wavelength of the laser diode used in DVD drives (655nm) is different from the wavelength of the laser diode used in CD-ROM drives (780nm), and that also affects the design of the lens used in DVD drives.
 
-The Apparent Field of View (AFoV) of an eyepiece is the angular size of the sky, in degrees, that appears in the eyepiece. It can be calculated using the formula:
-
+## The Apparent Field of View (AFoV) 
+of an eyepiece is the angular size of the sky, in degrees, that appears in the eyepiece. It can be calculated using the formula:
 ```
 AFoV = 2 * arcsin (NA / (2 * f / D))
 where:
@@ -54,26 +45,16 @@ f is the focal ratio of the telescope (f/D)
 D is the diameter of the objective lens or primary mirror (in this case, 200 mm)
 For a telescope with a focal ratio of f/5 and a 200 mm primary mirror, the focal length is:
 f = D / f/D = 200mm / 5 = 40mm
-```
 
-For a numerical aperture of 0.45:
-```
+- For a numerical aperture of 0.45:
 AFoV = 2 * arcsin (0.45 / (2 * 40 / 200)) = 2 * arcsin (0.45 / 0.4) = 2 * arcsin (1.125) = approximately 46.0 degrees
-```
-
-For a numerical aperture of 0.7
-```
+- For a numerical aperture of 0.7
 AFoV = 2 * arcsin (0.7 / (2 * 40 / 200)) = 2 * arcsin (0.7 / 0.4) = 2 * arcsin (1.75) = approximately 66.7 degrees
 ```
 
-It's worth noting that this formula is an approximation, and that actual apparent field of view can vary due to different factors such as lens quality, manufacturing variations and lens coatings. The formula only gives an estimate of the field of view, that can be considered as a reference.
-
-The Apparent Field of View (AFoV) of an eyepiece can vary depending on the design and quality of the eyepiece, as well as the focal ratio and aperture of the telescope it is used with. Generally, professional telescope eyepieces have a wider apparent field of view than standard eyepieces.
-
+It's worth noting that this formula is an approximation, and that actual apparent field of view can vary due to different factors such as lens quality, manufacturing variations and lens coatings. The formula only gives an estimate of the field of view, that can be considered as a reference. The Apparent Field of View (AFoV) of an eyepiece can vary depending on the design and quality of the eyepiece, as well as the focal ratio and aperture of the telescope it is used with. Generally, professional telescope eyepieces have a wider apparent field of view than standard eyepieces.
 For a telescope with an f/5 focal ratio and a 200 mm primary mirror, an AFoV of 46-67 degrees, as calculated previously, can be considered within the normal range for an eyepiece with a standard design and quality. For comparison, a professional eyepiece used with this telescope can have an AFoV of around 60-70 degrees or more, depending on the specific eyepiece and the manufacturers design.
-
 However, as previously stated, AFoV varies between different eyepieces designs, some eyepieces designs can have a wider FOV, such as the wide-angle eyepieces, others can have a smaller FOV but with better sharpness, such as the orthoscopic eyepieces.
-
 Keep in mind that the apparent field of view is just one of the many factors that determine the quality of an eyepiece and a telescope. Other factors such as sharpness, distortion, and eye relief are also important to consider.
 
 ## Photo Detector Array, 
@@ -91,7 +72,6 @@ The size of the array: this depends on the size of the lens used in the CD-ROM d
 It is possible that a photodiode array used in a CD-ROM drive could be repurposed for photon measurements in astronomy, but it would likely not be the optimal solution. Photodiode arrays used in CD-ROM drives are designed to read data stored on compact discs, which requires a different set of specifications and characteristics than those needed for photon measurements in astronomy.
 
 For example, in astronomy, the measurement should be performed in a low light condition, where a high sensitivity and low noise are important specifications. However, CD-ROM drives are usually optimized for reading data in relatively bright environments.
-
 Additionally, the wavelength range and spectral response of a photodiode array used in a CD-ROM drive may not be well-suited for the range of light frequencies typically encountered in astronomical measurements.
 
 In summary, a photodiode array used in a CD-ROM drive would not be an ideal solution for photon measurements in astronomy, but it's not impossible to repurpose it and use it for this specific application with the proper modifications and calibration. it would be advisable to use a dedicated device that is specifically designed for the task of photon measurements.
@@ -137,16 +117,11 @@ is a measure of the sensitivity of a digital camera's sensor to light. A higher 
 
 
 The BPW34 is a type of photodiode that can be used for astronomical experiments. Based on the provided specifications, it has several characteristics that make it suitable for astronomical optical experiments:
-
-High breakdown voltage (V(BR)): With a minimum breakdown voltage of 60V, the BPW34 can handle high electrical stress, making it suitable for use in high-voltage applications such as astronomical experiments.
-
-Low reverse dark current: The reverse dark current is the current that flows through the photodiode when it is not exposed to light. With a minimum reverse dark current of 2nA, the BPW34 has a low dark current, which means that it is less likely to produce noise in the images.
-
-High sensitivity: The BPW34 has a high sensitivity of 0.6V/Lux-sec, which means that it can detect weak light signals, making it suitable for low-light-level applications such as astronomical experiments.
-
-Wide wavelength range: The BPW34 has a wide wavelength range of 430 to 1100nm, which means that it can detect light across a wide range of frequencies, making it suitable for capturing images of objects that emit light in different wavelength ranges.
-
-High noise equivalent power: The BPW34 has a low noise equivalent power of 4 x 10^-14 W/√Hz, which means that it is able to detect very weak light signals with a low noise level.
+- High breakdown voltage (V(BR)): With a minimum breakdown voltage of 60V, the BPW34 can handle high electrical stress, making it suitable for use in high-voltage applications such as astronomical experiments.
+- Low reverse dark current: The reverse dark current is the current that flows through the photodiode when it is not exposed to light. With a minimum reverse dark current of 2nA, the BPW34 has a low dark current, which means that it is less likely to produce noise in the images.
+- High sensitivity: The BPW34 has a high sensitivity of 0.6V/Lux-sec, which means that it can detect weak light signals, making it suitable for low-light-level applications such as astronomical experiments.
+- Wide wavelength range: The BPW34 has a wide wavelength range of 430 to 1100nm, which means that it can detect light across a wide range of frequencies, making it suitable for capturing images of objects that emit light in different wavelength ranges.
+- High noise equivalent power: The BPW34 has a low noise equivalent power of 4 x 10^-14 W/√Hz, which means that it is able to detect very weak light signals with a low noise level.
 
 On the other hand, it also has a couple of limitations. One of them is the small range of the angle of half sensitivity of ±65 degrees, which means that this photodiode does not have a wide field of view, limiting its use for capturing images of large areas of the sky. Additionally, it has a relatively high power consumption.
 
@@ -186,34 +161,35 @@ This experiment allows you to study the variability of light emitted by a double
 
 
 ## Telescope Eyepiece 
-is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by increasing the apparent size of the image that the objective lens or mirror forms, which makes the image appear closer and larger.
+is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by `increasing the apparent size of the image` that the objective lens or mirror forms, which makes the image appear closer and larger.
 
-The magnification of an eyepiece is determined by the ratio of the telescope's focal length to the focal length of the eyepiece. For example, an eyepiece with a focal length of 10 mm used in a telescope with a focal length of 1000 mm would have a magnification of 100x (1000/10). This means that an object viewed through the telescope would appear 100 times closer than it would with the naked eye.
+The `magnification` of an eyepiece is determined by the `ratio of the telescope's focal length to the focal length of the eyepiece`. 
+For example, 
+- an eyepiece with a focal length of 10 mm 
+- used in a telescope with a focal length of 1000 mm 
+- would have a magnification of 100x (1000/10). 
+This means that an object viewed through the telescope would appear `100 times closer` than it would with the naked eye.
 
-The field of view (FOV) of an eyepiece is another important characteristic. It is defined as the angular size of the area of the sky that can be seen through the eyepiece. The FOV is determined by the design of the eyepiece and its optics. Eyepieces with a wide field of view will allow you to see more of the sky at once, but the image may appear less sharp than with an eyepiece with a narrower field of view. A common measure of FOV is the Apparent Field of View (AFoV), is the angular size of the sky, in degrees, that appears in the eyepiece.
+## The field of view (FOV) of an eyepiece 
+is another important characteristic. It is defined as the angular size of the area of the sky that can be seen through the eyepiece. The FOV is determined by the design of the eyepiece and its optics. Eyepieces with a wide field of view will allow you to see more of the sky at once, but the image may appear less sharp than with an eyepiece with a narrower field of view. A common measure of FOV is the `Apparent Field of View (AFoV)`, is the angular size of the sky, in degrees, that appears in the eyepiece.
 
-An eyepiece is typically composed of multiple lens elements, some eyepiece designs include Plössl, Kellner and Orthoscopic. Each of these designs have their own advantages and disadvantages, such as level of sharpness, distortion, or field of view.
+An eyepiece is typically composed of multiple lens elements, some eyepiece designs include 
+- Plössl, 
+- Kellner 
+- and Orthoscopic. 
+Each of these designs have their own advantages and disadvantages, such as level of sharpness, distortion, or field of view.
 
-An interesting feature of some eyepiece designs is the ability to adjust the eye relief, which is the distance between the eyepiece and the observer's eye for which the full field of view is visible. This is useful for eyeglass wearers, or anyone who has trouble getting their eye close enough to the eyepiece.
-
-The construction of an eyepiece has an important impact on the visual performance, some eyepieces are made of high-quality glass, while others are made of plastic. Eyepieces that are made of high-quality glass will typically have better visual performance, and will be more durable, but they may be more expensive.
-
+An interesting feature of some eyepiece designs is the ability to adjust the `eye relief`, which is the distance between the eyepiece and the observer's eye for which the full field of view is visible. This is useful for eyeglass wearers, or anyone who has trouble getting their eye close enough to the eyepiece. The construction of an eyepiece has an important impact on the visual performance, some eyepieces are made of high-quality glass, while others are made of plastic. Eyepieces that are made of high-quality glass will typically have better visual performance, and will be more durable, but they may be more expensive.
 Finally, there are also a variety of eyepiece accessories such as barlow lens, or a T-adapter for eyepiece projection photography, that can enhance the functionality of a telescope eyepiece.
-
-
 
 
 
 ## Resolution of interpolation of code
 There are a few different ways to make the code more accurate to say 0.1 degrees, depending on the specifics of the application and the data that the code is working with. Here are a few options:
-
-Increase the resolution of the lookup table: The code uses a lookup table to map ADC values to angle. One way to increase the accuracy of the code is to increase the resolution of the lookup table by adding more entries. This will allow the code to more accurately interpolate between values in the table.
-
-Use a more accurate interpolation method: The code uses linear interpolation to estimate the angle from the ADC value. Using a more accurate interpolation method such as a polynomial or spline interpolation can improve the accuracy of the code.
-
-Use more decimal places: The code currently uses a single decimal place for the final temperature reading. Using more decimal places in the final temperature reading will increase the accuracy of the code.
-
-Use a cct with higher accuracy: The accuracy of the final angle reading is limited by the accuracy of the sensor. Using a more sensitive angle pulse cct with higher accuracy will improve the overall accuracy of the code.
+- Increase the resolution of the lookup table: The code uses a lookup table to map ADC values to angle. One way to increase the accuracy of the code is to increase the resolution of the lookup table by adding more entries. This will allow the code to more accurately interpolate between values in the table.
+- Use a more accurate interpolation method: The code uses linear interpolation to estimate the angle from the ADC value. Using a more accurate interpolation method such as a polynomial or spline interpolation can improve the accuracy of the code.
+- Use more decimal places: The code currently uses a single decimal place for the final temperature reading. Using more decimal places in the final temperature reading will increase the accuracy of the code.
+- Use a cct with higher accuracy: The accuracy of the final angle reading is limited by the accuracy of the sensor. Using a more sensitive angle pulse cct with higher accuracy will improve the overall accuracy of the code.
 
 This code uses the same basic structure as the previous example, but with different values in the lookup table and a different variable name. Here, the ADC values are used to interpolate an angle between 0 and 18, with a resolution of 0.1 degrees. Please note that, the angle_lookup table values should be replaced with actual data. `interpol_1.c`
 
