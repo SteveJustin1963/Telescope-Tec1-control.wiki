@@ -6,7 +6,7 @@ With the blessings of the God and in dedication to my late father, Istvan Juszti
 
 
 
-# Random stuff
+ 
 
 ## Alternative to counting pulses from variable R, use a cap, C
 - https://www.instructables.com/Simple-Capaitance-Meter/
