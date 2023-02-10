@@ -3,6 +3,16 @@
 
 With the blessings of our Father God the I AM, and in dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and his friends built their own 8-inch reflector telescope by hand. In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my father's attention. It was for Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. Now, 42 years later, I hope to control this old telescope with a TEC-1 single board computer and with MINT and ASM code, and with Stellarium star maps and serial code software, to continue my father's legacy in the field of astronomy which I too now share.
 
+## To use a Canon M100 camera on a Newtonian reflector telescope, 
+you will need to attach the camera to the telescope using an adapter. Here are the steps you can follow:
+- Obtain an T-ring adapter: T-ring adapters are designed to connect a specific type of camera (in this case a Canon M100) to a standard telescope T-thread. You can purchase a T-ring adapter for the Canon M100 camera from a camera or telescope accessory retailer.
+- Attach the T-ring to the camera: The T-ring will screw onto the camera's lens mount in place of the lens.
+- Attach the T-ring to the telescope: Once the T-ring is attached to the camera, you can attach the T-ring to the telescope by screwing it onto the T-thread on the telescope's focuser.
+- Focus the telescope: The next step is to focus the telescope so that the image of the night sky is in focus on the camera's sensor. You can do this by adjusting the focuser knob or by using a Bahtinov mask. https://en.wikipedia.org/wiki/Bahtinov_mask
+- Set the camera's settings: Once the camera is attached to the telescope, you can set the camera's settings such as ISO, aperture, and shutter speed. Make sure to use a low ISO and a high shutter speed to minimize noise and capture clear images.
+- Take photos or video: You can now take photos or video of the night sky through the telescope. To get the best results, you may need to experiment with different camera settings and take several shots to find the best combination.
+
+Note: Before attempting to attach the camera to the telescope, it is recommended that you familiarize yourself with the basic operations of both the camera and the telescope. If you are new to astrophotography, it may also be helpful to consult a book or online resources to learn more about the best practices and techniques for capturing photos of the night sky.
 
 ## "H-alpha rich targets" 
 refers to astronomical objects that emit strong light in the hydrogen-alpha (H-alpha) spectral line. This line corresponds to the transition of an electron from the third energy level to the second energy level of a hydrogen atom, and is usually observed at a wavelength of 656.3 nanometers in the red part of the visible spectrum.
