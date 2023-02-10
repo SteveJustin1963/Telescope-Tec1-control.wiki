@@ -4,7 +4,29 @@
 With the blessings of the God and in dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and his friends built their own 8-inch reflector telescope by hand. In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my father's attention. It was for Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. Now, 42 years later, I hope to control this old telescope with a TEC-1 single board computer and with MINT and ASM code, and with Stellarium star maps and serial code software, to continue my father's legacy in the field of astronomy which I too now share.
 
 
+## "H-alpha rich targets" 
+refers to astronomical objects that emit strong light in the hydrogen-alpha (H-alpha) spectral line. This line corresponds to the transition of an electron from the third energy level to the second energy level of a hydrogen atom, and is usually observed at a wavelength of 656.3 nanometers in the red part of the visible spectrum.
 
+In astronomy, H-alpha emission is often used as a diagnostic of various physical processes occurring in astronomical objects, such as star formation, ionized gas emission, and activity in galactic nuclei. Hence, objects that are considered "H-alpha rich" are typically those that emit a significant amount of light in this line, and are often the focus of study in fields such as astrophysics and cosmology.
+
+## To modify a Digital Single Lens Reflex (DSLR) camera to work better with H-alpha rich targets, 
+you would need to add a specialized filter that blocks out most of the visible light and only allows the H-alpha light to pass through to the camera's sensor. This type of filter is called an H-alpha filter, and it is specifically designed to enhance the camera's ability to capture images of astronomical objects that emit strong H-alpha light.
+
+There are several ways to add an H-alpha filter to your DSLR camera:
+- Clip-in filter: This is a filter that can be easily clipped onto the front of your camera lens. The advantage of this type of filter is that it's quick and easy to install, and you can remove it just as easily when you're done with your observations.
+- Internal filter: This type of filter is installed inside the camera body, between the lens and the sensor. The advantage of an internal filter is that it's always in place, so you don't have to worry about installing or removing it.
+- Dedicated astro-modified camera: Some camera manufacturers offer specialized astro-modified versions of their cameras that include an internal H-alpha filter. These cameras are specifically designed for astrophotography and offer excellent performance when it comes to capturing images of H-alpha rich targets.
+
+Please note that modifying your camera in any way may void its warranty, and it's important to understand the limitations and potential risks associated with this type of modification before proceeding. Additionally, it's also important to consider other factors, such as the quality of your lens and the stability of your mount, that can affect the quality of your astrophotography.
+
+## Removing the infrared (IR) filter from the main sensor of a DSLR camera 
+can also improve its performance with H-alpha rich targets. The IR filter is typically installed in front of the camera's sensor to block out IR light, which can cause unwanted artifacts in images taken with the camera. However, this filter also blocks out some of the light in the H-alpha wavelength range, which can reduce the camera's sensitivity to H-alpha light.
+
+By removing the IR filter, the camera's sensitivity to H-alpha light can be increased, allowing it to capture more detailed images of H-alpha rich targets. This type of modification is often referred to as "astro-modification" or "IR-modification," and it is a popular choice among amateur and professional astrophotographers.
+
+However, it's important to note that removing the IR filter from your camera can also result in increased sensitivity to IR light, which can cause unwanted artifacts in your images, such as color shifts and halos around bright objects. Additionally, this type of modification is not recommended for amateur photographers as it requires a high level of technical skill and knowledge, and can result in permanent damage to the camera if not done correctly.
+
+If you're interested in this type of modification, I would recommend seeking the help of a professional camera technician or a specialized astro-modification service. These professionals have the necessary tools and expertise to safely remove the IR filter and modify your camera for optimal performance with H-alpha rich targets.
 
  
 
@@ -467,6 +489,10 @@ https://www.skyatnightmagazine.com/advice/how-to-star-test-a-telescope/
 
 ## Lucky-Imaging 
 - https://github.com/SteveJustin1963/tec-SCOPE-Lucky-Imaging
+
+
+
+
 
 
 ## Iterate
