@@ -97,6 +97,28 @@ For a telescope with an f/5 focal ratio and a 200 mm primary mirror, an AFoV of 
 However, as previously stated, AFoV varies between different eyepieces designs, some eyepieces designs can have a wider FOV, such as the wide-angle eyepieces, others can have a smaller FOV but with better sharpness, such as the orthoscopic eyepieces.
 Keep in mind that the apparent field of view is just one of the many factors that determine the quality of an eyepiece and a telescope. Other factors such as sharpness, distortion, and eye relief are also important to consider.
 
+## How to Choose an Eyepiece from https://www.bintel.com.au/how-to-choose-an-eyepiece/
+Always remember that your eyepiece is half of your telescope – there’s no point buying a Ferrari and then not putting the wheels on! Choosing an eyepiece can be a daunting task, especially if you’re not familiar with how telescope optics work. We sell a range of high-quality eyepieces, with universal sizes to fit in any telescope, regardless of brand. It’s always worth having a variety of focal lengths to provide you with a range of magnification options for you night sky observing, but working out what to get can be a frustrating exercise, and involves mathematics! Please call our full-time staff in Sydney any time for a discussion if you’re having trouble, or simply have a read of our helpful hints below!
+
+1: Focal length, and some simple maths!
+All eyepieces have a number associated with them – the focal length. The smaller this number, the higher magnification the eyepiece will provide, and vice-versa. You can work out the exact magnification if you know your telescope focal length (look at the specifications of the model you own). For example, a Celestron Nexstar 4SE has a focal length of 1325mm. With a 10mm eyepiece, this telescope will magnify the target 1325/10 = 132.5x! With a 25mm eyepiece, it will magnify 1325/25 = 53x.
+
+2: Don’t go too high!
+While you can put any eyepiece in any telescope provided the barrel sizing is correct, you should make sure not to zoom too much. Putting an eyepiece providing 400x magnification into a small refractor will give a blurry and fuzzy image, simply because you are stretching the light too far. As a general rule, you should never magnify more than double the aperture of your telescope in millimeters. For example, the lens diameter of a Celestron Nexstar 4SE is 4 inches (~100mm). You should thus never use an eyepiece in a Nexstar 4SE which powers it over 200x. Similarly, if you own a Cosmos 70 AZ (70mm lens diameter), you should not exceed 140x.
+
+3: Make sure to get the right barrel size!
+Most eyepieces are associated with either 1.25″ or 2″. This refers to the diameter of the eyepiece slot at the end of your telescope. Almost all beginner telescopes use 1.25″ eyepieces, though some SCT and reflector telescopes (particularly higher end models which are convertible for photography) will fit to both sizes. If in doubt, give us a call!
+
+4: Don’t forget barlows!
+Rather than buying six different eyepieces to give you six different powers, one option is to invest in a barlow lens. Put simply, a barlow used in conjunction with an eyepiece will increase the power by a set amount. A 2x barlow will double the power of any eyepiece (eg: turning a 20mm into a 10mm with higher magnification), while a 3x barlow will triple the power, etc, etc. This means that you can get six different magnifications with only three different eyepieces – very convenient!
+
+5: Quality is important!
+Eyepieces vary greatly in price, from simple $49 eyepieces, to $1000 Tele Vue branded eyepieces. Naturally, a standard 10mm eyepiece will not have as high light transmission or clarity as a 10mm Tele Vue eyepiece for triple the price, but to get the most out of expensive eyepieces, you need to be putting them in a good telescope! With high light transmission eyepieces, fainter deep space objects like nebulas and galaxies will suddenly be within reach for many observers who previously were not able to resolve detail on these fascinating targets. You can usually spend up to the cost of your telescope on a matching eyepiece (eg: if your telescope is worth $400, you could buy a $400 eyepiece to put in, which would give excellent results). Exceeding this limit would probably be overkill in most cases – if you’re particularly keen, maybe think about investing in a newer, bigger telescope!
+
+Also (https://www.bintel.com.au/product-category/eyepieces-and-barlows/)
+ 
+
+
 ## Photo Detector Array, 
 also known as a photodetector array or optical pick-up, is a device used in CD-ROM drives to read the data stored on a compact disc. The array typically consists of a laser diode, a collimator lens, and a photodiode array. The laser diode emits a focused beam of light onto the surface of the disc. The collimator lens is used to ensure that the light beam is parallel and has a consistent width as it travels across the disc. The photodiode array is located behind the collimator lens and is responsible for detecting the reflected light from the disc. The photodiode array is typically made up of several individual photodiodes, each with its own lens and detector. These individual photodiodes are arranged in a line or pattern and work together to detect the light reflected from the disc. As the disc spins, the beam of light scans across the disc, and the photodiode array detects the variations in the reflected light caused by the data stored on the disc. The data is then sent to the drive's electronics, where it is decoded and sent to the computer. 
 
