@@ -609,3 +609,5 @@ There are many people in the group who are interested in astronomy and creating 
 - https://www.ngc7000.com/telescope-motorization.htm
 - https://www.ngc7000.com/docu-skypikit/EN/EN_200226_DobsonPushtoBoard.pdf
 - https://asa.astronomy.org.au/
+- https://skywatcheraustralia.com.au/product/16-collapsible-dobsonian/
+
