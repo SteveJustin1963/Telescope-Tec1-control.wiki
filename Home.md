@@ -3,6 +3,11 @@
 
 With the blessings of our Father God the I AM, and in dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and his friends built their own 8-inch reflector telescope by hand. In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my father's attention. It was for Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. Now, 42 years later, I hope to control this old telescope with a TEC-1 single board computer and with MINT and ASM code, and with Stellarium star maps and serial code software, to continue my father's legacy in the field of astronomy which I too now share.
 
+## use a counter chip
+- https://www.google.com/search?q=74HC590&rlz=1C1FKPE_en-GBAU984AU984&sourceid=chrome&ie=UTF-8
+
+
+
 ## To use a Canon M100 camera on a Newtonian reflector telescope, 
 you will need to attach the camera to the telescope using an adapter. Here are the steps you can follow:
 - Obtain an T-ring adapter: T-ring adapters are designed to connect a specific type of camera (in this case a Canon M100) to a standard telescope T-thread. You can purchase a T-ring adapter for the Canon M100 camera from a camera or telescope accessory retailer.
