@@ -542,7 +542,21 @@ https://www.skyatnightmagazine.com/advice/how-to-star-test-a-telescope/
 - Sidereal time is based on when the vernal equinox passes the upper meridian. This takes approximately 4 minutes less than a solar day. Sidereal time is useful to astronomers because any object crosses the upper meridian when the local sidereal time is equal to the object's right ascension. (https://lco.global/spacebook/sky/sidereal-time/)
 - Because Earth orbits the Sun once a year, the sidereal time at any given place and time will gain about four minutes against local civil time, every 24 hours (https://en.wikipedia.org/wiki/Sidereal_time) 
 
-![image](https://user-images.githubusercontent.com/58069246/223029179-a44d1b6d-1831-4942-aeab-2269be71a6ba.png)
+
+From (https://squarewidget.com/astronomical-calculations-sidereal-time/)
+- Gathering necessary data: The website collects user input such as the date, time, and location coordinates (latitude and longitude).
+- Calculating Julian date: The website calculates the Julian date based on the inputted date and time.
+- Calculating Julian centuries: The website calculates the Julian centuries from the J2000 epoch, which is 2000 January 1 12:00:00 TT.
+- Calculating mean sidereal time: The website calculates the mean sidereal time for the given Julian centuries using the formula: 280.46061837 + 360.98564736629 * T + 0.000387933 * T^2 - T^3 / 38710000, where T is the Julian centuries.
+- Adjusting mean sidereal time for longitude: The website adjusts the mean sidereal time based on the inputted longitude, since sidereal time varies with longitude.
+- Converting mean sidereal time to sidereal time: The website converts the mean sidereal time to apparent sidereal time by adding the equation of the equinoxes.
+- Displaying sidereal time: The website displays the resulting sidereal time to the user.
+
+![image](https://user-images.githubusercontent.com/58069246/223029460-191d0657-c7b7-4d0a-839a-9831ba60d6dc.png)
+![image](https://user-images.githubusercontent.com/58069246/223029486-ee935507-1497-4bb1-9b6f-667894ffcb2f.png)
+![image](https://user-images.githubusercontent.com/58069246/223029651-ea4c4091-9294-4286-b7d1-df19b5743999.png)
+
+
 
 
 (LST) is the measure of the apparent motion of the stars in the sky as observed from a particular location on the Earth's surface. It is defined as the hour angle of the vernal equinox, which is the point in the sky where the ecliptic (the apparent path of the Sun) intersects with the celestial equator (the projection of the Earth's equator onto the sky).
