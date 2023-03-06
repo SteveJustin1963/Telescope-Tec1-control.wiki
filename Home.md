@@ -538,7 +538,18 @@ https://www.skyatnightmagazine.com/advice/how-to-star-test-a-telescope/
 - https://github.com/SteveJustin1963/tec-SCOPE-Lucky-Imaging
 
 
+## Local sidereal time 
+- Sidereal time is based on when the vernal equinox passes the upper meridian. This takes approximately 4 minutes less than a solar day. Sidereal time is useful to astronomers because any object crosses the upper meridian when the local sidereal time is equal to the object's right ascension. (https://lco.global/spacebook/sky/sidereal-time/)
+- Because Earth orbits the Sun once a year, the sidereal time at any given place and time will gain about four minutes against local civil time, every 24 hours (https://en.wikipedia.org/wiki/Sidereal_time) 
 
+![image](https://user-images.githubusercontent.com/58069246/223029179-a44d1b6d-1831-4942-aeab-2269be71a6ba.png)
+
+
+(LST) is the measure of the apparent motion of the stars in the sky as observed from a particular location on the Earth's surface. It is defined as the hour angle of the vernal equinox, which is the point in the sky where the ecliptic (the apparent path of the Sun) intersects with the celestial equator (the projection of the Earth's equator onto the sky).
+
+LST is used in astronomy and navigation to determine the position of celestial objects in the sky at a particular time and location. It is typically expressed in hours, minutes, and seconds, and is measured from 0 to 24 hours, with 0 hours corresponding to the moment when the vernal equinox crosses the local meridian (the imaginary line passing through the zenith and the north and south poles) and 24 hours corresponding to the next crossing.
+
+To calculate LST for a particular location, you need to know the longitude of the observer's position, as well as the date and time of the observation. A number of online calculators and software programs are available to perform this calculation automatically, using the observer's location and the current time as inputs.
 
 
 
