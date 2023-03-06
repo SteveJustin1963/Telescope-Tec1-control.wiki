@@ -555,6 +555,7 @@ From (https://squarewidget.com/astronomical-calculations-sidereal-time/)
 ![image](https://user-images.githubusercontent.com/58069246/223029460-191d0657-c7b7-4d0a-839a-9831ba60d6dc.png)
 ![image](https://user-images.githubusercontent.com/58069246/223029486-ee935507-1497-4bb1-9b6f-667894ffcb2f.png)
 ![image](https://user-images.githubusercontent.com/58069246/223029651-ea4c4091-9294-4286-b7d1-df19b5743999.png)
+![image](https://user-images.githubusercontent.com/58069246/223031063-4b7ee6ac-d6a5-4070-9334-c5201da4f302.png)
 
 
 
