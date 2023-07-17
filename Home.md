@@ -19,8 +19,10 @@ you will need to attach the camera to the telescope using an adapter. Here are t
 
 Note: Before attempting to attach the camera to the telescope, it is recommended that you familiarize yourself with the basic operations of both the camera and the telescope. If you are new to astrophotography, it may also be helpful to consult a book or online resources to learn more about the best practices and techniques for capturing photos of the night sky.
 
-## i cant make camera body focus
-When using a DSLR camera with a Newtonian reflector, achieving focus can be difficult due to the extra distance inside the camera required to reach the image sensor. The flange to focal plane distance of a camera and the thickness of the T-adapter add about 49mm of distance. Refractor telescopes have a 90° diagonal that adds to the overall focal length of the scope, but this is not the case with Newtonian reflectors, which have the focuser at the front of the telescope. While Newtonian reflectors are less popular for astrophotography, a Newtonian astrograph is designed for astrophotography and can achieve focus with a DSLR attached by positioning the primary mirror about 2" closer to the secondary mirror, creating an extra 2" after the focuser tube. Another option to achieve focus is to use a barlow lens in the focuser, which is a focal length multiplier. While capturing bright objects with short exposures is possible with the Celestron First Scope (is a 76mm (3”) f/3.95 Newtonian reflector with a focal length of 300mm and a spherical primary mirror) , longer exposures for dimmer objects require a telescope with an equatorial tracking mount to counteract Earth's spin.
+## I cant get the camera plane to focus
+
+In a Newtonian reflector telescope, the primary mirror reflects light gathered by the objective mirror (at the front of the telescope) to a focal point. The focal plane is the position where the light converges to form a sharp image. If the focal plane is located too far inside the telescope tube, you need to bring it closer to the eyepiece or camera for proper focusing. By raising the main mirror, you effectively move the focal point closer to the eyepiece or camera. This adjustment compensates for the discrepancy you described and should allow you to achieve focus with the camera.
+Thus when using a camera (DSLR etc) with a Newtonian reflector, achieving focus can be difficult due to the extra distance inside the camera required to reach the image sensor. The flange to focal plane distance of a camera and the thickness of the T-adapter add about 49mm of distance. Refractor telescopes have a 90° diagonal that adds to the overall focal length of the scope, but this is not the case with Newtonian reflectors, which have the focuser at the front of the telescope via a diagonal mirror. While Newtonian reflectors are less popular for astrophotography, a Newtonian astrograph is designed for astrophotography and can achieve focus with a DSLR attached by positioning the primary mirror about 2" closer to the secondary mirror (or lifting it), creating an extra 2" after the focuser tube. Another option to achieve focus is to use a barlow lens in the focuser, which is a focal length multiplier. While capturing bright objects with short exposures is possible with the Celestron First Scope (is a 76mm (3”) f/3.95 Newtonian reflector with a focal length of 300mm and a spherical primary mirror) , longer exposures for dimmer objects require a telescope with an equatorial tracking mount to counteract Earth's spin.
 
 ## Can you use x2 magnification Barlow lenses together?
 To calculate magnification in a telescope, the formula used is Telescope Focal Length divided by Eyepiece Focal length equals Magnification factor. The focal length of the telescope is denoted as ft and the focal length of the eyepiece is denoted as fe. For instance, if a telescope has a focal length of 1,000 mm and a 25mm eyepiece is used, the magnification is 40X. If a 10mm eyepiece is used instead, the magnification becomes 100X.
@@ -66,7 +68,7 @@ If you're interested in this type of modification, I would recommend seeking the
 
 we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
 
-## encoder counter chip
+## Encoder counter chip
 - https://www.usdigital.com/products/accessories/interfaces/ics/
 
 ## Convert a DVD/CD-ROM lens mechanism into an eyepiece 
@@ -426,9 +428,6 @@ float interpolate_angle(float adc_val)
 
 
 
-
-
-# Astronomy
 ## Arcsecond 
 An arcsecond is a unit of angular measurement that is equal to 1/60 of an arcminute and 1/3600 of a degree. In other words, there are 3600 arcseconds in one degree.
 
@@ -472,8 +471,7 @@ is the smallest size of an object that can be resolved by a telescope or other i
 `θ = 1.22 * λ / D` where θ is the angular resolution, λ is the wavelength of light, and D is the diameter of the telescope's aperture.
 The smaller the value of θ, the greater the resolving power of the telescope. However, the Rayleigh limit is often not the limiting factor in determining a telescope's resolution, as other factors such as atmospheric turbulence and the quality of the optics can also come into play.
 
-## eg 
-The angular resolution (θ) for a telescope with an aperture of 200mm and an f-ratio of f/5 can be calculated using the Rayleigh limit formula:
+For example : The angular resolution (θ) for a telescope with an aperture of 200mm and an f-ratio of f/5 can be calculated using the Rayleigh limit formula:
 `θ = 1.22 * λ / D` where λ is the wavelength of light, and D is the diameter of the telescope's aperture.
 For visible light with a wavelength of 550 nanometers:
 ```
