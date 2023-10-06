@@ -1,7 +1,19 @@
- 
-## Dedication 
+The Bible emphasize God's role as the Creator of the heavens and the earth. Here are a few passages that support this:
 
-With the blessings of our Father God the I AM, and in dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and his friends built their own 8-inch reflector telescope by hand. In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my father's attention. It was for Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. Now, 42 years later, I hope to control this old telescope with a TEC-1 single board computer and with MINT and ASM code, and with Stellarium star maps and serial code software, to continue my father's legacy in the field of astronomy which I too now share.
+1. **Genesis 1:1:** "In the beginning, God created the heavens and the earth."
+
+2. **Psalm 19:1:** "The heavens declare the glory of God; the skies proclaim the work of his hands."
+
+3. **Isaiah 40:28:** "Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth."
+
+4. **Nehemiah 9:6:** "You alone are the LORD. You made the heavens, even the highest heavens, and all their starry host, the earth and all that is on it, the seas and all that is in them. You give life to everything, and the multitudes of heaven worship you."
+
+These verses emphasize the divine role of God as the Creator of the heavens and the earth and provide a scriptural basis for expressing gratitude towards Him for His creative work.
+
+ 
+In dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and his friends built their own 8-inch reflector telescope by hand. 
+
+In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my attention as a lover of all science and then my father's attention. It was from Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. Now, 42 years later, I hope to control this old telescope with a TEC-1 single board computer and with MINT and ASM code and with Stellarium star maps and serial code software, to continue my father's legacy in the field of astronomy which I too now share.
 
 ## Field of View (FOV) in Optics Explained
 
