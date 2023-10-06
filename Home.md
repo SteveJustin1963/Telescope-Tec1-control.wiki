@@ -203,8 +203,26 @@ Note: Before attempting to attach the camera to the telescope, it is recommended
 
 ## I cant get the camera plane to focus
 
-In a Newtonian reflector telescope, the primary mirror reflects light gathered by the objective mirror (at the front of the telescope) to a focal point. The focal plane is the position where the light converges to form a sharp image. If the focal plane is located too far inside the telescope tube, you need to bring it closer to the eyepiece or camera for proper focusing. By raising the main mirror, you effectively move the focal point closer to the eyepiece or camera. This adjustment compensates for the discrepancy you described and should allow you to achieve focus with the camera.
+n a Newtonian reflector telescope, achieving focus with a camera can be challenging due to the extra distance between the primary mirror and the camera's image sensor. This extra distance can make it difficult to reach the camera's focal plane.
+
+To address this issue, you can use a barlow lens. A barlow lens is a type of optical element that effectively increases the focal length of the telescope. It acts as a focal length multiplier, which means it extends the distance between the primary mirror and the focal plane. By adding a barlow lens, you can effectively move the focal plane closer to the camera, making it easier to achieve focus.
+
+Here's how a barlow lens can help with camera focus in a Newtonian reflector telescope:
+
+Insert the barlow lens into the telescope's focuser before attaching the camera.
+
+The barlow lens increases the effective focal length of the telescope, which reduces the distance between the primary mirror and the camera's image sensor.
+
+This adjustment compensates for the extra distance introduced by the camera's flange-to-focal-plane distance and any other accessories you may be using.
+
+With the barlow lens in place, you should be able to achieve focus with the camera by adjusting the telescope's focuser.
+
+Keep in mind that using a barlow lens may affect the field of view and magnification of your telescope, so you may need to make additional adjustments to achieve the desired framing and image size. Additionally, it's essential to use a quality barlow lens to maintain image quality and minimize optical aberrations. 
+
+remove >>>>>>>In a Newtonian reflector telescope, the primary mirror reflects light gathered by the objective mirror (at the front of the telescope) to a focal point. The focal plane is the position where the light converges to form a sharp image. If the focal plane is located too far inside the telescope tube, you need to bring it closer to the eyepiece or camera for proper focusing. By raising the main mirror, you effectively move the focal point closer to the eyepiece or camera. This adjustment compensates for the discrepancy you described and should allow you to achieve focus with the camera.
 Thus when using a camera (DSLR etc) with a Newtonian reflector, achieving focus can be difficult due to the extra distance inside the camera required to reach the image sensor. The flange to focal plane distance of a camera and the thickness of the T-adapter add about 49mm of distance. Refractor telescopes have a 90° diagonal that adds to the overall focal length of the scope, but this is not the case with Newtonian reflectors, which have the focuser at the front of the telescope via a diagonal mirror. While Newtonian reflectors are less popular for astrophotography, a Newtonian astrograph is designed for astrophotography and can achieve focus with a DSLR attached by positioning the primary mirror about 2" closer to the secondary mirror (or lifting it), creating an extra 2" after the focuser tube. Another option to achieve focus is to use a barlow lens in the focuser, which is a focal length multiplier. While capturing bright objects with short exposures is possible with the Celestron First Scope (is a 76mm (3”) f/3.95 Newtonian reflector with a focal length of 300mm and a spherical primary mirror) , longer exposures for dimmer objects require a telescope with an equatorial tracking mount to counteract Earth's spin.
+>>>>>>>>>>
+
 
 ## Can you use x2 magnification Barlow lenses together?
 To calculate magnification in a telescope, the formula used is Telescope Focal Length divided by Eyepiece Focal length equals Magnification factor. The focal length of the telescope is denoted as ft and the focal length of the eyepiece is denoted as fe. For instance, if a telescope has a focal length of 1,000 mm and a 25mm eyepiece is used, the magnification is 40X. If a 10mm eyepiece is used instead, the magnification becomes 100X.
