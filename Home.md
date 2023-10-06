@@ -19,6 +19,38 @@ In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-We
 
 Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer using MINT (a forth), ASM code and Stellarium software via a serial line.
 
+# the telescope
+## The magnification 
+of a telescope is a measure of how much an object is enlarged by the telescope. A higher magnification allows you to see more detail in an object, but it also makes the image dimmer and reduces the field of view.
+
+The magnification of a telescope is determined by the focal length of the telescope and the focal length of the eyepiece. It is calculated using the formula:
+```Magnification = (Telescope focal length) / (Eyepiece focal length)```
+For example, if you have a telescope with a focal length of 1000mm and an eyepiece with a focal length of 25mm, the magnification would be ```40x (1000 / 25 = 40).```
+To see detail in an object, you will need a magnification that is high enough to resolve the details of the object. The amount of magnification you need will depend on the size and distance of the object, as well as the quality of the telescope and eyepiece. In general, a magnification of 50-100x is sufficient to see detail in most objects, but some objects may require higher magnifications. It is important to note that using too much magnification can actually make the image worse, as the image can become distorted and blurry due to atmospheric conditions and the limitations of the telescope and eyepiece.
+
+## Astigmatism 
+is a type of optical aberration that occurs when the image of a point object is not focused to a single point, but instead appears as a line or elongated shape. It is caused by the different curvatures of the lens or mirror in a telescope or camera lens. It is most commonly caused by an asymmetry in the curvature of the lens or mirror, which causes light to be focused differently in different directions. Astigmatism can be corrected by using a special lens called a "corrective lens" which compensates for the asymmetry of the primary lens or mirror.
+Astigmatism is often present in combination with other types of aberrations, such as spherical aberration and chromatic aberration. It can be corrected with a combination of lenses, mirrors, or other optical elements in a telescope or camera lens. It also can be corrected by using special software during image processing. Astigmatism can be measured by using a special device called a "star test" which consists of shining a point source of light through the lens and observing its shape on a screen or detector.
+
+## Astigmatism is a common problem in reflector telescopes, 
+which use mirrors instead of lenses to gather and focus light. In a reflector telescope, astigmatism is caused by the mirror being deformed or not having a perfect parabolic shape, which can cause the light to be focused differently in different directions. This results in an elongated or distorted image. Astigmatism can also be caused by misalignment of the mirror in the telescope's optical train, which can cause the light to be focused differently in different directions.
+Astigmatism can be corrected in a reflector telescope by adjusting the mirror cell, which holds the mirror in place, to ensure that the mirror is properly aligned and has the correct shape. It can also be corrected by using a special lens or mirror called a "corrective lens" which compensates for the asymmetry of the primary mirror. Additionally, special software can be used during image processing to correct the astigmatism caused by the imperfect shape of the mirror.
+It's worth mentioning that Astigmatism is not unique to reflectors, refractor telescopes also can have it, but it occurs less frequently in refractors because the lenses are less likely to deform, and also the lens is less likely to be misaligned in the optical train.
+
+## Astigmatism test in a reflector telescope:
+- Star test: This is the most common method for testing astigmatism in a reflector telescope. It involves shining a point source of light, such as a bright star, through the telescope and observing the shape of the image on a screen or detector. If the image is elongated or distorted, it is likely that the telescope has astigmatism.
+- Knife-edge test: This test involves placing a thin blade or wire across the telescope's aperture and observing the shape of the shadow it casts. If the shadow is distorted or elongated, it is likely that the telescope has astigmatism.
+- Ronchi test: This test involves using a special device called a Ronchi grating, which consists of a series of parallel lines, to observe the image of the telescope's aperture. If the image is distorted or elongated, it is likely that the telescope has astigmatism.
+- Foucault test: This test involves shining a point source of light through the telescope and observing the shape of the image on a screen or detector. It is similar to the star test, but it also uses a knife-edge to measure the shape of the shadow that the mirror casts.
+
+It's worth noting that astigmatism testing is best done in the dark, under good seeing conditions, and with a bright star as the target. Also, it is important to keep in mind that astigmatism is not the only aberration that can cause the image to be distorted, so it's best to check for other types of aberrations as well.
+
+https://www.skyatnightmagazine.com/advice/how-to-star-test-a-telescope/
+
+
+
+
+
 # Lenses
 
 ## Telescope Eyepiece 
@@ -553,34 +585,6 @@ To calculate this, you would use the formula:
 Plugging in the values for Alpha Centauri A and the eyepiece field of view, you get:
 ```(0.007 arcseconds) / (2.46 arcseconds) = 0.003 inches = 0.0762 millimeters```
 Keep in mind that this is just an estimate, and the actual size of Alpha Centauri A in the eyepiece may vary depending on the specifics of the telescope and eyepiece.
-
-## The magnification 
-of a telescope is a measure of how much an object is enlarged by the telescope. A higher magnification allows you to see more detail in an object, but it also makes the image dimmer and reduces the field of view.
-
-The magnification of a telescope is determined by the focal length of the telescope and the focal length of the eyepiece. It is calculated using the formula:
-```Magnification = (Telescope focal length) / (Eyepiece focal length)```
-For example, if you have a telescope with a focal length of 1000mm and an eyepiece with a focal length of 25mm, the magnification would be ```40x (1000 / 25 = 40).```
-To see detail in an object, you will need a magnification that is high enough to resolve the details of the object. The amount of magnification you need will depend on the size and distance of the object, as well as the quality of the telescope and eyepiece. In general, a magnification of 50-100x is sufficient to see detail in most objects, but some objects may require higher magnifications. It is important to note that using too much magnification can actually make the image worse, as the image can become distorted and blurry due to atmospheric conditions and the limitations of the telescope and eyepiece.
-
-## Astigmatism 
-is a type of optical aberration that occurs when the image of a point object is not focused to a single point, but instead appears as a line or elongated shape. It is caused by the different curvatures of the lens or mirror in a telescope or camera lens. It is most commonly caused by an asymmetry in the curvature of the lens or mirror, which causes light to be focused differently in different directions. Astigmatism can be corrected by using a special lens called a "corrective lens" which compensates for the asymmetry of the primary lens or mirror.
-Astigmatism is often present in combination with other types of aberrations, such as spherical aberration and chromatic aberration. It can be corrected with a combination of lenses, mirrors, or other optical elements in a telescope or camera lens. It also can be corrected by using special software during image processing. Astigmatism can be measured by using a special device called a "star test" which consists of shining a point source of light through the lens and observing its shape on a screen or detector.
-
-## Astigmatism is a common problem in reflector telescopes, 
-which use mirrors instead of lenses to gather and focus light. In a reflector telescope, astigmatism is caused by the mirror being deformed or not having a perfect parabolic shape, which can cause the light to be focused differently in different directions. This results in an elongated or distorted image. Astigmatism can also be caused by misalignment of the mirror in the telescope's optical train, which can cause the light to be focused differently in different directions.
-Astigmatism can be corrected in a reflector telescope by adjusting the mirror cell, which holds the mirror in place, to ensure that the mirror is properly aligned and has the correct shape. It can also be corrected by using a special lens or mirror called a "corrective lens" which compensates for the asymmetry of the primary mirror. Additionally, special software can be used during image processing to correct the astigmatism caused by the imperfect shape of the mirror.
-It's worth mentioning that Astigmatism is not unique to reflectors, refractor telescopes also can have it, but it occurs less frequently in refractors because the lenses are less likely to deform, and also the lens is less likely to be misaligned in the optical train.
-
-## Astigmatism test in a reflector telescope:
-- Star test: This is the most common method for testing astigmatism in a reflector telescope. It involves shining a point source of light, such as a bright star, through the telescope and observing the shape of the image on a screen or detector. If the image is elongated or distorted, it is likely that the telescope has astigmatism.
-- Knife-edge test: This test involves placing a thin blade or wire across the telescope's aperture and observing the shape of the shadow it casts. If the shadow is distorted or elongated, it is likely that the telescope has astigmatism.
-- Ronchi test: This test involves using a special device called a Ronchi grating, which consists of a series of parallel lines, to observe the image of the telescope's aperture. If the image is distorted or elongated, it is likely that the telescope has astigmatism.
-- Foucault test: This test involves shining a point source of light through the telescope and observing the shape of the image on a screen or detector. It is similar to the star test, but it also uses a knife-edge to measure the shape of the shadow that the mirror casts.
-
-It's worth noting that astigmatism testing is best done in the dark, under good seeing conditions, and with a bright star as the target. Also, it is important to keep in mind that astigmatism is not the only aberration that can cause the image to be distorted, so it's best to check for other types of aberrations as well.
-
-https://www.skyatnightmagazine.com/advice/how-to-star-test-a-telescope/
-
 
 
 
