@@ -1,3 +1,5 @@
+## In the beginning
+
 The Bible emphasize God's role as the Creator of the heavens and the earth. Here are a few passages that support this:
 
 1. **Genesis 1:1:** "In the beginning, God created the heavens and the earth."
