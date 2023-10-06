@@ -3,51 +3,69 @@
 
 With the blessings of our Father God the I AM, and in dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and his friends built their own 8-inch reflector telescope by hand. In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my father's attention. It was for Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. Now, 42 years later, I hope to control this old telescope with a TEC-1 single board computer and with MINT and ASM code, and with Stellarium star maps and serial code software, to continue my father's legacy in the field of astronomy which I too now share.
 
-## Field of view (FOV) 
-is a measure of the amount of sky that is visible through a telescope or other optical instrument at a given moment. It is usually expressed in degrees, arcminutes, or arcseconds. The field of view is determined by a combination of factors, including the focal length of the telescope, the size of the eyepiece, and the eyepiece's field of view. A larger field of view allows you to see a wider area of the sky at once, while a smaller field of view allows you to see a narrower, more detailed area.
-In general, telescopes with shorter focal lengths (such as refractors) have wider fields of view, while telescopes with longer focal lengths (such as reflectors) have narrower fields of view. Eyepieces also have an impact on the field of view. Eyepieces with a wider field of view will produce a wider field of view in the telescope, while eyepieces with a narrower field of view will produce a narrower field of view. The field of view is an important consideration for astronomers, as it determines how much of the sky can be seen at once. It is also important for photographers, as it determines the size of the area that can be captured in a single photograph.
-To find the angular field of view through a telescope eyepiece, you need to know the eyepiece's field of view and the telescope's focal ratio. The angular field of view of an eyepiece is usually marked on the eyepiece itself or in the manufacturer's specifications. If you don't have this information, you can estimate the angular field of view by using the formula:
-```Angular field of view (in arcseconds) = (Eyepiece field of view in degrees) / (206265 / Focal ratio)```
-For a 35mm eyepiece with a field of view of 50 degrees and a telescope with a focal ratio of f/5, the angular field of view would be approximately:
-```(50 degrees) / (206265 / 5) = 2.46 arcseconds```
-Keep in mind that this is just an estimate, and the actual field of view may vary slightly depending on the eyepiece and telescope.
+## Field of View (FOV) in Optics Explained
 
-## The field of view (FOV) of an eyepiece 
-is another important characteristic. It is defined as the angular size of the area of the sky that can be seen through the eyepiece. The FOV is determined by the design of the eyepiece and its optics. Eyepieces with a wide field of view will allow you to see more of the sky at once, but the image may appear less sharp than with an eyepiece with a narrower field of view. A common measure of FOV is the `Apparent Field of View (AFoV)`, is the angular size of the sky, in degrees, that appears in the eyepiece.
+**Field of View (FOV)** is a fundamental concept in optical instruments such as telescopes. It describes the extent of the observable sky or scene at any given instance. Depending on the context, FOV is commonly expressed in degrees, arcminutes, or arcseconds. Several factors influence the FOV, including the telescope's focal length, the size of the eyepiece, and the inherent FOV of the eyepiece itself.
 
-An eyepiece is typically composed of multiple lens elements, some eyepiece designs include 
-- Plössl, 
-- Kellner 
-- and Orthoscopic. 
-Each of these designs have their own advantages and disadvantages, such as level of sharpness, distortion, or field of view.
+- A broader FOV translates to a wider sky or scene observation, whereas a narrower FOV offers a detailed, albeit restricted, view.
 
-An interesting feature of some eyepiece designs is the ability to adjust the `eye relief`, which is the distance between the eyepiece and the observer's eye for which the full field of view is visible. This is useful for eyeglass wearers, or anyone who has trouble getting their eye close enough to the eyepiece. The construction of an eyepiece has an important impact on the visual performance, some eyepieces are made of high-quality glass, while others are made of plastic. Eyepieces that are made of high-quality glass will typically have better visual performance, and will be more durable, but they may be more expensive.
-Finally, there are also a variety of eyepiece accessories such as barlow lens, or a T-adapter for eyepiece projection photography, that can enhance the functionality of a telescope eyepiece.
+- Shorter focal length telescopes, like refractors, generally possess a more extensive FOV. In contrast, longer focal length telescopes, such as reflectors, have a more constricted FOV.
 
+- The eyepiece plays a significant role in determining FOV. Eyepieces with a more expansive FOV result in broader views, while those with a tighter FOV lead to limited views.
 
-## The Apparent Field of View (AFoV) 
-of an eyepiece is the angular size of the sky, in degrees, that appears in the eyepiece. It can be calculated using the formula:
-```
-AFoV = 2 * arcsin (NA / (2 * f / D))
-where:
-NA is the numerical aperture of the eyepiece
-f is the focal ratio of the telescope (f/D)
-D is the diameter of the objective lens or primary mirror (in this case, 200 mm)
-For a telescope with a focal ratio of f/5 and a 200 mm primary mirror, the focal length is:
-f = D / f/D = 200mm / 5 = 40mm
+- For astronomy enthusiasts, FOV indicates the portion of the sky observable at once. For photographers, it dictates the expanse of the scene that can be captured.
 
-- For a numerical aperture of 0.45:
-AFoV = 2 * arcsin (0.45 / (2 * 40 / 200)) = 2 * arcsin (0.45 / 0.4) = 2 * arcsin (1.125) = approximately 46.0 degrees
-- For a numerical aperture of 0.7
-AFoV = 2 * arcsin (0.7 / (2 * 40 / 200)) = 2 * arcsin (0.7 / 0.4) = 2 * arcsin (1.75) = approximately 66.7 degrees
-```
+## Determining Angular Field of View
 
-It's worth noting that this formula is an approximation, and that actual apparent field of view can vary due to different factors such as lens quality, manufacturing variations and lens coatings. The formula only gives an estimate of the field of view, that can be considered as a reference. The Apparent Field of View (AFoV) of an eyepiece can vary depending on the design and quality of the eyepiece, as well as the focal ratio and aperture of the telescope it is used with. Generally, professional telescope eyepieces have a wider apparent field of view than standard eyepieces.
-For a telescope with an f/5 focal ratio and a 200 mm primary mirror, an AFoV of 46-67 degrees, as calculated previously, can be considered within the normal range for an eyepiece with a standard design and quality. For comparison, a professional eyepiece used with this telescope can have an AFoV of around 60-70 degrees or more, depending on the specific eyepiece and the manufacturers design.
-However, as previously stated, AFoV varies between different eyepieces designs, some eyepieces designs can have a wider FOV, such as the wide-angle eyepieces, others can have a smaller FOV but with better sharpness, such as the orthoscopic eyepieces.
-Keep in mind that the apparent field of view is just one of the many factors that determine the quality of an eyepiece and a telescope. Other factors such as sharpness, distortion, and eye relief are also important to consider.
+To compute the **angular field of view** when using a telescope eyepiece, you need the eyepiece's FOV and the telescope's focal ratio (f/number). Here's the formula:
 
+\[ \text{Angular FOV (arcseconds)} = \frac{\text{Eyepiece FOV in degrees}}{206265 / \text{Focal ratio}} \]
 
+For instance, consider a 35mm eyepiece with a 50-degree FOV used on a telescope with a focal ratio of f/5:
+
+\[ \frac{50 \text{ degrees}}{206265 / 5} \approx 2.46 \text{ arcseconds} \]
+
+It's important to understand that this value is a rough estimate. The true FOV might differ due to the unique attributes of each eyepiece and telescope.
+
+## Insight into Eyepieces
+
+**Eyepieces** are pivotal in establishing FOV and other optical properties. There are multiple eyepiece designs available, such as Plössl, Kellner, and Orthoscopic. Each design has its strengths and weaknesses, especially concerning sharpness, distortion, and FOV.
+
+Some eyepieces come with adjustable **eye relief**. This refers to the optimal distance between the eyepiece and the viewer's eye to achieve the full FOV. Adjustable eye relief is especially beneficial for those wearing eyeglasses or those who might find it challenging to get close to the eyepiece.
+
+The material from which an eyepiece is made can influence its performance. Generally, eyepieces crafted from high-quality glass deliver superior visual clarity and longevity compared to their plastic counterparts, though they might be pricier.
+
+## True Field of View (TFoV) Explained with a Reflector Telescope
+
+Observing the vastness of the night sky with a telescope is a breathtaking experience, and one of the factors that significantly impacts what you can see is the True Field of View (TFoV). TFoV tells you the portion of the sky or any distant scene that's visible at a given moment when you look through the telescope using a specific eyepiece. Typically expressed in degrees, a larger TFoV lets you observe a more expansive segment of the sky.
+
+The **Apparent Field of View (AFoV)** is an intrinsic characteristic of the eyepiece, representing the perceived "width" of the view when peering through just that eyepiece. But to truly discern the section of the sky you'll be observing when combining that eyepiece with a particular telescope, you need to work out the TFoV.
+
+To find TFoV:
+
+\[ \text{TFoV (in degrees)} = \frac{\text{AFoV (in degrees)}}{\text{Magnification}} \]
+
+And for magnification, which determines how much larger a celestial object appears compared to its naked-eye observation, you use:
+
+\[ \text{Magnification} = \frac{\text{Focal length of the telescope}}{\text{Focal length of the eyepiece}} \]
+
+### Practical Example with a Reflector Telescope:
+
+Let's utilize a reflector telescope with specifications of 200mm aperture and f/5 focal ratio, which translates to a focal length of 1000mm. Pairing this with an eyepiece that has a focal length of 25mm and an AFoV of 50 degrees, we get:
+
+1. Calculating the magnification:
+
+\[ \text{Magnification} = \frac{1000mm}{25mm} = 40x \]
+
+Objects will appear 40 times larger through this telescope than they would when observed with the naked eye.
+
+2. Determining the TFoV:
+
+\[ \text{TFoV} = \frac{50 \text{ degrees}}{40} = 1.25 \text{ degrees} \]
+
+So, when you use this eyepiece with your reflector telescope, you'll capture a section of the sky that's 1.25 degrees in width. To put this into perspective, the full moon spans roughly half a degree. This means you'd be gazing upon an area approximately two and a half times wider than the full moon.
+
+In wrapping up, grasping the concept of TFoV is instrumental in setting expectations for what can be seen through a specific telescope and eyepiece combination. It's a key metric for anyone passionate about stargazing, be it a hobbyist or a seasoned astronomer.
 
 ## Counter chip
 - https://www.google.com/search?q=74HC590&rlz=1C1FKPE_en-GBAU984AU984&sourceid=chrome&ie=UTF-8
