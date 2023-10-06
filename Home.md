@@ -13,7 +13,7 @@ The Bible emphasize God's role as the Creator of the heavens and the earth. Here
 These verses emphasize the divine role of God as the Creator of the heavens and the earth and provide a scriptural basis for expressing gratitude towards Him for His creative work.
 
  
-In dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and his friends built their own 8-inch reflector telescope by hand. 
+In dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and club friends built their own 8-inch reflector telescope by hand. 
 
 In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my attention as a lover of all science and then my father's attention. It was from Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. 
 
