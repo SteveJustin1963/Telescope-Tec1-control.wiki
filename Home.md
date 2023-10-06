@@ -19,6 +19,9 @@ In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-We
 
 Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer using MINT (a forth), ASM code and Stellarium software via a serial line.
 
+# Lenses
+
+
 ## Field of View (FOV) in Optics Explained
 
 **Field of View (FOV)** is a fundamental concept in optical instruments such as telescopes. It describes the extent of the observable sky or scene at any given instance. Depending on the context, FOV is commonly expressed in degrees, arcminutes, or arcseconds. Several factors influence the FOV, including the telescope's focal length, the size of the eyepiece, and the inherent FOV of the eyepiece itself.
@@ -83,7 +86,12 @@ So, when you use this eyepiece with your reflector telescope, you'll capture a s
 
 In wrapping up, grasping the concept of TFoV is instrumental in setting expectations for what can be seen through a specific telescope and eyepiece combination. It's a key metric for anyone passionate about stargazing, be it a hobbyist or a seasoned astronomer.
 
-## Counter chip
+
+# Counting
+- Alternative to counting pulses from variable R, use a cap, C
+- https://www.instructables.com/Simple-Capaitance-Meter/
+- convert code to c `count-scm.c`
+- we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
 - https://www.google.com/search?q=74HC590&rlz=1C1FKPE_en-GBAU984AU984&sourceid=chrome&ie=UTF-8
 - Encoder counter chip https://www.usdigital.com/products/accessories/interfaces/ics/
 
@@ -142,11 +150,6 @@ If you're interested in this type of modification, I would recommend seeking the
 
  
 
-## Alternative to counting pulses from variable R, use a cap, C
-- https://www.instructables.com/Simple-Capaitance-Meter/
-- convert code to c `count-scm.c`
-
-we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
 
 
 
