@@ -49,8 +49,6 @@ https://www.skyatnightmagazine.com/advice/how-to-star-test-a-telescope/
 
 
 
-
-
 # Lenses
 
 ## Telescope Eyepiece 
@@ -220,6 +218,11 @@ The diffraction limit of a telescope is given by the formula Θ = 1.22λ/D, wher
 When observing the moon, reflected starlight consisting of multiple wavelengths must be taken into account. A convenient way to calculate angular resolution is the Dawes' Limit, named after amateur astronomer W.R. Dawes. The limit is based on the smallest separation at which two point sources can be distinguished from one another, and it depends on the aperture of the telescope. The Dawes' Limit for a telescope with an aperture of D in millimeters is 4.56/D in arcseconds. For example, a 100mm telescope has a Dawes' Limit of approximately 0.46 arcseconds, meaning the smallest detail that can be resolved is around 0.46 arcseconds in size.
 
 # Sensor
+
+
+## Lucky-Imaging 
+- https://github.com/SteveJustin1963/tec-SCOPE-Lucky-Imaging
+
 
 ## "H-alpha rich targets" 
 refers to astronomical objects that emit strong light in the hydrogen-alpha (H-alpha) spectral line. This line corresponds to the transition of an electron from the third energy level to the second energy level of a hydrogen atom, and is usually observed at a wavelength of 656.3 nanometers in the red part of the visible spectrum.
@@ -589,8 +592,6 @@ Keep in mind that this is just an estimate, and the actual size of Alpha Centaur
 
 
 
-## Lucky-Imaging 
-- https://github.com/SteveJustin1963/tec-SCOPE-Lucky-Imaging
 
 
 ## Local sidereal time 
