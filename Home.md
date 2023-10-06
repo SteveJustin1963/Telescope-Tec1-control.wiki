@@ -19,7 +19,7 @@ In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-We
 
 Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer using MINT (a forth), ASM code and Stellarium software via a serial line.
 
-# the telescope
+# Telescope
 ## The magnification 
 of a telescope is a measure of how much an object is enlarged by the telescope. A higher magnification allows you to see more detail in an object, but it also makes the image dimmer and reduces the field of view.
 
