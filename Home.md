@@ -1,11 +1,3 @@
-Magnification= 
-25mm
-1000mm
-​
- =40x
-
-
-
 ## In the beginning
 
 The Bible emphasize God's role as the Creator of the heavens and the earth. Here are a few passages that support this:
