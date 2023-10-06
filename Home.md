@@ -1,4 +1,4 @@
-## In the beginning
+# In the beginning
 
 The Bible emphasize God's role as the Creator of the heavens and the earth. Here are a few passages that support this:
 
@@ -20,7 +20,6 @@ In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-We
 Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer using MINT (a forth), ASM code and Stellarium software via a serial line.
 
 # Lenses
-
 
 ## Field of View (FOV) in Optics Explained
 
@@ -87,72 +86,6 @@ So, when you use this eyepiece with your reflector telescope, you'll capture a s
 In wrapping up, grasping the concept of TFoV is instrumental in setting expectations for what can be seen through a specific telescope and eyepiece combination. It's a key metric for anyone passionate about stargazing, be it a hobbyist or a seasoned astronomer.
 
 
-# Counting
-- Alternative to counting pulses from variable R, use a cap, C
-- https://www.instructables.com/Simple-Capaitance-Meter/
-- convert code to c `count-scm.c`
-- we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
-- https://www.google.com/search?q=74HC590&rlz=1C1FKPE_en-GBAU984AU984&sourceid=chrome&ie=UTF-8
-- Encoder counter chip https://www.usdigital.com/products/accessories/interfaces/ics/
-
-
-## To use a Canon M100 camera on a Newtonian reflector telescope, 
-you will need to attach the camera to the telescope using an adapter. Here are the steps you can follow:
-- Obtain an T-ring adapter: T-ring adapters are designed to connect a specific type of camera (in this case a Canon M100) to a standard telescope T-thread. You can purchase a T-ring adapter for the Canon M100 camera from a camera or telescope accessory retailer.
-- Attach the T-ring to the camera: The T-ring will screw onto the camera's lens mount in place of the lens.
-- Attach the T-ring to the telescope: Once the T-ring is attached to the camera, you can attach the T-ring to the telescope by screwing it onto the T-thread on the telescope's focuser.
-- Focus the telescope: The next step is to focus the telescope so that the image of the night sky is in focus on the camera's sensor. You can do this by adjusting the focuser knob or by using a Bahtinov mask. https://en.wikipedia.org/wiki/Bahtinov_mask
-- Set the camera's settings: Once the camera is attached to the telescope, you can set the camera's settings such as ISO, aperture, and shutter speed. Make sure to use a low ISO and a high shutter speed to minimize noise and capture clear images.
-- Take photos or video: You can now take photos or video of the night sky through the telescope. To get the best results, you may need to experiment with different camera settings and take several shots to find the best combination.
-
-Note: Before attempting to attach the camera to the telescope, it is recommended that you familiarize yourself with the basic operations of both the camera and the telescope. If you are new to astrophotography, it may also be helpful to consult a book or online resources to learn more about the best practices and techniques for capturing photos of the night sky.
-
-## I cant get the camera plane to focus
-
-In a Newtonian reflector telescope, the primary mirror reflects light gathered by the objective mirror (at the front of the telescope) to a focal point. The focal plane is the position where the light converges to form a sharp image. If the focal plane is located too far inside the telescope tube, you need to bring it closer to the eyepiece or camera for proper focusing. By raising the main mirror, you effectively move the focal point closer to the eyepiece or camera. This adjustment compensates for the discrepancy you described and should allow you to achieve focus with the camera.
-Thus when using a camera (DSLR etc) with a Newtonian reflector, achieving focus can be difficult due to the extra distance inside the camera required to reach the image sensor. The flange to focal plane distance of a camera and the thickness of the T-adapter add about 49mm of distance. Refractor telescopes have a 90° diagonal that adds to the overall focal length of the scope, but this is not the case with Newtonian reflectors, which have the focuser at the front of the telescope via a diagonal mirror. While Newtonian reflectors are less popular for astrophotography, a Newtonian astrograph is designed for astrophotography and can achieve focus with a DSLR attached by positioning the primary mirror about 2" closer to the secondary mirror (or lifting it), creating an extra 2" after the focuser tube. Another option to achieve focus is to use a barlow lens in the focuser, which is a focal length multiplier. While capturing bright objects with short exposures is possible with the Celestron First Scope (is a 76mm (3”) f/3.95 Newtonian reflector with a focal length of 300mm and a spherical primary mirror) , longer exposures for dimmer objects require a telescope with an equatorial tracking mount to counteract Earth's spin.
-
-## Can you use x2 magnification Barlow lenses together?
-To calculate magnification in a telescope, the formula used is Telescope Focal Length divided by Eyepiece Focal length equals Magnification factor. The focal length of the telescope is denoted as ft and the focal length of the eyepiece is denoted as fe. For instance, if a telescope has a focal length of 1,000 mm and a 25mm eyepiece is used, the magnification is 40X. If a 10mm eyepiece is used instead, the magnification becomes 100X.
-
-A Barlow lens increases the effective focal length of the telescope. For example, using a 2X Barlow with a 1,000mm focal length telescope is equivalent to having a telescope with a focal length of 2,000mm. With the previous examples, if a 2X Barlow is used with a 25mm eyepiece, the magnification becomes 80X, and with a 10mm eyepiece, the magnification becomes 200X. Two Barlows can be stacked with a 10mm eyepiece to achieve a magnification of 400X, and three Barlows can be stacked to achieve a magnification of 800X.
-
-However, there is a limitation to increasing magnification, namely angular resolution. When light waves pass through the aperture of a telescope, they experience diffraction, creating interference patterns that degrade image quality. Angular resolution, measured in degrees, minutes, and seconds, quantifies the maximum size of an object that can be resolved. For instance, the apparent size of the sun and the moon, despite having vastly different actual sizes, are both around 1/2 of 1° in angular size from Earth.
-
-The diffraction limit of a telescope is given by the formula Θ = 1.22λ/D, where Θ is the diffraction limit, λ is the wavelength of the light being diffracted, and D is the aperture diameter of the telescope. Wavelength is an important factor in determining diffraction limitation since it determines the level of interference created. For example, if a 100mm telescope is used to observe the moon, the diffraction limit for light with a wavelength of 400nm is about 1.00657″. This means the smallest detail that can be resolved is approximately 1 arcsecond in size. Using trigonometry, it can be determined that at a distance of 384,000 km (the distance to the moon), an object with an angular size of 1.00657" would be approximately 1.87395 km in size. If red light is used instead, the diffraction limit becomes 1.7615″, and the smallest object that can be resolved is approximately 3.27936 km in size. but is not entirely accurate. The diffraction limit depends on the wavelength of light being used, but it is not accurate to say that the smallest object that can be resolved is approximately 3.27936 km in size. The smallest detail that can be resolved is still determined by the diffraction limit, but the apparent size of an object will depend on its actual size and distance from the observer.
-
-When observing the moon, reflected starlight consisting of multiple wavelengths must be taken into account. A convenient way to calculate angular resolution is the Dawes' Limit, named after amateur astronomer W.R. Dawes. The limit is based on the smallest separation at which two point sources can be distinguished from one another, and it depends on the aperture of the telescope. The Dawes' Limit for a telescope with an aperture of D in millimeters is 4.56/D in arcseconds. For example, a 100mm telescope has a Dawes' Limit of approximately 0.46 arcseconds, meaning the smallest detail that can be resolved is around 0.46 arcseconds in size.
-
-
-## "H-alpha rich targets" 
-refers to astronomical objects that emit strong light in the hydrogen-alpha (H-alpha) spectral line. This line corresponds to the transition of an electron from the third energy level to the second energy level of a hydrogen atom, and is usually observed at a wavelength of 656.3 nanometers in the red part of the visible spectrum.
-
-In astronomy, H-alpha emission is often used as a diagnostic of various physical processes occurring in astronomical objects, such as star formation, ionized gas emission, and activity in galactic nuclei. Hence, objects that are considered "H-alpha rich" are typically those that emit a significant amount of light in this line, and are often the focus of study in fields such as astrophysics and cosmology.
-
-## To modify a Digital Single Lens Reflex (DSLR) camera to work better with H-alpha rich targets, 
-you would need to add a specialized filter that blocks out most of the visible light and only allows the H-alpha light to pass through to the camera's sensor. This type of filter is called an H-alpha filter, and it is specifically designed to enhance the camera's ability to capture images of astronomical objects that emit strong H-alpha light.
-
-There are several ways to add an H-alpha filter to your DSLR camera:
-- Clip-in filter: This is a filter that can be easily clipped onto the front of your camera lens. The advantage of this type of filter is that it's quick and easy to install, and you can remove it just as easily when you're done with your observations.
-- Internal filter: This type of filter is installed inside the camera body, between the lens and the sensor. The advantage of an internal filter is that it's always in place, so you don't have to worry about installing or removing it.
-- Dedicated astro-modified camera: Some camera manufacturers offer specialized astro-modified versions of their cameras that include an internal H-alpha filter. These cameras are specifically designed for astrophotography and offer excellent performance when it comes to capturing images of H-alpha rich targets.
-
-Please note that modifying your camera in any way may void its warranty, and it's important to understand the limitations and potential risks associated with this type of modification before proceeding. Additionally, it's also important to consider other factors, such as the quality of your lens and the stability of your mount, that can affect the quality of your astrophotography.
-
-## Removing the infrared (IR) filter from the main sensor of a DSLR camera 
-can also improve its performance with H-alpha rich targets. The IR filter is typically installed in front of the camera's sensor to block out IR light, which can cause unwanted artifacts in images taken with the camera. However, this filter also blocks out some of the light in the H-alpha wavelength range, which can reduce the camera's sensitivity to H-alpha light.
-
-By removing the IR filter, the camera's sensitivity to H-alpha light can be increased, allowing it to capture more detailed images of H-alpha rich targets. This type of modification is often referred to as "astro-modification" or "IR-modification," and it is a popular choice among amateur and professional astrophotographers.
-
-However, it's important to note that removing the IR filter from your camera can also result in increased sensitivity to IR light, which can cause unwanted artifacts in your images, such as color shifts and halos around bright objects. Additionally, this type of modification is not recommended for amateur photographers as it requires a high level of technical skill and knowledge, and can result in permanent damage to the camera if not done correctly.
-
-If you're interested in this type of modification, I would recommend seeking the help of a professional camera technician or a specialized astro-modification service. These professionals have the necessary tools and expertise to safely remove the IR filter and modify your camera for optimal performance with H-alpha rich targets.
-
- 
-
-
-
-
 ## Convert a DVD/CD-ROM lens mechanism into an eyepiece 
 - https://www.instructables.com/How-to-make-a-eyepiece-for-telescope/
 ![image](https://user-images.githubusercontent.com/58069246/211810295-89b8375f-4bbb-4390-8c8d-e2ea61d7648e.png)
@@ -201,6 +134,73 @@ Eyepieces vary greatly in price, from simple $49 eyepieces, to $1000 Tele Vue br
 
 Also (https://www.bintel.com.au/product-category/eyepieces-and-barlows/)
  
+
+
+# Counting
+- Alternative to counting pulses from variable R, use a cap, C
+- https://www.instructables.com/Simple-Capaitance-Meter/
+- convert code to c `count-scm.c`
+- we need a 555 cct to measure cap vale and turn it into pulses, then in the same way feed it into tec1 like the variable r pulses.
+- https://www.google.com/search?q=74HC590&rlz=1C1FKPE_en-GBAU984AU984&sourceid=chrome&ie=UTF-8
+- Encoder counter chip https://www.usdigital.com/products/accessories/interfaces/ics/
+
+# Camera
+## To use a Canon M100 camera on a Newtonian reflector telescope, 
+you will need to attach the camera to the telescope using an adapter. Here are the steps you can follow:
+- Obtain an T-ring adapter: T-ring adapters are designed to connect a specific type of camera (in this case a Canon M100) to a standard telescope T-thread. You can purchase a T-ring adapter for the Canon M100 camera from a camera or telescope accessory retailer.
+- Attach the T-ring to the camera: The T-ring will screw onto the camera's lens mount in place of the lens.
+- Attach the T-ring to the telescope: Once the T-ring is attached to the camera, you can attach the T-ring to the telescope by screwing it onto the T-thread on the telescope's focuser.
+- Focus the telescope: The next step is to focus the telescope so that the image of the night sky is in focus on the camera's sensor. You can do this by adjusting the focuser knob or by using a Bahtinov mask. https://en.wikipedia.org/wiki/Bahtinov_mask
+- Set the camera's settings: Once the camera is attached to the telescope, you can set the camera's settings such as ISO, aperture, and shutter speed. Make sure to use a low ISO and a high shutter speed to minimize noise and capture clear images.
+- Take photos or video: You can now take photos or video of the night sky through the telescope. To get the best results, you may need to experiment with different camera settings and take several shots to find the best combination.
+
+Note: Before attempting to attach the camera to the telescope, it is recommended that you familiarize yourself with the basic operations of both the camera and the telescope. If you are new to astrophotography, it may also be helpful to consult a book or online resources to learn more about the best practices and techniques for capturing photos of the night sky.
+
+## I cant get the camera plane to focus
+
+In a Newtonian reflector telescope, the primary mirror reflects light gathered by the objective mirror (at the front of the telescope) to a focal point. The focal plane is the position where the light converges to form a sharp image. If the focal plane is located too far inside the telescope tube, you need to bring it closer to the eyepiece or camera for proper focusing. By raising the main mirror, you effectively move the focal point closer to the eyepiece or camera. This adjustment compensates for the discrepancy you described and should allow you to achieve focus with the camera.
+Thus when using a camera (DSLR etc) with a Newtonian reflector, achieving focus can be difficult due to the extra distance inside the camera required to reach the image sensor. The flange to focal plane distance of a camera and the thickness of the T-adapter add about 49mm of distance. Refractor telescopes have a 90° diagonal that adds to the overall focal length of the scope, but this is not the case with Newtonian reflectors, which have the focuser at the front of the telescope via a diagonal mirror. While Newtonian reflectors are less popular for astrophotography, a Newtonian astrograph is designed for astrophotography and can achieve focus with a DSLR attached by positioning the primary mirror about 2" closer to the secondary mirror (or lifting it), creating an extra 2" after the focuser tube. Another option to achieve focus is to use a barlow lens in the focuser, which is a focal length multiplier. While capturing bright objects with short exposures is possible with the Celestron First Scope (is a 76mm (3”) f/3.95 Newtonian reflector with a focal length of 300mm and a spherical primary mirror) , longer exposures for dimmer objects require a telescope with an equatorial tracking mount to counteract Earth's spin.
+
+## Can you use x2 magnification Barlow lenses together?
+To calculate magnification in a telescope, the formula used is Telescope Focal Length divided by Eyepiece Focal length equals Magnification factor. The focal length of the telescope is denoted as ft and the focal length of the eyepiece is denoted as fe. For instance, if a telescope has a focal length of 1,000 mm and a 25mm eyepiece is used, the magnification is 40X. If a 10mm eyepiece is used instead, the magnification becomes 100X.
+
+A Barlow lens increases the effective focal length of the telescope. For example, using a 2X Barlow with a 1,000mm focal length telescope is equivalent to having a telescope with a focal length of 2,000mm. With the previous examples, if a 2X Barlow is used with a 25mm eyepiece, the magnification becomes 80X, and with a 10mm eyepiece, the magnification becomes 200X. Two Barlows can be stacked with a 10mm eyepiece to achieve a magnification of 400X, and three Barlows can be stacked to achieve a magnification of 800X.
+
+However, there is a limitation to increasing magnification, namely angular resolution. When light waves pass through the aperture of a telescope, they experience diffraction, creating interference patterns that degrade image quality. Angular resolution, measured in degrees, minutes, and seconds, quantifies the maximum size of an object that can be resolved. For instance, the apparent size of the sun and the moon, despite having vastly different actual sizes, are both around 1/2 of 1° in angular size from Earth.
+
+The diffraction limit of a telescope is given by the formula Θ = 1.22λ/D, where Θ is the diffraction limit, λ is the wavelength of the light being diffracted, and D is the aperture diameter of the telescope. Wavelength is an important factor in determining diffraction limitation since it determines the level of interference created. For example, if a 100mm telescope is used to observe the moon, the diffraction limit for light with a wavelength of 400nm is about 1.00657″. This means the smallest detail that can be resolved is approximately 1 arcsecond in size. Using trigonometry, it can be determined that at a distance of 384,000 km (the distance to the moon), an object with an angular size of 1.00657" would be approximately 1.87395 km in size. If red light is used instead, the diffraction limit becomes 1.7615″, and the smallest object that can be resolved is approximately 3.27936 km in size. but is not entirely accurate. The diffraction limit depends on the wavelength of light being used, but it is not accurate to say that the smallest object that can be resolved is approximately 3.27936 km in size. The smallest detail that can be resolved is still determined by the diffraction limit, but the apparent size of an object will depend on its actual size and distance from the observer.
+
+When observing the moon, reflected starlight consisting of multiple wavelengths must be taken into account. A convenient way to calculate angular resolution is the Dawes' Limit, named after amateur astronomer W.R. Dawes. The limit is based on the smallest separation at which two point sources can be distinguished from one another, and it depends on the aperture of the telescope. The Dawes' Limit for a telescope with an aperture of D in millimeters is 4.56/D in arcseconds. For example, a 100mm telescope has a Dawes' Limit of approximately 0.46 arcseconds, meaning the smallest detail that can be resolved is around 0.46 arcseconds in size.
+
+# Targets
+## "H-alpha rich targets" 
+refers to astronomical objects that emit strong light in the hydrogen-alpha (H-alpha) spectral line. This line corresponds to the transition of an electron from the third energy level to the second energy level of a hydrogen atom, and is usually observed at a wavelength of 656.3 nanometers in the red part of the visible spectrum.
+
+In astronomy, H-alpha emission is often used as a diagnostic of various physical processes occurring in astronomical objects, such as star formation, ionized gas emission, and activity in galactic nuclei. Hence, objects that are considered "H-alpha rich" are typically those that emit a significant amount of light in this line, and are often the focus of study in fields such as astrophysics and cosmology.
+
+## To modify a Digital Single Lens Reflex (DSLR) camera to work better with H-alpha rich targets, 
+you would need to add a specialized filter that blocks out most of the visible light and only allows the H-alpha light to pass through to the camera's sensor. This type of filter is called an H-alpha filter, and it is specifically designed to enhance the camera's ability to capture images of astronomical objects that emit strong H-alpha light.
+
+There are several ways to add an H-alpha filter to your DSLR camera:
+- Clip-in filter: This is a filter that can be easily clipped onto the front of your camera lens. The advantage of this type of filter is that it's quick and easy to install, and you can remove it just as easily when you're done with your observations.
+- Internal filter: This type of filter is installed inside the camera body, between the lens and the sensor. The advantage of an internal filter is that it's always in place, so you don't have to worry about installing or removing it.
+- Dedicated astro-modified camera: Some camera manufacturers offer specialized astro-modified versions of their cameras that include an internal H-alpha filter. These cameras are specifically designed for astrophotography and offer excellent performance when it comes to capturing images of H-alpha rich targets.
+
+Please note that modifying your camera in any way may void its warranty, and it's important to understand the limitations and potential risks associated with this type of modification before proceeding. Additionally, it's also important to consider other factors, such as the quality of your lens and the stability of your mount, that can affect the quality of your astrophotography.
+
+## Removing the infrared (IR) filter from the main sensor of a DSLR camera 
+can also improve its performance with H-alpha rich targets. The IR filter is typically installed in front of the camera's sensor to block out IR light, which can cause unwanted artifacts in images taken with the camera. However, this filter also blocks out some of the light in the H-alpha wavelength range, which can reduce the camera's sensitivity to H-alpha light.
+
+By removing the IR filter, the camera's sensitivity to H-alpha light can be increased, allowing it to capture more detailed images of H-alpha rich targets. This type of modification is often referred to as "astro-modification" or "IR-modification," and it is a popular choice among amateur and professional astrophotographers.
+
+However, it's important to note that removing the IR filter from your camera can also result in increased sensitivity to IR light, which can cause unwanted artifacts in your images, such as color shifts and halos around bright objects. Additionally, this type of modification is not recommended for amateur photographers as it requires a high level of technical skill and knowledge, and can result in permanent damage to the camera if not done correctly.
+
+If you're interested in this type of modification, I would recommend seeking the help of a professional camera technician or a specialized astro-modification service. These professionals have the necessary tools and expertise to safely remove the IR filter and modify your camera for optimal performance with H-alpha rich targets.
+
+ 
+
+
+
 
 
 ## Photo Detector Array, 
