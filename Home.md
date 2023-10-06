@@ -21,6 +21,21 @@ Now, 42 years later, I hope to continue my father's legacy and interest in astro
 
 # Lenses
 
+## Telescope Eyepiece 
+is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by `increasing the apparent size of the image` that the objective lens or mirror forms, which makes the image appear closer and larger.
+
+The `magnification` of an eyepiece is determined by the `ratio of the telescope's focal length to the focal length of the eyepiece`. 
+For example, 
+- an eyepiece with a focal length of 10 mm 
+- used in a telescope with a focal length of 1000 mm 
+- would have a magnification of 100x (1000/10). 
+This means that an object viewed through the telescope would appear `100 times closer` than it would with the naked eye.
+
+
+
+
+
+
 ## Field of View (FOV) in Optics Explained
 
 **Field of View (FOV)** is a fundamental concept in optical instruments such as telescopes. It describes the extent of the observable sky or scene at any given instance. Depending on the context, FOV is commonly expressed in degrees, arcminutes, or arcseconds. Several factors influence the FOV, including the telescope's focal length, the size of the eyepiece, and the inherent FOV of the eyepiece itself.
@@ -304,19 +319,6 @@ experiment
 - Compare the results of this experiment with previous studies of the same double star system.
 
 This experiment allows you to study the variability of light emitted by a double star system to gain insight into the physical processes taking place within the stars, while testing the ability of the BPW34 photodiode to detect weak light signals over a wide wavelength range and comparing the results with other studies, instruments such as CCD camera, and even with the naked eye to get a better understanding of the performance of the sensor and the influence of the other factors in the final results.
-
-
-## Telescope Eyepiece 
-is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by `increasing the apparent size of the image` that the objective lens or mirror forms, which makes the image appear closer and larger.
-
-The `magnification` of an eyepiece is determined by the `ratio of the telescope's focal length to the focal length of the eyepiece`. 
-For example, 
-- an eyepiece with a focal length of 10 mm 
-- used in a telescope with a focal length of 1000 mm 
-- would have a magnification of 100x (1000/10). 
-This means that an object viewed through the telescope would appear `100 times closer` than it would with the naked eye.
-
-
 
 
 
