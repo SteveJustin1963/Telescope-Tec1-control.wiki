@@ -195,9 +195,22 @@ you will need to attach the camera to the telescope using an adapter. Here are t
 
 Note: Before attempting to attach the camera to the telescope, it is recommended that you familiarize yourself with the basic operations of both the camera and the telescope. If you are new to astrophotography, it may also be helpful to consult a book or online resources to learn more about the best practices and techniques for capturing photos of the night sky.
 
-## I cant get the camera plane to focus
+## Camera plane to focus
+In a Newtonian reflector telescope, the primary mirror reflects light collected by the objective mirror at the front of the telescope towards a focal point. This focal point is where the light converges to create a sharp image. When the focal plane is situated too deep within the telescope tube, achieving proper focus for a camera or eyepiece becomes challenging.
 
-n a Newtonian reflector telescope, achieving focus with a camera can be challenging due to the extra distance between the primary mirror and the camera's image sensor. This extra distance can make it difficult to reach the camera's focal plane.
+To address this issue, you have a couple of options. One approach is to adjust the position of the primary mirror by raising it. This adjustment effectively shifts the focal point closer to the eyepiece or camera, allowing for proper focusing. Alternatively, you can use a barlow lens, which extends the effective focal length of the telescope, thereby compensating for the discrepancy in focal distance.
+
+When using a camera, such as a DSLR, with a Newtonian reflector, achieving focus can be complicated due to the additional distance required to reach the camera's image sensor. This added distance results from factors like the flange-to-focal-plane distance of the camera and the thickness of the T-adapter, which collectively add approximately 49mm of extra space.
+
+It's worth noting that refractor telescopes often incorporate a 90° diagonal mirror, which contributes to the overall focal length of the scope. In contrast, Newtonian reflectors position the focuser at the front of the telescope via a diagonal mirror. This distinction means that achieving focus with a Newtonian reflector can be more challenging for certain astrophotography applications.
+
+While Newtonian reflectors are somewhat less popular for astrophotography, specialized Newtonian astrographs are designed explicitly for this purpose. These astrographs can achieve focus with a DSLR camera attached by adjusting the primary mirror to be about 2 inches closer to the secondary mirror or by lifting it, effectively creating an additional 2 inches of distance after the focuser tube.
+
+Another practical option for achieving focus is to utilize a barlow lens within the focuser. A barlow lens serves as a focal length multiplier, assisting in achieving the desired focal length for capturing celestial objects. While it's possible to capture bright objects with short exposures using telescopes like the Celestron First Scope, capturing dimmer objects typically necessitates the use of a telescope equipped with an equatorial tracking mount to compensate for the Earth's rotation during long exposures.
+
+
+
+In a Newtonian reflector telescope, achieving focus with a camera can be challenging due to the extra distance between the primary mirror and the camera's image sensor. This extra distance can make it difficult to reach the camera's focal plane.
 
 To address this issue, you can use a barlow lens. A barlow lens is a type of optical element that effectively increases the focal length of the telescope. It acts as a focal length multiplier, which means it extends the distance between the primary mirror and the focal plane. By adding a barlow lens, you can effectively move the focal plane closer to the camera, making it easier to achieve focus.
 
@@ -213,9 +226,25 @@ With the barlow lens in place, you should be able to achieve focus with the came
 
 Keep in mind that using a barlow lens may affect the field of view and magnification of your telescope, so you may need to make additional adjustments to achieve the desired framing and image size. Additionally, it's essential to use a quality barlow lens to maintain image quality and minimize optical aberrations. 
 
-remove >>>>>>>In a Newtonian reflector telescope, the primary mirror reflects light gathered by the objective mirror (at the front of the telescope) to a focal point. The focal plane is the position where the light converges to form a sharp image. If the focal plane is located too far inside the telescope tube, you need to bring it closer to the eyepiece or camera for proper focusing. By raising the main mirror, you effectively move the focal point closer to the eyepiece or camera. This adjustment compensates for the discrepancy you described and should allow you to achieve focus with the camera.
-Thus when using a camera (DSLR etc) with a Newtonian reflector, achieving focus can be difficult due to the extra distance inside the camera required to reach the image sensor. The flange to focal plane distance of a camera and the thickness of the T-adapter add about 49mm of distance. Refractor telescopes have a 90° diagonal that adds to the overall focal length of the scope, but this is not the case with Newtonian reflectors, which have the focuser at the front of the telescope via a diagonal mirror. While Newtonian reflectors are less popular for astrophotography, a Newtonian astrograph is designed for astrophotography and can achieve focus with a DSLR attached by positioning the primary mirror about 2" closer to the secondary mirror (or lifting it), creating an extra 2" after the focuser tube. Another option to achieve focus is to use a barlow lens in the focuser, which is a focal length multiplier. While capturing bright objects with short exposures is possible with the Celestron First Scope (is a 76mm (3”) f/3.95 Newtonian reflector with a focal length of 300mm and a spherical primary mirror) , longer exposures for dimmer objects require a telescope with an equatorial tracking mount to counteract Earth's spin.
->>>>>>>>>>
+## EOS adapters
+and accessories designed specifically for astrophotography with Canon EOS cameras. These adapters allow you to connect your Canon EOS camera to a telescope, camera lens, or other astronomical equipment for capturing images of celestial objects. Here are some common types of EOS adapters for astrophotography:
+
+1. **T-Ring and T-Adapter:** A T-ring is a basic adapter that replaces the camera lens and attaches directly to your Canon EOS camera body. It has a standard T-thread (42mm diameter) that allows you to connect it to various T-adapters or other telescope accessories. The T-adapter is then used to attach the camera to a telescope's focuser or eyepiece holder.
+
+2. **Prime Focus Adapter:** A prime focus adapter is similar to a T-adapter but is designed to connect your Canon EOS camera directly to the telescope's focuser, eliminating the need for additional eyepieces. This setup allows for prime focus astrophotography, where the camera's image sensor becomes the focal plane.
+
+3. **Barlow Lens:** You can use a Barlow lens in conjunction with a T-adapter to increase the effective focal length of your telescope, which can be useful for capturing distant celestial objects. A Barlow lens effectively magnifies the image.
+
+4. **Field Flatteners and Reducers:** Depending on the telescope and camera setup, you may need field flatteners or reducers to correct for optical aberrations and achieve a flat field of view, which is essential for high-quality astrophotography.
+
+5. **Autoguiders:** Some EOS cameras can be used as autoguiders in astrophotography setups. Autoguiders help maintain precise tracking of celestial objects during long exposure imaging. Special adapters and software may be required for autoguiding with a Canon EOS camera.
+
+6. **Filter Wheels:** For astrophotography, you may want to use filter wheels with your EOS camera to capture images in specific wavelengths or reduce light pollution. These wheels can be attached using adapters.
+
+7. **Remote Shutter Release and Intervalometers:** While not adapters per se, remote shutter release cables or wireless remotes are essential for minimizing camera shake during long exposures in astrophotography. Intervalometers can be used for automated exposure sequences.
+
+The specific adapter you need will depend on your telescope or camera lens, the type of astrophotography you want to pursue, and your Canon EOS camera model. Be sure to check the compatibility of the adapter and accessories with your camera and telescope before making a purchase. Additionally, consider factors such as focal length, field of view, and image scale when choosing the right adapter for your astrophotography setup.
+
 
 
 ## Can you use x2 magnification Barlow lenses together?
