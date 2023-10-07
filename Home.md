@@ -254,7 +254,36 @@ A Barlow lens increases the effective focal length of the telescope. For example
 
 However, there is a limitation to increasing magnification, namely angular resolution. When light waves pass through the aperture of a telescope, they experience diffraction, creating interference patterns that degrade image quality. Angular resolution, measured in degrees, minutes, and seconds, quantifies the maximum size of an object that can be resolved. For instance, the apparent size of the sun and the moon, despite having vastly different actual sizes, are both around 1/2 of 1° in angular size from Earth.
 
-The diffraction limit of a telescope is given by the formula Θ = 1.22λ/D, where Θ is the diffraction limit, λ is the wavelength of the light being diffracted, and D is the aperture diameter of the telescope. Wavelength is an important factor in determining diffraction limitation since it determines the level of interference created. For example, if a 100mm telescope is used to observe the moon, the diffraction limit for light with a wavelength of 400nm is about 1.00657″. This means the smallest detail that can be resolved is approximately 1 arcsecond in size. Using trigonometry, it can be determined that at a distance of 384,000 km (the distance to the moon), an object with an angular size of 1.00657" would be approximately 1.87395 km in size. If red light is used instead, the diffraction limit becomes 1.7615″, and the smallest object that can be resolved is approximately 3.27936 km in size. but is not entirely accurate. The diffraction limit depends on the wavelength of light being used, but it is not accurate to say that the smallest object that can be resolved is approximately 3.27936 km in size. The smallest detail that can be resolved is still determined by the diffraction limit, but the apparent size of an object will depend on its actual size and distance from the observer.
+The diffraction limit of a telescope is determined by the formula Θ = 1.22λ/D, where Θ represents the diffraction limit in angular size (measured in arcseconds), λ is the wavelength of the light being diffracted, and D is the aperture diameter of the telescope. This formula quantifies the smallest angular separation that can be resolved by the telescope.
+
+It's important to note that the diffraction limit, as calculated by this formula, defines the smallest angular size that can be distinguished in the telescope's image. However, this limit does not directly specify the size of objects being observed. The apparent size of objects in the observed scene depends on both their actual physical dimensions and their distance from the observer.
+
+Therefore, altering the wavelength of light used in observations may indeed affect the diffraction limit, but it does not alter the actual size of the objects under observation. Objects of varying sizes and distances will appear differently in the telescope's field of view, but the diffraction limit serves as a fundamental constraint on the finest details that can be resolved in terms of angular separation.
+
+Suppose you are using a telescope with an aperture diameter (D) of 100mm to observe the moon. The diffraction limit (Θ) for light with a wavelength (λ) of 400nm (blue light) can be calculated using the formula Θ = 1.22λ/D:
+
+Θ = 1.22 * (400nm) / 100mm = 4.88 arcseconds (″)
+
+This means that under ideal conditions and using blue light, your telescope can distinguish details on the moon down to an angular size of approximately 4.88 arcseconds.
+
+Now, let's consider what this means for the apparent size of lunar features. The moon's average distance from Earth is about 384,000 kilometers. At this distance, an object with an angular size of 4.88 arcseconds would correspond to a physical size of approximately 1.87 kilometers.
+
+So, with your 100mm aperture telescope and blue light, you can resolve lunar features down to approximately 1.87 kilometers in size at the moon's distance.
+
+Please note that this example demonstrates how the diffraction limit can be applied to calculate the angular size of objects on the moon that your telescope can resolve. It doesn't take into account the variations in lunar features' sizes or the specific characteristics of lunar observation.
+
+
+
+## Dawes' limit 
+wiki: is a formula to express the maximum resolving power of a microscope or telescope.[1] It is so named after its discoverer, William Rutter Dawes ,[2] although it is also credited to Lord Rayleigh.
+
+The formula takes different forms depending on the units.
+
+R = 4.56/D	D in inches, R in arcseconds
+R = 11.6/D	D in centimeters, R in arcseconds
+where	D is the diameter of the main lens (aperture)
+R is the resolving power of the instrument
+
 
 When observing the moon, reflected starlight consisting of multiple wavelengths must be taken into account. A convenient way to calculate angular resolution is the Dawes' Limit, named after amateur astronomer W.R. Dawes. The limit is based on the smallest separation at which two point sources can be distinguished from one another, and it depends on the aperture of the telescope. The Dawes' Limit for a telescope with an aperture of D in millimeters is 4.56/D in arcseconds. For example, a 100mm telescope has a Dawes' Limit of approximately 0.46 arcseconds, meaning the smallest detail that can be resolved is around 0.46 arcseconds in size.
 
@@ -742,6 +771,13 @@ I always intended to add buffered serial interrupts to the MINT code, and the fi
 chat with Peter Forth: I am interested in using the Planetarium software and the NodeMCU ESP8266 for an astronomy project. I am a member of the Win32forth group, which includes astronomers such as Michel, Iruata Souza, and Roland Herrera. Michel Jean, a professor from Canada, has started his own version of Stellarium on ForthWin. I own an Arduino Mega2560, which I have used to control a Mearm robot and other projects. I believe it would be easy to use this device to control a stepper motor drive for a 2-axis telescope mount.
 
 There are many people in the group who are interested in astronomy and creating graphs related to celestial objects. I am excited to work on this project and learn more about astronomy and the use of technology in this field.
+
+
+
+
+
+
+
 
 
 
