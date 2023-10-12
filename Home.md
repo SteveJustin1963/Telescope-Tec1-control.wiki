@@ -19,7 +19,40 @@ In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-We
 
 Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer using MINT (a forth), ASM code and Stellarium software via a serial line.
 
-# Telescope
+# Reflector telescopes 
+also known as reflecting telescopes or Newtonian telescopes, are a type of optical telescope that uses mirrors to gather and focus light. They have a fascinating history, work on a principle different from refractor telescopes, and are often associated with the Dobsonian mount, which makes them more accessible for amateur astronomers.
+
+**History of the Reflector Telescope:**
+The reflector telescope was invented by Sir Isaac Newton in 1668. Newton was trying to address some of the limitations of the refracting telescopes of his time, which used lenses to bend and focus light. These refractors suffered from chromatic aberration, which resulted in colored fringes around objects and reduced image clarity.
+
+Newton's innovation was to replace the lens at the front of the telescope with a curved mirror, known as the primary mirror. This mirror reflected light to a focus point, where a smaller, flat mirror, known as the secondary mirror, redirected the light to an eyepiece or camera. This design eliminated chromatic aberration, offering superior image quality compared to refractors.
+
+**How a Reflector Telescope Works:**
+A reflector telescope works on the principle of reflection rather than refraction. Here's a step-by-step explanation of how it functions:
+
+1. **Primary Mirror:** Light from a distant object enters the telescope and strikes the primary mirror, which is typically a concave, parabolic mirror. This mirror collects and reflects the incoming light toward a focus point.
+
+2. **Secondary Mirror:** The primary mirror's focus point is where the secondary mirror is placed. The secondary mirror is flat and positioned at an angle to reflect the focused light out of the side of the telescope.
+
+3. **Eyepiece or Camera:** The focused light then travels to an eyepiece or camera at the side of the telescope tube. The eyepiece magnifies the image formed by the primary and secondary mirrors, allowing the observer to view the object.
+
+4. **Adjustable Components:** Reflector telescopes often have adjustable components, such as the primary mirror's tilt or the secondary mirror's position, to fine-tune the focus and collimation (alignment of optical elements) for optimal image quality.
+
+**The Dobsonian Telescope:**
+The Dobsonian telescope, or "Dob" for short, is not a type of telescope but rather a type of mounting system for reflector telescopes. It was popularized by amateur astronomer John Dobson in the 1960s. The Dobsonian mount is known for its simplicity and stability, making it an excellent choice for amateur astronomers.
+
+Key features of a Dobsonian telescope:
+
+- **Altitude-Azimuth Mount:** Dobsonian telescopes use a simple alt-azimuth mount that allows for easy manual tracking of celestial objects. This makes them user-friendly, especially for beginners.
+
+- **Sturdy Base:** Dobsonian mounts have a stable and low-profile base, which makes them easy to set up and move around. They are often made from materials like wood or metal.
+
+- **Large Aperture:** Many Dobsonian telescopes feature large primary mirrors, providing excellent light-gathering capabilities, which make them suitable for deep-sky observations.
+
+In summary, reflector telescopes have a rich history dating back to Sir Isaac Newton and work by using mirrors to gather and focus light. The Dobsonian mount is a popular choice for amateur astronomers, offering ease of use and affordability, particularly for those interested in deep-sky observations.
+
+
+
 ## The magnification 
 of a telescope is a measure of how much an object is enlarged by the telescope. A higher magnification allows you to see more detail in an object, but it also makes the image dimmer and reduces the field of view.
 
