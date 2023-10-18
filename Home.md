@@ -811,6 +811,10 @@ There are many people in the group who are interested in astronomy and creating 
 
 
 
+## 8254
+
+https://www.tutorialspoint.com/microprocessor/microprocessor_intel_8253_programmable_interval_timer.htm
+
 
 
 
