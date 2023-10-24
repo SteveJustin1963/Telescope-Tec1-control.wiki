@@ -8,7 +8,7 @@ The Bible emphasize God's role as the Creator of the heavens and the earth. Here
 
 3. **Isaiah 40:28:** "Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth."
 
-4. **Nehemiah 9:6:** "You alone are the LORD. You made the heavens, even the highest heavens, and all their starry host, the earth and all that is on it, the seas and all that is in them. You give life to everything, and the multitudes of heaven worship you."
+4. **Nehemiah 9:6:** "You alone are the LORD. You made the heavens, even the highest heavens, and all their starry host, the earth and all that is on it, the seas and all that is in them. You give life to everything, and the multitudes of heaven worship you." (Evidence for benevolent ET's)
 
 These verses emphasize the divine role of God as the Creator of the heavens and the earth and provide a scriptural basis for expressing gratitude towards Him for His creative work.
 
