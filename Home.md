@@ -809,7 +809,7 @@ There are many people in the group who are interested in astronomy and creating 
 
 https://www.tutorialspoint.com/microprocessor/microprocessor_intel_8253_programmable_interval_timer.htm
 
-## concept of poor sharpness on-axis in the context of optical systems, such as telescopes and eyepieces.
+## Poor sharpness on-axis 
 
 First, let's define a few terms:
 
@@ -849,7 +849,8 @@ The exact mathematics to quantify these aberrations would depend on the specific
 
 In practice, assessing poor sharpness on-axis often involves visual inspection and comparison rather than precise mathematical calculations. Advanced optical testing equipment and techniques may be required for a more detailed analysis of eyepiece performance.
 
-## Chromatic aberration in eyepieces, including lateral and fringe chromatic aberrations
+## Chromatic aberration in eyepieces, 
+including lateral and fringe chromatic aberrations
 
 
 1. **Chromatic Aberration**: Chromatic aberration is the phenomenon where different colors of light are focused at different points, causing a color fringe around the image. It occurs due to the dispersion of light, where different wavelengths of light bend by different amounts when passing through a lens or prism. The mathematical formula for chromatic aberration can be expressed as:
@@ -878,7 +879,8 @@ In eyepieces, efforts are made to minimize chromatic aberration through the use 
 
 The presence of a tiny ring of aberrant color at the edge of the field of view is a common occurrence in eyepieces and can be due to a combination of factors, including the angle of vision, lens coatings, and the design of the eyepiece. This effect can vary among eyepieces and is often more pronounced in wide-field eyepieces.
 
-## Field curvature in eyepieces and its interaction with telescopes 
+## Field curvature in eyepieces 
+and its interaction with telescopes 
 
 1. **Field Curvature**: Field curvature is a common optical aberration that results in the field of view of an optical system being curved rather than flat. This curvature can be either positive or negative, meaning that the field of view can bulge outward or inward from the center of the image. Field curvature occurs due to the geometry of the optical elements in the system, especially the curvature of lenses.
 
@@ -1211,8 +1213,6 @@ In summary, wavefront aberration is a critical aspect of optical systems, impact
 
 ## Light Scatter
 
- 
-
 Light scatter in eyepieces can significantly affect the quality of the observed image. It results from various sources, including surface roughness, reflections from lens surfaces, barrel surfaces, and lateral rays. Let's explore these aspects mathematically:
 
 **a. Surface Scatter - Roughness:**
@@ -1234,7 +1234,6 @@ In summary, understanding and controlling light scatter in eyepieces involve mat
 
 ## Design Flaws
  
-
 Design flaws in eyepieces can lead to various optical issues that affect the quality of the observed image. These flaws often have mathematical explanations and can be categorized as follows:
 
 **a. Field Stop Not in Focus:**
