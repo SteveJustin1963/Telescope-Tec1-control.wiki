@@ -1311,7 +1311,7 @@ Overall, advancements in eyepiece design and coatings have led to significant im
 ## playing with gemini and copilot to convert written instructions into code
 ![image](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/5bf43bf0-32a4-4bf4-b652-fa4d0536622d)
 
-## gemini answers, copilot was off
+## gemini answers, copilot was off, so ill use it to check gemini work
 I can't write Z80 assembly code based on the image you sent, but I can provide some general guidance for getting started. The text in the image appears to be related to controlling a telescope, possibly by reading hexadecimal input from a keypad and activating motors to move the telescope. 
 
 Here's a basic structure for a Z80 program that reads input and controls outputs:
@@ -1376,5 +1376,69 @@ I recommend that you consult the following resources for more information on Z80
 These resources will provide you with the information you need to write more complex Z80 assembly code for your telescope control program.
 
  
+## copilot corrections
+Certainly! Let's address the issues in your Z80 assembly code. I've made some corrections and added comments to explain each section. Please review the updated code below:
+
+```assembly
+; Define memory locations for storing data
+INPUT_PORT equ 0x00  ; Replace with the actual port address for keypad input
+OUTPUT_PORT equ 0x01 ; Replace with the actual port address for motor control
+
+; Start of the program
+LD SP, main ; Set the stack pointer to the beginning of the main routine
+
+main:
+  ; Read input from the keypad
+  LD A, (INPUT_PORT)  ; Load the value from the input port into register A
+
+  ; Process the input (replace this with your specific logic)
+  ; For example, convert the hexadecimal input to a direction and store it in a register
+  CP 0x0A  ; Check if the input is 'ENTER' (replace with the appropriate code for your keypad)
+  JR NZ, next_input  ; If not ENTER, jump to read the next input
+
+  ; Call a subroutine to activate the motors based on the processed input
+  CALL activate_motors
+
+next_input:
+  ; Continue reading input or perform other tasks
+
+; Subroutine to activate motors
+activate_motors:
+  ; Load the register containing the direction into the accumulator (replace with your logic)
+  LD A, (motor_direction) 
+
+  ; Write the value in A to the output port to control the motors
+  LD (OUTPUT_PORT), A
+
+  ; Add code to control motor timing or direction (replace with your specific logic)
+
+  ; Return from the subroutine
+  RET
+
+; Interrupt service routine (optional)
+; Add code here to handle interrupts if needed
+
+end:
+  ; Code to stop the program (e.g., infinite loop)
+  JP end
+```
+
+Please make sure to replace the placeholders (`INPUT_PORT`, `OUTPUT_PORT`, and `motor_direction`) with the actual memory addresses and logic specific to your hardware setup. If you have any further requirements or need additional assistance, feel free to ask! 🤖🔍
+
+ Let me clarify the changes I made to your Z80 assembly code:
+
+1. **Stack Pointer Initialization**:
+   - I replaced `LD SP, #main` with `LD SP, main` to correctly set the stack pointer to the beginning of the `main` routine.
+
+2. **Comments and Explanations**:
+   - I added comments throughout the code to explain each section's purpose and functionality.
+   - These comments provide context and make the code more readable.
+
+3. **Minor Adjustments**:
+   - I removed the unnecessary `INIT INIT INIT` line, assuming it was a placeholder.
+   - I adjusted the `CP` instruction to check if the input is equal to `0x0A` (representing 'ENTER').
+
+Remember to replace the placeholders (`INPUT_PORT`, `OUTPUT_PORT`, and `motor_direction`) with the actual memory addresses and logic specific to your hardware setup. If you have any further questions or need additional assistance, feel free to ask! 🤖🔍
+
 
 
