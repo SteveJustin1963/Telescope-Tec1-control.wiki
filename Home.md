@@ -777,10 +777,14 @@ Considering Stainless Steel Worm Tin Bronze Worm Gear Wear 1:90 Reduction Ratio 
 
 
 
-![image](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/674f8cd4-6e84-4b8d-8887-459c201a3976)
+
 
 ## Looking at the Moon, 
-has fantastic detail, brightness hurts the eye, put camera body try photograph, focal plane lower than camera, another project
+
+![image](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/674f8cd4-6e84-4b8d-8887-459c201a3976)
+
+
+It has fantastic complex detail, but the brightness hurts the eye, put camera body try photograph, focal plane lower than camera, another project
 When viewing or photographing the moon using a telescope, there are specific considerations and setups that help maximize the experience and outcome, especially when using this f/5 reflector telescope. Here's a technical brief on how to look at the moon with such a setup:
 
 ### 1. Equipment Required:
