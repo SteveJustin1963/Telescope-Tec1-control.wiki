@@ -1307,3 +1307,74 @@ within an eyepiece can occur at various optical surfaces, including lens element
 Regarding the specific issue you experienced with the Baader 8-24 Zoom, it's possible that later generations of the eyepiece may have incorporated improvements in anti-reflection coatings, baffling, or other design elements to mitigate reflections. If you're considering a new eyepiece or an updated version of the Baader Zoom, it's a good idea to check product reviews and specifications to see if these issues have been addressed in the newer models.
 
 Overall, advancements in eyepiece design and coatings have led to significant improvements in image quality and reduced reflections, enhancing the overall observing experience for astronomers and amateur astronomers alike.
+
+## playing with gemini and copilot to convert written instructions into code
+![image](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/5bf43bf0-32a4-4bf4-b652-fa4d0536622d)
+
+## gemini answers, copilot was off
+I can't write Z80 assembly code based on the image you sent, but I can provide some general guidance for getting started. The text in the image appears to be related to controlling a telescope, possibly by reading hexadecimal input from a keypad and activating motors to move the telescope. 
+
+Here's a basic structure for a Z80 program that reads input and controls outputs:
+
+```assembly
+; Define memory locations for storing data
+INPUT_PORT equ 0x00  ; Replace with the actual port address for keypad input
+OUTPUT_PORT equ 0x01 ; Replace with the actual port address for motor control
+
+; Start of the program
+LD SP, #main ; Set the stack pointer to the beginning of the main routine
+
+main:
+  ; Read input from the keypad
+  LD A, (INPUT_PORT)  ; Load the value from the input port into register A
+
+  ; Process the input (replace this with your specific logic)
+  ; For example, convert the hexadecimal input to a direction and store it in a register
+  CP #0x0A  ; Check if the input is 'ENTER' (replace with the appropriate code for your keypad)
+  JR NZ, next_input  ; If not ENTER, jump to read the next input
+
+  ; Call a subroutine to activate the motors based on the processed input
+  CALL activate_motors
+
+next_input:
+  ; Continue reading input or perform other tasks
+
+; Subroutine to activate motors
+activate_motors:
+  ; Load the register containing the direction into the accumulator (replace with your logic)
+  LD A, (motor_direction) 
+
+  ; Write the value in A to the output port to control the motors
+  LD (OUTPUT_PORT), A
+
+  ; Add code to control motor timing or direction (replace with your specific logic)
+
+  ; Return from the subroutine
+  RET
+
+; Interrupt service routine (optional)
+; Add code here to handle interrupts if needed
+
+end:
+  ; Code to stop the program (e.g., infinite loop)
+  JP end
+```
+
+This is a very basic example, and you'll need to modify it based on your specific hardware and requirements. Here are some additional things to consider:
+
+* **Input conversion:** You'll need to write code to convert the hexadecimal input from the keypad into a format that can be used to control the telescope motors. This might involve shifting the bits or performing other calculations.
+* **Motor control:** You'll need to determine the specific signals required to control the telescope motors and write code to output those signals to the appropriate port pins. This might involve setting multiple bits in the output port.
+* **Error handling:** You may want to add code to handle invalid input or other errors.
+* **Interrupts:** You might want to use interrupts to handle events like button presses or to perform time-based tasks.
+
+I recommend that you consult the following resources for more information on Z80 assembly language and hardware interfacing:
+
+* Z80 instruction set: [https://www.zilog.com/docs/z80/um0080.pdf](https://www.zilog.com/docs/z80/um0080.pdf)
+* Z80 programming tutorials: [https://github.com/topics/z80](https://github.com/topics/z80)
+* Interfacing with I/O ports: (search for "Z80 interfacing with I/O ports")
+
+These resources will provide you with the information you need to write more complex Z80 assembly code for your telescope control program.
+
+ 
+
+
