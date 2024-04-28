@@ -778,8 +778,43 @@ Considering Stainless Steel Worm Tin Bronze Worm Gear Wear 1:90 Reduction Ratio 
 
 
 
-## 3.07.2023
-Looking full moon, fantastic detail, brightness hurts the eye, put camera body try photograph, focal plane lower than camera, another project
+## Looking full moon, 
+has fantastic detail, brightness hurts the eye, put camera body try photograph, focal plane lower than camera, another project
+When viewing or photographing the moon using a telescope, there are specific considerations and setups that help maximize the experience and outcome, especially when using this f/5 reflector telescope. Here's a technical brief on how to look at the moon with such a setup:
+
+### 1. Equipment Required:
+- **f/5 Reflector Telescope**: as its a f/5 reflector, this is a shorter focal length than others, making it more compact and portable. This configuration offers a wider field of view compared to higher focal ratio telescopes.
+- **Mount**: A stable mount is needed, the dobson friction mount is easy to move but hard to slwe and it also shakes and vibrates between steetling, but a an equatorial or a robust alt-azimuth, is crucial to keep the telescope steady during viewing and photography.
+- **Eyepieces**: For visual observations, eyepieces ranging from 10mm to 25mm provide a range of magnifications that are useful for lunar observations.
+- **Barlow Lens**: Optional but useful, a Barlow lens can double or triple the effective magnification of an eyepiece. but it also move the focal plane out from the eyepiece removed for the camera to take shots. with out it u cannot get the camera to focus
+- **Camera**: For those interested in astrophotography, a DSLR or a dedicated astronomy camera can be used.
+- **Moon Filter**: To reduce the brightness of the moon and increase contrast, a moon filter can be very helpful. when u loook without the filter u feel blinded inone eye and feeling makes u ill. so use a filter
+
+### 2. Setup Procedure:
+- **Alignment**: Begin by aligning your telescope with the moon. This can be straightforward as the moon is a bright, easy-to-find target. and yes it moves fast, a few minutes and its gone
+- **Focusing**: Use a low magnification eyepiece first to center and focus the moon in your view. Once centered, you can switch to a higher magnification eyepiece or camera setup.
+- **Tracking**: If using an equatorial mount, properly align it to the celestial pole (Polaris in the Northern Hemisphere) to facilitate smooth tracking of the moon as it moves across the sky. will need the tec1 with motor control for this
+
+### 3. Viewing Techniques:
+- **Visual Observation**: Start with the lowest magnification to enjoy a wide view of the moon. Gradually increase the magnification to examine features such as craters, maria, and rilles in more detail.
+- **Photography**: Attach your camera to the telescope using an appropriate adapter. For DSLRs, use the prime focus method where the camera is attached directly to the telescope, replacing the eyepiece. The focus can be tricky to perfect and might require frequent adjustments as you shoot.
+
+### 4. Camera Setup Tips:
+- **Exposure Settings**: The moon is very bright, so start with a fast shutter speed; 1/250 to 1/500 second at ISO 100 is a good baseline. Adjust aperture and ISO accordingly based on the brightness of the moon and desired depth of field.
+- **Focus**: Autofocus may struggle with the stark contrast of the moon’s surface. Manual focus is recommended, using live view mode for finer adjustments.
+- **Image Stability**: Use a remote shutter release or the camera's built-in timer to minimize vibrations when taking pictures.
+
+### 5. Challenges:
+- **Overexposure**: The moon's surface can be very bright, making it easy to overexpose details. Experiment with different settings and possibly use HDR techniques to balance the exposure.
+- **Atmospheric Conditions**: Turbulence in the Earth’s atmosphere can blur details. Viewing during stable atmospheric conditions, or using adaptive optics if available, can improve image quality.
+
+### 6. Advanced Techniques:
+- **Stacking**: For astrophotography, taking multiple exposures and using software to stack and align them can significantly enhance the detail and reduce noise.
+- **Filters**: Experiment with different filters to enhance certain lunar surface features, like polarizing filters to manage brightness and contrast.
+
+By following these guidelines and continuously experimenting with different settings, enthusiasts can greatly enhance their lunar viewing and photography experiences using an f/5 reflector telescope.
+
+
 
 ## 1.06.2023
 Got another two massage machines and hacked out the 24v motors and proper worm drives. Test runs down to 3v and still strong draw 1 amp
