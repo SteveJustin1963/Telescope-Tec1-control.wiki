@@ -10,6 +10,20 @@ The Bible emphasize God's role as the Creator of the heavens and the earth. Here
 
 4. **Nehemiah 9:6:** "You alone are the LORD. You made the heavens, even the highest heavens, and all their starry host, the earth and all that is on it, the seas and all that is in them. You give life to everything, and the multitudes of heaven worship you." (Evidence for benevolent ET's)
 
+5. **Proverbs 3:19:** "By wisdom the LORD laid the earth’s foundations, by understanding he set the heavens in place."
+
+6. **John 1:1-3:** "In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. Through him all things were made; without him nothing was made that has been made."  
+
+7. **Colossians 1:16:** "For in him all things were created: things in heaven and things on earth, visible and invisible, whether thrones or dominions or rulers or authorities—all things were created through him and for him."
+
+8. **Job 38:4-7:** "Where were you when I laid the earth’s foundation? Tell me, if you know anything. Who determined its dimensions and stretched out its measuring line? On what were its foundations set, and who laid its cornerstone while the morning stars sang together and all the angels shouted for joy?"  
+
+9. **Psalm 33:6-9:** "By the word of the LORD the heavens were made, their starry host by the breath of his mouth. He gathers the waters of the sea into jars; he puts the deep into storehouses. Let all the earth fear the LORD; let all the people of the world revere him. For he spoke and it came to be; he commanded, and it stood firm."  
+
+10. **Romans 1:20:** "For since the creation of the world God’s invisible qualities—his eternal power and divine nature—have been clearly seen, being understood from what has been made, so that people are without excuse." 
+
+
+
 These verses emphasize the divine role of God as the Creator of the heavens and the earth and provide a scriptural basis for expressing gratitude towards Him for His creative work.
 
 ## Dedication 
