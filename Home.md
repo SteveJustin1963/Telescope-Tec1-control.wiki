@@ -17,7 +17,20 @@ In dedication to my late father, Istvan Jusztin (Stephen Justin), who was born i
 
 In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my attention as a lover of all science and then my father's attention. It was from Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. 
 
+https://github.com/SteveJustin1963/tec-SCOPE/blob/master/pics/60001257_2391077897792248_421190164065288192_n.jpg
+
+https://github.com/SteveJustin1963/tec-SCOPE/blob/master/pics/60085934_2391077877792250_104723169671118848_n.jpg
+
+https://github.com/SteveJustin1963/tec-SCOPE/blob/master/pics/60212439_2391077854458919_7335695268442013696_n.jpg
+
+
+
+
 Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer using MINT (a forth), ASM code and Stellarium software via a serial line.
+
+
+
+
 
 # Reflector telescopes 
 also known as reflecting telescopes or Newtonian telescopes, are a type of optical telescope that uses mirrors to gather and focus light. They have a fascinating history, work on a principle different from refractor telescopes, and are often associated with the Dobsonian mount, which makes them more accessible for amateur astronomers.
