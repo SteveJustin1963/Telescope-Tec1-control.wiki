@@ -8,13 +8,13 @@ The Bible emphasize God's role as the Creator of the heavens and the earth. Here
 
 3. **Isaiah 40:28:** "Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth."
 
-4. **Nehemiah 9:6:** "You alone are the LORD. You made the heavens, even the highest heavens, and all their starry host, the earth and all that is on it, the seas and all that is in them. You give life to everything, and the multitudes of heaven worship you." (Evidence for benevolent ET's)
+4. **Nehemiah 9:6:** "You alone are the LORD. You made the heavens, even the highest heavens, and all their starry host, the earth and all that is on it, the seas and all that is in them. You give life to everything, and the multitudes of heaven (ET's) worship you."  
 
 5. **Proverbs 3:19:** "By wisdom the LORD laid the earth’s foundations, by understanding he set the heavens in place."
 
 6. **John 1:1-3:** "In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. Through him all things were made; without him nothing was made that has been made."  
 
-7. **Colossians 1:16:** "For in him all things were created: things in heaven and things on earth, visible and invisible, whether thrones or dominions or rulers or authorities—all things were created through him and for him."
+7. **Colossians 1:16:** "For in him all things were created: things in heaven (ET's) and things on earth, visible and invisible, whether thrones or dominions or rulers or authorities—all things were created through him and for him."
 
 8. **Job 38:4-7:** "Where were you when I laid the earth’s foundation? Tell me, if you know anything. Who determined its dimensions and stretched out its measuring line? On what were its foundations set, and who laid its cornerstone while the morning stars sang together and all the angels shouted for joy?"  
 
