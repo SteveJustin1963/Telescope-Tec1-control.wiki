@@ -17,11 +17,15 @@ In dedication to my late father, Istvan Jusztin (Stephen Justin), who was born i
 
 In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my attention as a lover of all science and then my father's attention. It was from Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. 
 
-https://github.com/SteveJustin1963/tec-SCOPE/blob/master/pics/60001257_2391077897792248_421190164065288192_n.jpg
+ 
+![22-3](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/920a5156-6dc5-4e77-be38-949ffc51d8f4)
+![plan2](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/f43cb773-5f38-41a6-9564-097b82b14c88)
 
-https://github.com/SteveJustin1963/tec-SCOPE/blob/master/pics/60085934_2391077877792250_104723169671118848_n.jpg
+![393254191_7383482941666064_8302807179601390219_n](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/42e19063-9a10-482e-b1eb-1a4edcbba8ee)
 
-https://github.com/SteveJustin1963/tec-SCOPE/blob/master/pics/60212439_2391077854458919_7335695268442013696_n.jpg
+![60001257_2391077897792248_421190164065288192_n](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/a3840499-372d-4fd5-94e2-0bedf4ecee88)
+![60212439_2391077854458919_7335695268442013696_n](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/1376284a-9fca-407f-83e0-e4c59396604d)
+
 
 
 
