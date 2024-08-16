@@ -1,35 +1,38 @@
-# In the beginning
+ ## References
+- https://www.google.com.au/sky/
+- https://edu.kde.org/kstars/
+- https://www.indilib.org/
+- https://www.tiesncuffs.com.au/pages/custom-embroidered-patches?gclid=Cj0KCQjw-daUBhCIARIsALbkjSZYO9V_ij_ypJlVEb1Inib6CAAIR20-39V1JrN4Nm-13fe0FwE5aqgaAheQEALw_wcB
+- https://github.com/SteveJustin1963/tec-Stepper-Motor-Control
+- https://www.facebook.com/rDUINOScope/
+- https://github.com/PeterForth/Planetarium
+- https://joecreager.com/control-an-h-bridge-with-forth/
+- https://www.facebook.com/groups/623556744820045
+- https://www.facebook.com/groups/2225595150855239
+- https://www.facebook.com/Kiskunf%C3%A9legyh%C3%A1zi-Csillag%C3%A1szati-Egyes%C3%BClet-124849427661821/
+- http://stellarium.org/
+- https://www.hackster.io/neil-pollard/sky-finder-a-lego-alexa-gadget-to-discover-the-night-sky-879e46
+- https://www.instructables.com/Control-Your-Telescope-Using-Stellarium-Arduino/
+- https://www.facebook.com/profile.php?id=150875201997704&ref=br_rs
+- https://create.arduino.cc/projecthub/dEskoG/rduinoscope-4d399c
+- https://github.com/ForthWin/Forth2020UsersGroup/blob/master/ASTROLAB.F?fbclid=IwAR1WDOtVrYgl-IU7aDVg-y2659sf4HU1BfC0qWDlf0LNyo6Y_k4kRzJZ4yA
+- https://makezine.com/projects/build-a-backyard-dobsonian-telescope/
+- https://www.celestron.com/pages/celestron-pwi-telescope-control-software
+- https://www.astronomywa.net.au/different-types-of-telescope-mounts.html
+- https://onstep.groups.io/g/main/wiki/4414
+- https://www.ngc7000.com/telescope-motorization.htm
+- https://www.ngc7000.com/docu-skypikit/EN/EN_200226_DobsonPushtoBoard.pdf
+- https://asa.astronomy.org.au/
+- https://skywatcheraustralia.com.au/product/16-collapsible-dobsonian/
+- https://en.wikipedia.org/wiki/Lucky_imaging
+- https://docs.arduino.cc/built-in-examples/basics/AnalogReadSerial
+- https://electropeak.com/learn/how-to-interface-a-rotary-encoder-with-arduino/
 
-The Bible emphasize God's role as the Creator of the heavens and the earth. Here are a few passages that support this:
-
-1. **Genesis 1:1:** "In the beginning, God created the heavens and the earth."
-
-2. **Psalm 19:1:** "The heavens declare the glory of God; the skies proclaim the work of his hands."
-
-3. **Isaiah 40:28:** "Do you not know? Have you not heard? The LORD is the everlasting God, the Creator of the ends of the earth."
-
-4. **Nehemiah 9:6:** "You alone are the LORD. You made the heavens, even the highest heavens, and all their starry host, the earth and all that is on it, the seas and all that is in them. You give life to everything, and the multitudes of heaven (ET's) worship you."  
-
-5. **Proverbs 3:19:** "By wisdom the LORD laid the earth’s foundations, by understanding he set the heavens in place."
-
-6. **John 1:1-3:** "In the beginning was the Word, and the Word was with God, and the Word was God. He was with God in the beginning. Through him all things were made; without him nothing was made that has been made."  
-
-7. **Colossians 1:16:** "For in him all things were created: things in heaven (ET's) and things on earth, visible and invisible, whether thrones or dominions or rulers or authorities—all things were created through him and for him."
-
-8. **Job 38:4-7:** "Where were you when I laid the earth’s foundation? Tell me, if you know anything. Who determined its dimensions and stretched out its measuring line? On what were its foundations set, and who laid its cornerstone while the morning stars sang together and all the angels shouted for joy?"  
-
-9. **Psalm 33:6-9:** "By the word of the LORD the heavens were made, their starry host by the breath of his mouth. He gathers the waters of the sea into jars; he puts the deep into storehouses. Let all the earth fear the LORD; let all the people of the world revere him. For he spoke and it came to be; he commanded, and it stood firm."  
-
-10. **Romans 1:20:** "For since the creation of the world God’s invisible qualities—his eternal power and divine nature—have been clearly seen, being understood from what has been made, so that people are without excuse." 
 
 
 
-These verses emphasize the divine role of God as the Creator of the heavens and the earth and provide a scriptural basis for expressing gratitude towards Him for His creative work.
 
-## Dedication 
-In dedication to my late father, Istvan Jusztin (Stephen Justin), who was born in 1932 in Kiskunfélegyháza, Hungary and passed away in 2000. He emigrated to Australia in 1962. He developed a passion for astronomy in the late 1940s, when he and club friends built their own 8-inch reflector telescope by hand. I would like to acknowledge the Kiskunfélegyházi Csillagászati Egyesület, the local astronomy club in Kiskunfélegyháza, for their support and guidance back then. 
 
-In 1976, when I was 13 years old, I saw an advertisement on in the back of TV-Week that caught my attention as a lover of all science and then my father's attention. It was from Astro Optical in Crows Nest, Sydney, Australia, and it promoted the opportunity to "Make your own telescope!" My father and I decided to take on this challenge and spent the next 3 years building a 12.5-inch Fény-Vödör reflector telescope. 
 
  
 ![22-3](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/920a5156-6dc5-4e77-be38-949ffc51d8f4)
