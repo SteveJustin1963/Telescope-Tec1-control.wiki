@@ -185,15 +185,51 @@ This means that an object viewed through the telescope would appear `100 times c
 
 ## Determining Angular Field of View
 
-To compute the **angular field of view** when using a telescope eyepiece, you need the eyepiece's FOV and the telescope's focal ratio (f/number). Here's the formula:
+It seems you're working on calculating the angular field of view (FOV) in arcseconds for a telescope system using a specific eyepiece. However, the equation you've provided needs a slight correction to match typical angular FOV calculations.
 
-\[ \text{Angular FOV (arcseconds)} = \frac{\text{Eyepiece FOV in degrees}}{206265 / \text{Focal ratio}} \]
+Here’s the correct approach:
 
-For instance, consider a 35mm eyepiece with a 50-degree FOV used on a telescope with a focal ratio of f/5:
+The angular field of view (FOV) in arcseconds is typically calculated using the formula:
 
-\[ \frac{50 \text{ degrees}}{206265 / 5} \approx 2.46 \text{ arcseconds} \]
+\[
+\text{Angular FOV (arcseconds)} = \frac{\text{Eyepiece FOV in degrees}}{\text{Focal length of the telescope in mm} / \text{Eyepiece focal length in mm}} \times 206265
+\]
 
-It's important to understand that this value is a rough estimate. The true FOV might differ due to the unique attributes of each eyepiece and telescope.
+For your example:
+
+1. **Eyepiece FOV**: 50 degrees
+2. **Eyepiece Focal Length**: 35 mm
+3. **Focal Ratio**: f/5
+
+First, calculate the focal length of the telescope using the focal ratio:
+
+\[
+\text{Focal length of the telescope} = \text{Focal ratio} \times \text{Aperture (in mm)}
+\]
+
+Assuming a common aperture for a telescope, let’s say 200 mm:
+
+\[
+\text{Focal length of the telescope} = 5 \times 200 \text{ mm} = 1000 \text{ mm}
+\]
+
+Then, calculate the angular FOV in arcseconds:
+
+\[
+\text{Angular FOV (arcseconds)} = \frac{50 \text{ degrees}}{1000 \text{ mm} / 35 \text{ mm}} \times 206265
+\]
+
+\[
+\text{Angular FOV (arcseconds)} \approx \frac{50}{28.57} \times 206265
+\]
+
+\[
+\text{Angular FOV (arcseconds)} \approx 1.75 \times 206265 \approx 361 \text{ arcseconds}
+\]
+
+So, the angular field of view would be approximately 361 arcseconds.
+
+Let me know if this aligns with your understanding, or if there’s a specific detail you’d like to further explore.
 
 ## Insight into Eyepieces
 
