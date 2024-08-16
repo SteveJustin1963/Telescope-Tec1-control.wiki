@@ -184,52 +184,10 @@ This means that an object viewed through the telescope would appear `100 times c
 - For astronomy enthusiasts, FOV indicates the portion of the sky observable at once. For photographers, it dictates the expanse of the scene that can be captured.
 
 ## Determining Angular Field of View
+![image](https://github.com/user-attachments/assets/98c42d7c-d25e-4275-815d-db65e4e8229e)
 
-It seems you're working on calculating the angular field of view (FOV) in arcseconds for a telescope system using a specific eyepiece. However, the equation you've provided needs a slight correction to match typical angular FOV calculations.
+![image](https://github.com/user-attachments/assets/cf9f4275-261e-4bcd-b530-6898de14f93a)
 
-Here’s the correct approach:
-
-The angular field of view (FOV) in arcseconds is typically calculated using the formula:
-
-\[
-\text{Angular FOV (arcseconds)} = \frac{\text{Eyepiece FOV in degrees}}{\text{Focal length of the telescope in mm} / \text{Eyepiece focal length in mm}} \times 206265
-\]
-
-For your example:
-
-1. **Eyepiece FOV**: 50 degrees
-2. **Eyepiece Focal Length**: 35 mm
-3. **Focal Ratio**: f/5
-
-First, calculate the focal length of the telescope using the focal ratio:
-
-\[
-\text{Focal length of the telescope} = \text{Focal ratio} \times \text{Aperture (in mm)}
-\]
-
-Assuming a common aperture for a telescope, let’s say 200 mm:
-
-\[
-\text{Focal length of the telescope} = 5 \times 200 \text{ mm} = 1000 \text{ mm}
-\]
-
-Then, calculate the angular FOV in arcseconds:
-
-\[
-\text{Angular FOV (arcseconds)} = \frac{50 \text{ degrees}}{1000 \text{ mm} / 35 \text{ mm}} \times 206265
-\]
-
-\[
-\text{Angular FOV (arcseconds)} \approx \frac{50}{28.57} \times 206265
-\]
-
-\[
-\text{Angular FOV (arcseconds)} \approx 1.75 \times 206265 \approx 361 \text{ arcseconds}
-\]
-
-So, the angular field of view would be approximately 361 arcseconds.
-
-Let me know if this aligns with your understanding, or if there’s a specific detail you’d like to further explore.
 
 ## Insight into Eyepieces
 
