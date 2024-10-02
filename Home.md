@@ -1609,5 +1609,106 @@ If you need to work with angular values that require this level of accuracy, con
 
 In summary, while Q16.16 fixed-point format can be suitable for some applications, it may not provide the required accuracy of two decimal places for degrees, minutes, and seconds. Using floating-point representations with sufficient precision is a more practical approach for achieving the desired accuracy in angular measurements.
 
+//////////////////////////////////
+### **HN3806-AB** encoder. 
 
+The **HN3806-AB** is a rotary encoder that outputs **AB 2-phase rectangular orthogonal pulses**, which is a common type of incremental encoder signal. Here's how it works:
 
+### Key Features:
+- **AB 2-phase output**: The encoder provides two output signals, **A** and **B**, which are in quadrature (90 degrees out of phase with each other). These signals are rectangular (square wave) pulses, and the quadrature nature allows the direction of rotation to be determined.
+- **600 pulses per revolution (PPR)**: For each full revolution of the encoder shaft, the encoder outputs 600 pulses on the **A** and **B** channels. When the quadrature relationship is considered, you can effectively get **2400 counts per revolution** if you count all edges (rising and falling edges of both A and B).
+  
+### Pulse Behavior:
+- The **A** and **B** channels generate square wave signals with a fixed phase difference of 90 degrees (quadrature relationship).
+- By comparing the order of pulses from **A** and **B**, you can determine the direction of rotation.
+  - If **A** leads **B**, the shaft is rotating in one direction.
+  - If **B** leads **A**, the shaft is rotating in the opposite direction.
+
+### Counting Pulses:
+- To measure position or speed, you typically count the number of pulses generated. Depending on how the pulses are counted (single edge or all edges), you can achieve different resolutions:
+  - **600 counts per revolution** if you count only one edge (rising edge of **A**, for example).
+  - **1200 counts per revolution** if you count both rising and falling edges of **A**.
+  - **2400 counts per revolution** if you count both edges of both **A** and **B** channels.
+
+### Applications:
+This type of encoder is often used in applications requiring precise angular position feedback or speed measurement, such as:
+- Servo motor systems
+- Robotics
+- CNC machines
+- Telescopes (like in your case)
+
+### Signal Processing:
+To use this encoder, you generally need:
+- A **quadrature decoder** circuit or logic that can interpret the AB signals and provide position information.
+- You can either use dedicated hardware such as the **LS7183** or implement decoding logic in a microcontroller.
+
+ 
+
+### encoding logic 
+
+Let's break down the encoding logic you’ve provided for the **HN3806-AB** encoder and see if it's correct for quadrature decoding.
+
+### Key Components:
+- **`p`**: Represents the port number for the encoder signal **A**.
+- **`q`**: Represents the port number for the encoder signal **B**.
+- **`o`**: This is the **direction array**, which seems to hold the possible state transitions for quadrature decoding.
+
+### Quadrature Decoding Concept:
+Quadrature encoding works by detecting changes in the state of signals **A** and **B**. The key is to track the state of these signals and compare their transitions to determine the direction of rotation.
+
+- The two signals **A** and **B** can be in one of four states:
+  - 00
+  - 01
+  - 10
+  - 11
+- The **direction of movement** is determined by the transition from one state to the next:
+  - Clockwise movement results in transitions that follow a specific pattern, such as **00 → 01 → 11 → 10**.
+  - Counterclockwise movement follows the opposite pattern, such as **00 → 10 → 11 → 01**.
+
+### Decoding Logic:
+Your direction array `[0 1 -1 0 -1 0 0 1 1 0 0 -1 0 -1 1 0]` seems to map the changes in the signals from one state to the next. Each entry in this array corresponds to a combination of the previous and current state of **A** and **B** signals.
+
+Let’s verify it:
+
+- The array length is 16, which corresponds to 4 previous states and 4 current states:
+  - Previous states: `00`, `01`, `10`, `11`
+  - Current states: `00`, `01`, `10`, `11`
+
+This results in 16 possible state transitions, and your array likely maps these transitions to a direction value:
+- **1**: Clockwise (CW) movement.
+- **-1**: Counterclockwise (CCW) movement.
+- **0**: No movement or invalid transition.
+
+### Array Structure:
+Let's map the direction array based on quadrature transitions:
+
+| Previous State | Current State | Index | Direction |
+|----------------|---------------|-------|-----------|
+| 00             | 00            | 0     | 0         |
+| 00             | 01            | 1     | 1 (CW)    |
+| 00             | 10            | 2     | -1 (CCW)  |
+| 00             | 11            | 3     | 0         |
+| 01             | 00            | 4     | -1 (CCW)  |
+| 01             | 01            | 5     | 0         |
+| 01             | 10            | 6     | 0         |
+| 01             | 11            | 7     | 1 (CW)    |
+| 10             | 00            | 8     | 1 (CW)    |
+| 10             | 01            | 9     | 0         |
+| 10             | 10            | 10    | 0         |
+| 10             | 11            | 11    | -1 (CCW)  |
+| 11             | 00            | 12    | 0         |
+| 11             | 01            | 13    | -1 (CCW)  |
+| 11             | 10            | 14    | 1 (CW)    |
+| 11             | 11            | 15    | 0         |
+
+This looks correct. The mapping seems to account for valid quadrature transitions for both clockwise and counterclockwise directions, as well as cases where no movement occurs.
+
+### Conclusion:
+Yes, your encoding logic looks correct for the **HN3806-AB** encoder. The direction array appropriately captures the possible state transitions, with:
+- **1** for clockwise (CW) movement,
+- **-1** for counterclockwise (CCW) movement,
+- **0** for no movement or invalid transitions.
+
+If you implement this correctly, you should be able to detect both the direction and the amount of movement from your encoder’s quadrature signals.
+
+### x
