@@ -1,4 +1,4 @@
- ## References
+ ### References
 - https://www.google.com.au/sky/
 - https://edu.kde.org/kstars/
 - https://www.indilib.org/
@@ -53,7 +53,7 @@ Now, 42 years later, I hope to continue my father's legacy and interest in astro
 
 
 
-# Reflector telescopes 
+### Reflector telescopes 
 also known as reflecting telescopes or Newtonian telescopes, are a type of optical telescope that uses mirrors to gather and focus light. They have a fascinating history, work on a principle different from refractor telescopes, and are often associated with the Dobsonian mount, which makes them more accessible for amateur astronomers.
 
 **History of the Reflector Telescope:**
@@ -75,7 +75,7 @@ A reflector telescope works on the principle of reflection rather than refractio
 **The Dobsonian Telescope:**
 The Dobsonian telescope, or "Dob" for short, is not a type of telescope but rather a type of mounting system for reflector telescopes. It was popularized by amateur astronomer John Dobson in the 1960s. The Dobsonian mount is known for its simplicity and stability, making it an excellent choice for amateur astronomers.
 
-## mount
+### mount
 When it comes to tracking a star, **equatorial mounts** are generally better than **altazimuth mounts** for several reasons:
 
 ### 1. **Ease of Tracking**
@@ -97,7 +97,7 @@ When it comes to tracking a star, **equatorial mounts** are generally better tha
 In summary, an **equatorial mount** is better for tracking a star because it allows for more accurate and smoother tracking with minimal adjustments, particularly beneficial for long-exposure astrophotography.
 
 
-## speed
+### speed
 In the context of optical systems like telescopes and cameras, the term "speed" refers to the ability of a lens or mirror to gather light. Specifically, it indicates how quickly a lens or mirror can collect enough light to form a sufficiently exposed image. The F-number, or F-ratio, is crucial in determining this characteristic.
 
 ### Understanding F/number:
@@ -125,7 +125,7 @@ In summary, reflector telescopes have a rich history dating back to Sir Isaac Ne
 
 
 
-## The magnification 
+### The magnification 
 of a telescope is a measure of how much an object is enlarged by the telescope. A higher magnification allows you to see more detail in an object, but it also makes the image dimmer and reduces the field of view.
 
 The magnification of a telescope is determined by the focal length of the telescope and the focal length of the eyepiece. It is calculated using the formula:
@@ -133,16 +133,16 @@ The magnification of a telescope is determined by the focal length of the telesc
 For example, if you have a telescope with a focal length of 1000mm and an eyepiece with a focal length of 25mm, the magnification would be ```40x (1000 / 25 = 40).```
 To see detail in an object, you will need a magnification that is high enough to resolve the details of the object. The amount of magnification you need will depend on the size and distance of the object, as well as the quality of the telescope and eyepiece. In general, a magnification of 50-100x is sufficient to see detail in most objects, but some objects may require higher magnifications. It is important to note that using too much magnification can actually make the image worse, as the image can become distorted and blurry due to atmospheric conditions and the limitations of the telescope and eyepiece.
 
-## Astigmatism 
+### Astigmatism 
 is a type of optical aberration that occurs when the image of a point object is not focused to a single point, but instead appears as a line or elongated shape. It is caused by the different curvatures of the lens or mirror in a telescope or camera lens. It is most commonly caused by an asymmetry in the curvature of the lens or mirror, which causes light to be focused differently in different directions. Astigmatism can be corrected by using a special lens called a "corrective lens" which compensates for the asymmetry of the primary lens or mirror.
 Astigmatism is often present in combination with other types of aberrations, such as spherical aberration and chromatic aberration. It can be corrected with a combination of lenses, mirrors, or other optical elements in a telescope or camera lens. It also can be corrected by using special software during image processing. Astigmatism can be measured by using a special device called a "star test" which consists of shining a point source of light through the lens and observing its shape on a screen or detector.
 
-## Astigmatism is a common problem in reflector telescopes, 
+### Astigmatism is a common problem in reflector telescopes, 
 which use mirrors instead of lenses to gather and focus light. In a reflector telescope, astigmatism is caused by the mirror being deformed or not having a perfect parabolic shape, which can cause the light to be focused differently in different directions. This results in an elongated or distorted image. Astigmatism can also be caused by misalignment of the mirror in the telescope's optical train, which can cause the light to be focused differently in different directions.
 Astigmatism can be corrected in a reflector telescope by adjusting the mirror cell, which holds the mirror in place, to ensure that the mirror is properly aligned and has the correct shape. It can also be corrected by using a special lens or mirror called a "corrective lens" which compensates for the asymmetry of the primary mirror. Additionally, special software can be used during image processing to correct the astigmatism caused by the imperfect shape of the mirror.
 It's worth mentioning that Astigmatism is not unique to reflectors, refractor telescopes also can have it, but it occurs less frequently in refractors because the lenses are less likely to deform, and also the lens is less likely to be misaligned in the optical train.
 
-## Astigmatism test in a reflector telescope:
+### Astigmatism test in a reflector telescope:
 - Star test: This is the most common method for testing astigmatism in a reflector telescope. It involves shining a point source of light, such as a bright star, through the telescope and observing the shape of the image on a screen or detector. If the image is elongated or distorted, it is likely that the telescope has astigmatism.
 - Knife-edge test: This test involves placing a thin blade or wire across the telescope's aperture and observing the shape of the shadow it casts. If the shadow is distorted or elongated, it is likely that the telescope has astigmatism.
 - Ronchi test: This test involves using a special device called a Ronchi grating, which consists of a series of parallel lines, to observe the image of the telescope's aperture. If the image is distorted or elongated, it is likely that the telescope has astigmatism.
@@ -154,9 +154,9 @@ https://www.skyatnightmagazine.com/advice/how-to-star-test-a-telescope/
 
 
 
-# Lenses
+### Lenses
 
-## Telescope Eyepiece 
+### Telescope Eyepiece 
 is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by `increasing the apparent size of the image` that the objective lens or mirror forms, which makes the image appear closer and larger.
 
 The `magnification` of an eyepiece is determined by the `ratio of the telescope's focal length to the focal length of the eyepiece`. 
