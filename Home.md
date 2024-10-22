@@ -1711,4 +1711,129 @@ Yes, your encoding logic looks correct for the **HN3806-AB** encoder. The direct
 
 If you implement this correctly, you should be able to detect both the direction and the amount of movement from your encoder’s quadrature signals.
 
-### x
+
+
+
+
+
+![image](https://github.com/user-attachments/assets/a1cce4cb-3547-4631-a6eb-443ce61f5136)
+
+
+###single pulse encoder one shot Schmidt 
+
+  Here’s the updated Z80 assembly code that matches the setup in your new diagram. The code takes into account the use of the AND gate and the 555 timer’s reset functionality being controlled both by the Z80 and the natural pulse behavior from the rotary encoder.
+
+### Z80 Assembly Code for the New Setup
+
+```asm
+; ----------------------------------------------------------------------------
+; Z80 code to handle interrupts from a 555 timer connected to a rotary encoder.
+; The 555 timer sends an interrupt when the encoder stops, and the Z80 can 
+; also reset the 555 timer using Port 2 through an AND gate.
+; ----------------------------------------------------------------------------
+
+; Define port addresses
+LATCH_PORT   .equ 0x01     ; Port address for the 74LS373 latch
+RESET_PORT   .equ 0x02     ; Port address for controlling the reset signal to the 555 timer
+ENC_COUNT    .equ 0x8000   ; Memory address to store the current encoder count
+
+; Interrupt Service Routine (ISR) - runs when pulses from encoder stop
+ISR:
+    ; Save registers
+    push af
+    push bc
+    push de
+    push hl
+
+    ; Read the value from the latch (74LS373) to get the encoder count
+    in a, (LATCH_PORT)    ; Read the latch value into register A
+    ld (ENC_COUNT), a     ; Store the encoder count in memory
+
+    ; Optional: Reset the 555 timer via Port 2
+    ; This can be done if you want to reset the timer manually after reading
+    ld a, 0x01            ; Set the reset signal (low to reset the timer)
+    out (RESET_PORT), a   ; Send reset signal
+
+    ; Brief delay to allow the 555 to reset properly
+    call short_delay
+
+    ; Release the reset (set high) to allow the 555 timer to function again
+    ld a, 0x00            ; Release reset (high)
+    out (RESET_PORT), a   ; Send the release signal
+
+    ; Restore registers
+    pop hl
+    pop de
+    pop bc
+    pop af
+
+    ; Return from interrupt
+    ei                     ; Enable interrupts again
+    reti                   ; Return from interrupt routine
+
+; Main Program
+start:
+    di                     ; Disable interrupts during setup
+    ld a, 0                ; Initialize the encoder count
+    ld (ENC_COUNT), a      ; Store initial value at ENC_COUNT
+
+    ; Set up the interrupt vector for the ISR
+    ld hl, ISR            ; Load address of ISR into HL
+    ld a, h               ; Load high byte of ISR address into A
+    ld i, a               ; Set interrupt vector base
+
+    ei                     ; Enable interrupts
+
+main_loop:
+    ; Main loop of the program
+    ; Here, you can add code to process the encoder count or perform other tasks.
+
+    halt                   ; Halt until the next interrupt
+
+    jp main_loop           ; Loop back and continue
+
+; ----------------------------------------------------------------------------
+; Short delay routine (for timing purposes when resetting the 555 timer)
+; ----------------------------------------------------------------------------
+short_delay:
+    push af
+    ld b, 0xFF            ; Simple delay loop
+delay_loop:
+    djnz delay_loop       ; Decrement and loop
+    pop af
+    ret
+
+; ----------------------------------------------------------------------------
+; End of code
+; ----------------------------------------------------------------------------
+```
+
+### Code Explanation
+
+1. **Port Definitions**:
+   - **`LATCH_PORT`**: The port address connected to the 74LS373 latch where the encoder value is stored.
+   - **`RESET_PORT`**: The port address for controlling the reset line connected to the AND gate and the 555 timer’s reset pin.
+
+2. **Memory Address**:
+   - **`ENC_COUNT`**: The memory location where the encoder count value is stored after reading from the latch.
+
+3. **Interrupt Service Routine (ISR)**:
+   - The ISR executes when the 555 timer triggers an interrupt (e.g., when pulses stop from the rotary encoder).
+   - It reads the value from the latch (`LATCH_PORT`), isolating the encoder count and storing it in memory (`ENC_COUNT`).
+   - It optionally controls the reset of the 555 timer by sending a signal through **`RESET_PORT`**:
+     - A value of `0x01` sets the reset line low (activating the reset).
+     - A brief delay allows the reset to take effect before the line is set high again (`0x00`), allowing the 555 to operate normally again.
+
+4. **Main Program**:
+   - The main loop (`main_loop`) halts until the next interrupt, ensuring the Z80 remains efficient and responsive to encoder pulses stopping.
+   - The interrupt vector (`I` register) is set up based on the address of the ISR (`ISR`).
+
+5. **Delay Routine**:
+   - **`short_delay`**: A simple delay routine used to ensure the 555 timer is reset properly before releasing the reset line. Adjust the delay as needed based on your hardware timing requirements.
+
+### Summary
+- The code reads the encoder count when an interrupt occurs (when pulses stop).
+- It provides flexibility for the Z80 to reset the 555 timer manually using the reset line through **`RESET_PORT`**.
+- The program structure ensures efficient operation, only responding when necessary, and avoids unnecessary CPU load.
+
+This should work well with your new hardware setup. If you need further modifications or have additional requirements, feel free to ask!
