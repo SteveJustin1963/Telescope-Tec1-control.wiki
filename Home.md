@@ -1713,12 +1713,6 @@ If you implement this correctly, you should be able to detect both the direction
 
 
 
-
-
-
-![image](https://github.com/user-attachments/assets/a1cce4cb-3547-4631-a6eb-443ce61f5136)
-
-
 # single pulse encoder one shot Schmidt 
 
 ![image](https://github.com/user-attachments/assets/32847c96-5d39-4a7a-bdaa-48c9f89ef54d)
