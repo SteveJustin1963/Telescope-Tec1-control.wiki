@@ -1713,11 +1713,9 @@ If you implement this correctly, you should be able to detect both the direction
 
 ![image](https://github.com/user-attachments/assets/32847c96-5d39-4a7a-bdaa-48c9f89ef54d)
 
+try this Z80 code  for experimental cct diagram. The code takes into account the use of the AND gate and the 555 timer’s reset functionality being controlled both by the Z80 and the natural pulse behavior from the rotary encoder.
 
-
-  Here’s the updated Z80 assembly code that matches the setup in your new diagram. The code takes into account the use of the AND gate and the 555 timer’s reset functionality being controlled both by the Z80 and the natural pulse behavior from the rotary encoder.
-
-### Z80 Assembly Code for the New Setup
+### Z80 Assembly Code for the cct Setup
 
 ```asm
 ; ----------------------------------------------------------------------------
@@ -1830,4 +1828,4 @@ delay_loop:
 - It provides flexibility for the Z80 to reset the 555 timer manually using the reset line through **`RESET_PORT`**.
 - The program structure ensures efficient operation, only responding when necessary, and avoids unnecessary CPU load.
 
-This should work well with your new hardware setup. If you need further modifications or have additional requirements, feel free to ask!
+ 
