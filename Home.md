@@ -44,10 +44,8 @@
 ![60212439_2391077854458919_7335695268442013696_n](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/1376284a-9fca-407f-83e0-e4c59396604d)
 
 
-Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer 
-using MINT (a forth), ASM code and Stellarium software via a serial line.
-
-
+Now, 42 years later (2024), I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer 
+using MINT (a small Forth), ASM code and Stellarium software via a serial line.
 
 
 
@@ -232,7 +230,7 @@ In wrapping up, grasping the concept of TFoV is instrumental in setting expectat
 
 
 ## A lens used in a CD-ROM 
-(Compact Disc Read-Only Memory) drive has several important characteristics that are designed to optimize the performance of the drive. Some of these characteristics include:
+(Compact Disc Read-Only Memory) drive has several important characteristics that are designed to optimise the performance of the drive. Some of these characteristics include:
 - Numerical Aperture (NA): The numerical aperture of a lens is a measure of its ability to gather light and focus it onto the disc. A higher numerical aperture means that the lens can gather more light and produce a brighter, more focused image of the disc.
 - Focal Length: The focal length of a lens is the distance between the lens and the point where the light is focused. A shorter focal length allows the lens to have a wider field of view, while a longer focal length produces a narrower field of view but can magnify the image more.
 - Wavefront Distortion: The lens in a CD-ROM drive must be designed to minimize wavefront distortion, which is the deviation of the shape of a wavefront from a perfect spherical shape. Wavefront distortion can cause the light to be focused incorrectly, resulting in a blurry or distorted image of the disc.
@@ -261,10 +259,10 @@ All eyepieces have a number associated with them – the focal length. The small
 While you can put any eyepiece in any telescope provided the barrel sizing is correct, you should make sure not to zoom too much. Putting an eyepiece providing 400x magnification into a small refractor will give a blurry and fuzzy image, simply because you are stretching the light too far. As a general rule, you should never magnify more than double the aperture of your telescope in millimeters. For example, the lens diameter of a Celestron Nexstar 4SE is 4 inches (~100mm). You should thus never use an eyepiece in a Nexstar 4SE which powers it over 200x. Similarly, if you own a Cosmos 70 AZ (70mm lens diameter), you should not exceed 140x.
 
 3: Make sure to get the right barrel size!
-Most eyepieces are associated with either 1.25″ or 2″. This refers to the diameter of the eyepiece slot at the end of your telescope. Almost all beginner telescopes use 1.25″ eyepieces, though some SCT and reflector telescopes (particularly higher end models which are convertible for photography) will fit to both sizes. If in doubt, give us a call!
+Most eyepieces are associated with either 1.25″ or 2″. This refers to the diameter of the eyepiece slot at the end of your telescope. Almost all beginner telescopes use 1.25″ eyepieces, though some SCT and reflector telescopes (particularly higher end models which are convertible for photography) will fit to both sizes. If in doubt, give us a call! If your scope is over 40 years old it could be other sizes.
 
 4: Don’t forget barlows!
-Rather than buying six different eyepieces to give you six different powers, one option is to invest in a barlow lens. Put simply, a barlow used in conjunction with an eyepiece will increase the power by a set amount. A 2x barlow will double the power of any eyepiece (eg: turning a 20mm into a 10mm with higher magnification), while a 3x barlow will triple the power, etc, etc. This means that you can get six different magnifications with only three different eyepieces – very convenient!
+Rather than buying six different eyepieces to give you six different powers, one option is to invest in a good Barlow lens. Put simply, a Barlow used in conjunction with an eyepiece will increase the power by a set amount. A 2x Barlow will double the power of any eyepiece (eg: turning a 20mm into a 10mm with higher magnification), while a 3x Barlow will triple the power, etc. This means that you can get six different magnifications with only three different eyepieces – very convenient!
 
 5: Quality is important!
 Eyepieces vary greatly in price, from simple $49 eyepieces, to $1000 Tele Vue branded eyepieces. Naturally, a standard 10mm eyepiece will not have as high light transmission or clarity as a 10mm Tele Vue eyepiece for triple the price, but to get the most out of expensive eyepieces, you need to be putting them in a good telescope! With high light transmission eyepieces, fainter deep space objects like nebulas and galaxies will suddenly be within reach for many observers who previously were not able to resolve detail on these fascinating targets. You can usually spend up to the cost of your telescope on a matching eyepiece (eg: if your telescope is worth $400, you could buy a $400 eyepiece to put in, which would give excellent results). Exceeding this limit would probably be overkill in most cases – if you’re particularly keen, maybe think about investing in a newer, bigger telescope!
@@ -379,7 +377,10 @@ where	D is the diameter of the main lens (aperture)
 R is the resolving power of the instrument
 
 
-When observing the moon, reflected starlight consisting of multiple wavelengths must be taken into account. A convenient way to calculate angular resolution is the Dawes' Limit, named after amateur astronomer W.R. Dawes. The limit is based on the smallest separation at which two point sources can be distinguished from one another, and it depends on the aperture of the telescope. The Dawes' Limit for a telescope with an aperture of D in millimeters is 4.56/D in arcseconds. For example, a 100mm telescope has a Dawes' Limit of approximately 0.46 arcseconds, meaning the smallest detail that can be resolved is around 0.46 arcseconds in size.
+When observing the moon, reflected starlight consisting of multiple wavelengths must be taken into account. A convenient way to calculate angular resolution is the Dawes' Limit, named after amateur astronomer W.R. Dawes. The limit is based on the smallest separation at which two point sources can be distinguished from one another, and it depends on the aperture of the telescope. The Dawes' Limit for a telescope with an aperture of D in millimeters is 4.56/D in arcseconds. 
+For example
+- a 100mm telescope has a Dawes' Limit of approximately 0.46 arcseconds, meaning the smallest detail that can be resolved is around 0.46 arcseconds in size.
+- a 200mm F5 telescope reflector has a Dawes' Limit of approximately 0.023 arcseconds. This is the smallest angular resolution at which two point sources can be distinguished.
 
 # Sensor
 
