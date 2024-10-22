@@ -1719,7 +1719,7 @@ If you implement this correctly, you should be able to detect both the direction
 ![image](https://github.com/user-attachments/assets/a1cce4cb-3547-4631-a6eb-443ce61f5136)
 
 
-###single pulse encoder one shot Schmidt 
+### single pulse encoder one shot Schmidt 
 
   Here’s the updated Z80 assembly code that matches the setup in your new diagram. The code takes into account the use of the AND gate and the 555 timer’s reset functionality being controlled both by the Z80 and the natural pulse behavior from the rotary encoder.
 
