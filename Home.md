@@ -44,16 +44,14 @@
 ![60212439_2391077854458919_7335695268442013696_n](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/1376284a-9fca-407f-83e0-e4c59396604d)
 
 
-
-
-
-Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer using MINT (a forth), ASM code and Stellarium software via a serial line.
-
+Now, 42 years later, I hope to continue my father's legacy and interest in astronomy using my old 80's TEC-1 Z80 single board computer 
+using MINT (a forth), ASM code and Stellarium software via a serial line.
 
 
 
 
-### Reflector telescopes 
+
+# Reflector telescopes 
 also known as reflecting telescopes or Newtonian telescopes, are a type of optical telescope that uses mirrors to gather and focus light. They have a fascinating history, work on a principle different from refractor telescopes, and are often associated with the Dobsonian mount, which makes them more accessible for amateur astronomers.
 
 **History of the Reflector Telescope:**
@@ -75,7 +73,7 @@ A reflector telescope works on the principle of reflection rather than refractio
 **The Dobsonian Telescope:**
 The Dobsonian telescope, or "Dob" for short, is not a type of telescope but rather a type of mounting system for reflector telescopes. It was popularized by amateur astronomer John Dobson in the 1960s. The Dobsonian mount is known for its simplicity and stability, making it an excellent choice for amateur astronomers.
 
-### mount
+## mount
 When it comes to tracking a star, **equatorial mounts** are generally better than **altazimuth mounts** for several reasons:
 
 ### 1. **Ease of Tracking**
@@ -97,23 +95,23 @@ When it comes to tracking a star, **equatorial mounts** are generally better tha
 In summary, an **equatorial mount** is better for tracking a star because it allows for more accurate and smoother tracking with minimal adjustments, particularly beneficial for long-exposure astrophotography.
 
 
-### speed
+## speed
 In the context of optical systems like telescopes and cameras, the term "speed" refers to the ability of a lens or mirror to gather light. Specifically, it indicates how quickly a lens or mirror can collect enough light to form a sufficiently exposed image. The F-number, or F-ratio, is crucial in determining this characteristic.
 
-### Understanding F/number:
+## Understanding F/number:
 - **F/number (Focal Ratio):** The F/number is calculated as the ratio of the focal length of the lens or mirror to its aperture diameter. In your case, with a 200mm (8 inches) aperture and a 1000mm (one meter) focal length, the F/number is 5 (F5). This is calculated by dividing the focal length by the aperture diameter (1000mm/200mm = 5).
 
-### Implications of a Lower F/number:
+## Implications of a Lower F/number:
 - **Faster Light Gathering:** A lower F/number means a larger aperture relative to the focal length. This larger aperture allows more light to enter the system at once, thus "faster" in terms of light gathering. For example, an F5 system is faster than an F10 system because it can gather the same amount of light in less time.
 - **Brighter Images:** Since more light can be gathered quickly, the resulting images can be brighter, which is especially beneficial in low-light conditions such as astronomical observations or indoor photography without flash.
 - **Shallower Depth of Field:** In photography, a lower F/number also results in a shallower depth of field, which means that less of the area in front of and behind the focus point will appear in focus. This effect is used creatively to focus attention on a subject while blurring the background and foreground.
 
-### Application in Telescopes:
+## Application in Telescopes:
 In telescopes, a "fast" mirror (like an F5) is particularly advantageous for deep-sky observing and astrophotography. It allows the observer to capture images of faint celestial objects more quickly than a "slow" mirror (like an F10), as it collects light more efficiently. This is beneficial when observing nebulae, galaxies, and other distant objects that require significant light to detect and photograph effectively.
 
 In summary, the "speed" of an optical system is fundamentally about how efficiently and quickly it can gather light, influenced directly by its F/number. A lower F/number indicates a faster system capable of producing brighter images in shorter amounts of time.
 
-Key features of a Dobsonian telescope:
+## Key features of a Dobsonian telescope:
 
 - **Altitude-Azimuth Mount:** Dobsonian telescopes use a simple alt-azimuth mount that allows for easy manual tracking of celestial objects. This makes them user-friendly, especially for beginners.
 
@@ -125,7 +123,7 @@ In summary, reflector telescopes have a rich history dating back to Sir Isaac Ne
 
 
 
-### The magnification 
+# The magnification 
 of a telescope is a measure of how much an object is enlarged by the telescope. A higher magnification allows you to see more detail in an object, but it also makes the image dimmer and reduces the field of view.
 
 The magnification of a telescope is determined by the focal length of the telescope and the focal length of the eyepiece. It is calculated using the formula:
@@ -133,7 +131,7 @@ The magnification of a telescope is determined by the focal length of the telesc
 For example, if you have a telescope with a focal length of 1000mm and an eyepiece with a focal length of 25mm, the magnification would be ```40x (1000 / 25 = 40).```
 To see detail in an object, you will need a magnification that is high enough to resolve the details of the object. The amount of magnification you need will depend on the size and distance of the object, as well as the quality of the telescope and eyepiece. In general, a magnification of 50-100x is sufficient to see detail in most objects, but some objects may require higher magnifications. It is important to note that using too much magnification can actually make the image worse, as the image can become distorted and blurry due to atmospheric conditions and the limitations of the telescope and eyepiece.
 
-### Astigmatism 
+# Astigmatism 
 is a type of optical aberration that occurs when the image of a point object is not focused to a single point, but instead appears as a line or elongated shape. It is caused by the different curvatures of the lens or mirror in a telescope or camera lens. It is most commonly caused by an asymmetry in the curvature of the lens or mirror, which causes light to be focused differently in different directions. Astigmatism can be corrected by using a special lens called a "corrective lens" which compensates for the asymmetry of the primary lens or mirror.
 Astigmatism is often present in combination with other types of aberrations, such as spherical aberration and chromatic aberration. It can be corrected with a combination of lenses, mirrors, or other optical elements in a telescope or camera lens. It also can be corrected by using special software during image processing. Astigmatism can be measured by using a special device called a "star test" which consists of shining a point source of light through the lens and observing its shape on a screen or detector.
 
@@ -154,9 +152,9 @@ https://www.skyatnightmagazine.com/advice/how-to-star-test-a-telescope/
 
 
 
-### Lenses
+# Lenses
 
-### Telescope Eyepiece 
+## Telescope Eyepiece 
 is a component that is placed at the end of a telescope's focuser and is responsible for magnifying the image formed by the telescope's objective lens or primary mirror. The eyepiece works by `increasing the apparent size of the image` that the objective lens or mirror forms, which makes the image appear closer and larger.
 
 The `magnification` of an eyepiece is determined by the `ratio of the telescope's focal length to the focal length of the eyepiece`. 
@@ -166,12 +164,7 @@ For example,
 - would have a magnification of 100x (1000/10). 
 This means that an object viewed through the telescope would appear `100 times closer` than it would with the naked eye.
 
-
-
-
-
-
-## Field of View (FOV) in Optics Explained
+# Field of View (FOV) in Optics Explained
 
 **Field of View (FOV)** is a fundamental concept in optical instruments such as telescopes. It describes the extent of the observable sky or scene at any given instance. Depending on the context, FOV is commonly expressed in degrees, arcminutes, or arcseconds. Several factors influence the FOV, including the telescope's focal length, the size of the eyepiece, and the inherent FOV of the eyepiece itself.
 
@@ -211,7 +204,7 @@ And for magnification, which determines how much larger a celestial object appea
 
 \[ \text{Magnification} = \frac{\text{Focal length of the telescope}}{\text{Focal length of the eyepiece}} \]
 
-### Practical Example with a Reflector Telescope:
+## Practical Example with a Reflector Telescope:
 
 Let's utilize a reflector telescope with specifications of 200mm aperture and f/5 focal ratio, which translates to a focal length of 1000mm. Pairing this with an eyepiece that has a focal length of 25mm and an AFoV of 50 degrees, we get:
 
@@ -282,7 +275,7 @@ Also (https://www.bintel.com.au/product-category/eyepieces-and-barlows/)
 
 
 
-# Camera
+# Cameras
 ## To use a Canon M100 camera on a Newtonian reflector telescope, 
 you will need to attach the camera to the telescope using an adapter. Here are the steps you can follow:
 - Obtain an T-ring adapter: T-ring adapters are designed to connect a specific type of camera (in this case a Canon M100) to a standard telescope T-thread. You can purchase a T-ring adapter for the Canon M100 camera from a camera or telescope accessory retailer.
@@ -307,9 +300,8 @@ While Newtonian reflectors are somewhat less popular for astrophotography, speci
 
 Another practical option for achieving focus is to utilize a barlow lens within the focuser. A barlow lens serves as a focal length multiplier, assisting in achieving the desired focal length for capturing celestial objects. While it's possible to capture bright objects with short exposures using telescopes like the Celestron First Scope, capturing dimmer objects typically necessitates the use of a telescope equipped with an equatorial tracking mount to compensate for the Earth's rotation during long exposures.
 
-
-
-In a Newtonian reflector telescope, achieving focus with a camera can be challenging due to the extra distance between the primary mirror and the camera's image sensor. This extra distance can make it difficult to reach the camera's focal plane.
+## In a Newtonian reflector telescope, achieving focus with a camera 
+can be challenging due to the extra distance between the primary mirror and the camera's image sensor. This extra distance can make it difficult to reach the camera's focal plane.
 
 To address this issue, you can use a barlow lens. A barlow lens is a type of optical element that effectively increases the focal length of the telescope. It acts as a focal length multiplier, which means it extends the distance between the primary mirror and the focal plane. By adding a barlow lens, you can effectively move the focal plane closer to the camera, making it easier to achieve focus.
 
@@ -324,6 +316,8 @@ This adjustment compensates for the extra distance introduced by the camera's fl
 With the barlow lens in place, you should be able to achieve focus with the camera by adjusting the telescope's focuser.
 
 Keep in mind that using a barlow lens may affect the field of view and magnification of your telescope, so you may need to make additional adjustments to achieve the desired framing and image size. Additionally, it's essential to use a quality barlow lens to maintain image quality and minimize optical aberrations. 
+
+
 
 ## EOS adapters
 and accessories designed specifically for astrophotography with Canon EOS cameras. These adapters allow you to connect your Canon EOS camera to a telescope, camera lens, or other astronomical equipment for capturing images of celestial objects. Here are some common types of EOS adapters for astrophotography:
@@ -371,7 +365,8 @@ So, with your 100mm aperture telescope and blue light, you can resolve lunar fea
 
 Please note that this example demonstrates how the diffraction limit can be applied to calculate the angular size of objects on the moon that your telescope can resolve. It doesn't take into account the variations in lunar features' sizes or the specific characteristics of lunar observation.
 
-
+## Alternative camera mount
+The reflector end plate where the diagonal mirror is mounted has 3 unused quadrants. One is occupied by the eye piece mount, or via a Barlow we add a camera. Alternatively we could put the camera on the next available quadrant and then just turn the diagonal mirror to it and culminate it accordingly. This we way we eliminate an adaptors and can move the camera properly into the focus plane. In the other quadrants we could put an optical sensors and spectrometers. We should probable motorise the diagonal mirror to rotate.
 
 ## Dawes' limit 
 wiki: is a formula to express the maximum resolving power of a microscope or telescope.[1] It is so named after its discoverer, William Rutter Dawes ,[2] although it is also credited to Lord Rayleigh.
