@@ -1,4 +1,7 @@
  ### References
+
+- https://www.surfacemountprocess.com/smd-component-packages.html
+
 - https://www.google.com.au/sky/
 - https://edu.kde.org/kstars/
 - https://www.indilib.org/
