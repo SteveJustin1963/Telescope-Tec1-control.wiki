@@ -1951,7 +1951,9 @@ delay_loop:
 - It provides flexibility for the Z80 to reset the 555 timer manually using the reset line through **`RESET_PORT`**.
 - The program structure ensures efficient operation, only responding when necessary, and avoids unnecessary CPU load.
 
-# monochrome astrophotography 
+//////////////////
+
+# Monochrome astrophotography 
 and how professionals capture deep, vibrant space images!
 
 ## How Do You Get Color from a Monochrome Camera?
