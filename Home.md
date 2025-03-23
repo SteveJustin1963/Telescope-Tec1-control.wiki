@@ -2095,3 +2095,114 @@ You're looking for the **most affordable astronomy camera with large pixels** �
 ---
 
 Need help mounting it to a telescope or setting up software on Pi or PC (like PHD2 or Astroberry)? Just ask!
+
+
+# Guide: Setting Up a Camera on a Telescope & Stacking Images for Astronomy
+
+This guide explains how to **mount a USB astronomy camera** (e.g., Arducam IMX462/IMX327) to your telescope, capture images, and stack them into stunning deep sky or planetary photos.
+
+---
+
+## 🔭 Part 1: Mounting the Camera to Your Telescope
+
+### ✅ What You Need:
+1. **Astronomy camera** (e.g., Arducam IMX327 or IMX462)
+2. **Telescope with a focuser** (e.g., Newtonian, Refractor, SCT)
+3. **Adapter tube** to fit your camera into the focuser
+
+### 🧰 Common Adapters:
+
+| Telescope Focuser Size | Adapter Needed                         |
+|------------------------|----------------------------------------|
+| 1.25"                  | C-mount to 1.25" adapter                |
+| 2"                     | C-mount to 2" or use 1.25" reducer      |
+| T-thread (M42)         | C-mount to T-thread adapter             |
+
+- Screw the adapter into the **camera’s C-mount thread**
+- Insert into the focuser like an eyepiece
+
+### ⚖️ Focusing Tip:
+- Use a **bright star** (e.g., Vega) for focusing
+- Use a **Bahtinov mask** for precise focus
+
+---
+
+## 💻 Part 2: Capturing Images
+
+### ✅ Raspberry Pi or Laptop
+
+**Raspberry Pi:**
+- Install `libcamera` or `indi` drivers
+- Use software:
+  - `KStars` + `Ekos`
+  - `AstroDMx`
+  - `oaCapture`
+
+**Windows:**
+- Use **SharpCap**:
+  - Set **exposure**, **gain**, **capture format (RAW/FITS/SER)**
+  - Save multiple frames or videos
+
+### 📸 Frame Guidelines:
+- **Deep sky:** 30–300 images @ 10–30s
+- **Planets:** 500–2000 video frames (SER/AVI)
+
+---
+
+## 🗃️ Part 3: Stacking Images
+
+### ✅ Recommended Software:
+
+#### 🌌 Deep Sky:
+| Software        | Platform        | Notes                                  |
+|-----------------|-----------------|----------------------------------------|
+| DeepSkyStacker  | Windows         | Free & easy stacking tool              |
+| Siril           | All OS          | Full pre/post processing               |
+| PixInsight      | All OS          | Pro-grade (paid)                       |
+
+#### 🌑 Planetary:
+| Software        | Platform        | Notes                                  |
+|-----------------|-----------------|----------------------------------------|
+| AutoStakkert!   | Windows         | Fast, accurate planetary stacking      |
+| RegiStax        | Windows         | Adds sharpening via wavelets           |
+| Siril           | All             | Also supports planetary stacking       |
+
+---
+
+### 🧪 DeepSkyStacker Workflow:
+1. Load **light frames**
+2. Add **dark**, **bias**, and **flat frames**
+3. Click **Register checked pictures**
+4. Then **Stack checked pictures**
+5. Save as TIFF or FITS
+
+### 🌈 Post-processing:
+Use:
+- **GIMP**, **Photoshop**, or **Siril**
+- Adjust curves, levels, color balance
+
+---
+
+## 🧠 Tips for Better Results
+
+- Use a **tracking mount**
+- Take **dark**, **bias**, and **flat** frames
+- Stack as many frames as possible
+- Use **monochrome cameras** with filters for best sensitivity
+
+---
+
+## 🏁 Summary
+
+| Step | What to Do                            |
+|------|----------------------------------------|
+| 1    | Mount camera with C-mount adapter      |
+| 2    | Connect to Pi or PC via USB            |
+| 3    | Focus using a bright star              |
+| 4    | Capture multiple images or video       |
+| 5    | Stack using DSS, Siril, or AutoStakkert|
+| 6    | Post-process with GIMP or Siril        |
+
+---
+
+Need help choosing filters, setting up Astroberry, or using INDI drivers on Pi? Just ask!
