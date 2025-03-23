@@ -1951,4 +1951,82 @@ delay_loop:
 - It provides flexibility for the Z80 to reset the 555 timer manually using the reset line through **`RESET_PORT`**.
 - The program structure ensures efficient operation, only responding when necessary, and avoids unnecessary CPU load.
 
- 
+# monochrome astrophotography 
+and how professionals capture deep, vibrant space images!
+
+## How Do You Get Color from a Monochrome Camera?
+You use filters + stacking to capture each color channel separately, then combine them into a full-color image.
+
+##  Step-by-Step Workflow:
+###  1. Capture L, R, G, B Images Separately
+Use a filter wheel or swap filters manually:
+
+Luminance (L): clear or IR-cut filter — captures fine details and structure
+
+Red (R)
+
+Green (G)
+
+Blue (B)
+
+Each filter only allows one band of light to reach the sensor.
+
+## 2. Take Multiple Exposures for Each Filter
+e.g., 30 images through R, 30 through G, 30 through B
+
+Stack them (see below) to improve signal-to-noise
+
+## 3. Stack Each Color Channel
+Use software like:
+
+DeepSkyStacker (Windows)
+
+Siril (Linux/macOS)
+
+PixInsight (pro)
+
+AstroPixelProcessor
+
+This reduces noise, sharpens detail, and aligns frames.
+
+## 4. Align and Combine RGB into a Color Image
+Load stacked R, G, and B into separate channels in a photo editor (e.g., Photoshop, GIMP, or PixInsight)
+
+Adjust balance and saturation
+
+## 5. Add the Luminance Layer
+This black-and-white L-channel adds sharpness and detail
+
+Blend it as a luminance layer over the RGB image
+
+## Result:
+You get a full-color image with high detail and low noise, far superior to what a one-shot color camera (OSC) can capture — especially for deep-sky objects.
+
+## Bonus: Narrowband Imaging (Advanced)
+Instead of RGB filters, you can use Ha (Hydrogen-alpha), OIII, and SII filters — this is how those incredible Hubble-style false-color nebula images are made.
+
+##  Example:
+```
+Filter	Color Assigned	Captures
+Ha	Red or Green	Ionized hydrogen
+OIII	Blue or Green	Doubly-ionized oxygen
+SII	Red	Ionized sulfur
+```
+You combine them in SHO (Hubble palette) or HOO (natural tones) combinations.
+
+## What You’ll Need:
+Monochrome camera (e.g., Arducam IMX477 Mono)
+
+Filter wheel or slide
+
+RGB filters (or narrowband filters)
+
+Image capture software (e.g., Astroberry, INDI, KStars, or ASIStudio)
+
+Image stacking + processing software
+
+## Want help 
+- picking a filter wheel 
+- or learning how to do RGB + L stacking in free software like Siril or DeepSkyStacker?
+
+
