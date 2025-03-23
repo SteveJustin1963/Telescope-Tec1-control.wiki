@@ -2032,3 +2032,66 @@ Image stacking + processing software
 - or learning how to do RGB + L stacking in free software like Siril or DeepSkyStacker?
 
 
+///////////////
+
+# Most Affordable Large Pixel Astronomy Cameras (2025)
+
+You're looking for the **most affordable astronomy camera with large pixels** — perfect for faint targets and low noise.
+
+## ✅ Goals:
+- **Big pixel size** (≥2.9μm, ideally 5–9μm)
+- **Low-light sensitivity**
+- **Long exposure capability**
+- **Reasonable price**
+- **Good support for Raspberry Pi or PC (USB)**
+
+---
+
+## 🥇 Best Affordable Large-Pixel Astronomy Cameras
+
+| Camera                       | Sensor        | Pixel Size | Resolution | Price (AUD est.) | Notes                                   |
+|-----------------------------|---------------|------------|------------|------------------|-----------------------------------------|
+| **ZWO ASI120MM-S**          | AR0130 (Mono) | **3.75μm** | 1280x960   | ~$220            | Very popular entry mono cam; USB        |
+| **ZWO ASI224MC**            | IMX224 (Color)| **3.75μm** | 1304x976   | ~$250            | Great planetary cam; USB 3.0            |
+| **QHY5III462C**             | IMX462 (Color)| **2.9μm**  | 1920x1080  | ~$250–300        | Amazing low-light IR sensitivity        |
+| **Arducam IMX462 (USB3)**   | IMX462 (Color)| **2.9μm**  | 2MP        | **~$130–150**    | ✅ CSI or USB3 option; great budget pick |
+| **Arducam IMX327 Mono USB** | IMX327 (Mono) | **2.9μm**  | 2MP        | **~$140–180**    | ✅ Monochrome version, better for deep sky |
+| **ZWO ASI183MM Pro (cooled)** | IMX183 (Mono)| **2.4μm**  | 20MP       | ~$850            | High-res mono, small pixels though      |
+
+---
+
+## 💰 Most Affordable with Good Performance
+
+### ✅ Arducam IMX462 (USB3 or CSI) — ~$130–150 AUD
+- **2.9μm pixels**
+- Amazing low-light sensitivity
+- Works with Pi or PC
+- Ideal for lunar, planetary, guiding
+- Long exposures (~30s+) with tweaks
+- ✅ Cheapest with real low-light power
+
+### ✅ Arducam IMX327 Mono USB — ~$150–180 AUD
+- **2.9μm pixels**, **monochrome = higher sensitivity**
+- Great for deep-sky and filter imaging
+- Works with Raspberry Pi, Linux, Windows
+
+---
+
+## 🧠 Why Pixel Size Matters
+
+| Pixel Size | Sensitivity | Ideal Use                      |
+|------------|-------------|--------------------------------|
+| 2.9μm      | Very good   | General astronomy, planets, galaxies |
+| 3.75μm     | Better      | Lower noise, entry deep-sky   |
+| ≥5μm       | Excellent   | Rare in budget class          |
+
+---
+
+## 🏁 Verdict: Best Bang for Buck
+
+> 🔥 **Arducam IMX327 Mono (USB)**  
+> Big 2.9μm pixels + monochrome = closest to pro-level results under $200 AUD.
+
+---
+
+Need help mounting it to a telescope or setting up software on Pi or PC (like PHD2 or Astroberry)? Just ask!
