@@ -1,6 +1,10 @@
-# Activity log
+ 
 
-## 15-9-23
+## 27.2.2025
+working on DGEPS1.md
+
+
+## 15-9-2023
 
 https://www.facebook.com/photo?fbid=3601574340075925&set=a.1401180343448680
 
