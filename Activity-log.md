@@ -27,11 +27,11 @@ conflict with mirror box. so need to go on outside
 
 
 ## 9-9-23
-motor worm drive and shaft, done
+motor worm drive and shaft extracted, assesing
 
 ## 17.8-2023
 Considering Stainless Steel Worm Tin Bronze Worm Gear Wear 1:90 Reduction Ratio Large Reduction
-
+bought on ebay, way too small, 
  
 
 
