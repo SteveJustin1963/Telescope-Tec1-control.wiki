@@ -662,3 +662,279 @@ If you want, I can add:
 * a “**jog** N arcmin” mode for small nudges.
 
 Just confirm your **‘+’ / ‘–’ / ENTER** codes with **KEYTEST** and I’ll hard-code them. (As noted above, JMON uses `RST 0x20` for key polling and stores the code at `0x0820`; the 4-digit display refreshes from the buffer pointed to `0x082C`; digits come from the font at `0x07D0`.)   &#x20;
+
+
+# interactive calibration
+press **E** (edit **ALT** rate) or **F** (edit **AZ** rate) *after a test*, enter what you observed, and the program will **compute and store** the new Q8.8 rate in RAM. No rebuild needed.
+
+Below are the **minimal changes** to the 0x0900 program you already have.
+
+---
+
+## 1) New RAM variables (fixed addresses)
+
+Add these right after your existing RAM block (addresses shown if your RAM starts at **0x8000** as in my last version):
+
+```asm
+                ORG     8000h
+ARCMIN_REQ      DEFW    0            ; 8000–8001
+REM_ARCMIN      DEFW    0            ; 8002–8003
+REM_FRAC        DEFB    0            ; 8004
+RATE_Q8_8       DEFW    0            ; 8005–8006
+NUMBUF          DEFS    4            ; 8007–800A
+
+; NEW: persistent per-axis calibration (Q8.8 arcmin/s)
+AZ_RATE_RAM     DEFW    0x0600       ; 800B–800C  (example: 6.00 arcmin/s)
+ALT_RATE_RAM    DEFW    0x0400       ; 800D–800E  (example: 4.00 arcmin/s)
+```
+
+> **Where to patch live:**
+>
+> * **AZ rate** at **0x800B (lo), 0x800C (hi)**
+> * **ALT rate** at **0x800D (lo), 0x800E (hi)**
+
+---
+
+## 2) Key codes for E/F (hex keys)
+
+Add these (adjust if your ROM maps keys differently; you can confirm with the included `KEYTEST`):
+
+```asm
+KEY_E           EQU     0x0E
+KEY_F           EQU     0x0F
+```
+
+---
+
+## 3) Load rates **from RAM** when choosing axis
+
+Replace the two lines that previously loaded assemble-time constants:
+
+```asm
+; OLD in SELECT_ALT / SELECT_AZ:
+; LD  HL, ALT_RATE_Q8_8
+; LD  (RATE_Q8_8), HL
+; LD  HL, AZ_RATE_Q8_8
+; LD  (RATE_Q8_8), HL
+
+; NEW:
+SELECT_ALT:
+    LD  HL,(ALT_RATE_RAM)
+    LD  (RATE_Q8_8),HL
+    ; (then proceed to INPUT_4DIG_ARCMIN, ASK_DIRECTION, etc.)
+
+SELECT_AZ:
+    LD  HL,(AZ_RATE_RAM)
+    LD  (RATE_Q8_8),HL
+```
+
+---
+
+## 4) Add “Edit after test” actions on the main menu
+
+In your main menu key loop, add **E** and **F** branches:
+
+```asm
+WAIT_SEL:
+    CALL GETKEY_WAIT
+    CP   KEY_A
+    JR   Z, SELECT_ALT
+    CP   KEY_B
+    JR   Z, SELECT_AZ
+    CP   KEY_E
+    JR   Z, CALIB_ALT_BY_MEASURE   ; <- new
+    CP   KEY_F
+    JR   Z, CALIB_AZ_BY_MEASURE    ; <- new
+    JR   WAIT_SEL
+```
+
+---
+
+## 5) Calibration by measurement (enter **arcminutes moved** and **seconds**)
+
+**Flow:**
+Press **E** for ALT (or **F** for AZ) → enter **arcminutes moved** (0000–9999) → **ENTER** → enter **seconds** (01–99) → program computes **Q8.8 arcmin/s** and stores it in `ALT_RATE_RAM` (or `AZ_RATE_RAM`). It also displays the **integer arcmin/s** (high byte) so you can confirm.
+
+Add these routines:
+
+```asm
+;-------------------------------
+; CALIB_ALT_BY_MEASURE / CALIB_AZ_BY_MEASURE
+;   Ask: arcminutes moved (4-digit), then seconds (2-digit),
+;   compute rate_q8_8 = (arcmin * 256) / seconds,
+;   store to ALT_RATE_RAM / AZ_RATE_RAM,
+;   show integer part on display (rate >> 8).
+;-------------------------------
+CALIB_ALT_BY_MEASURE:
+    CALL GET_ARCMIN_MOVED           ; returns HL = arcmin (0..9999)
+    CALL GET_SECONDS_01_99          ; returns C  = seconds (1..99)
+    CALL MAKE_RATE_Q8_8             ; uses HL,C -> returns: H = int part, L = frac
+    LD   (ALT_RATE_RAM),HL
+    ; Optional: if ALT was last selected, also update active RATE_Q8_8:
+    ; LD (RATE_Q8_8),HL
+    CALL SHOW_RATE_INT              ; show H (integer arcmin/s) on display
+    JR   MAIN_MENU
+
+CALIB_AZ_BY_MEASURE:
+    CALL GET_ARCMIN_MOVED
+    CALL GET_SECONDS_01_99
+    CALL MAKE_RATE_Q8_8
+    LD   (AZ_RATE_RAM),HL
+    ; LD (RATE_Q8_8),HL  ; optional as above
+    CALL SHOW_RATE_INT
+    JR   MAIN_MENU
+
+;-------------------------------
+; GET_ARCMIN_MOVED: prompt and read 4-digit arcminutes, return HL
+; Reuses your 4-digit input; value is in ARCMIN_REQ and on display.
+;-------------------------------
+GET_ARCMIN_MOVED:
+    CALL INPUT_4DIG_ARCMIN          ; fills ARCMIN_REQ, shows it
+    LD   HL,(ARCMIN_REQ)
+    RET
+
+;-------------------------------
+; GET_SECONDS_01_99: read 2 decimal digits + ENTER, return C (1..99)
+;-------------------------------
+GET_SECONDS_01_99:
+    ; Clear last two digits
+    XOR  A
+    LD   (NUMBUF+2),A
+    LD   (NUMBUF+3),A
+    LD   D,0                         ; count entered (0..2)
+.g2:
+    CALL GETKEY_WAIT
+    CP   KEY_ENTER
+    JR   Z,.conv
+    CP   0x0A
+    JR   NC,.g2                      ; ignore A..F
+    LD   A,D
+    CP   2
+    JR   NC,.g2
+    ; store digit into NUMBUF+2+D
+    LD   L,A
+    LD   H,0
+    LD   BC,NUMBUF+2
+    ADD  HL,BC
+    LD   A,(JMON_KEYCODE)
+    LD   (HL),A
+    INC  D
+    CALL DISP_4BUF                   ; echo (seconds on right two digits)
+    JR   .g2
+.conv:
+    ; seconds = 10*NUMBUF[2] + NUMBUF[3]
+    LD   A,(NUMBUF+2)
+    LD   C,A
+    ADD  A,A                         ; *2
+    ADD  A,A                         ; *4
+    ADD  A,A                         ; *8
+    ADD  A,C                         ; *9
+    ADD  A,(NUMBUF+2)                ; *10 (since C=NUMBUF[2])
+    ADD  A,(NUMBUF+3)                ; + ones
+    ; clamp 01..99
+    OR   A
+    JR   NZ,.ok
+    LD   A,1
+.ok:
+    CP   100
+    JR   C,.ok2
+    LD   A,99
+.ok2:
+    LD   C,A
+    RET
+
+;-------------------------------
+; MAKE_RATE_Q8_8
+;   Input: HL = arcmin_moved (0..9999), C = seconds (1..99)
+;   Output: H = integer arcmin/s (0..255 clamp), L = fractional (0..255)
+;   Method: integer division HL/C gives int part (A) and remainder (R).
+;           frac = floor((R*256)/C). Final Q8.8 = (A << 8) | frac.
+;-------------------------------
+MAKE_RATE_Q8_8:
+    PUSH DE
+    PUSH BC
+    ; First division: HL / C
+    CALL DIV16_BY_8                  ; A = quotient (0..255, clamped), HL = remainder (0..C-1)
+    LD   D,A                         ; D = integer arcmin/s (0..255)
+    ; frac = (remainder * 256) / C
+    LD   A,H                         ; remainder is in HL; <= 99, so H is 0, use L
+    LD   A,L
+    LD   H,A                         ; make 16-bit value = remainder*256  -> (H=A, L=0)
+    LD   L,0
+    CALL DIV16_BY_8                  ; A = floor((rem*256)/C)
+    ; Compose HL = Q8.8 (H=int, L=frac)
+    LD   H,D
+    LD   L,A
+    POP  BC
+    POP  DE
+    RET
+
+;-------------------------------
+; DIV16_BY_8
+;   Unsigned divide: (HL / C) -> quotient in A (clamped 0..255), remainder in HL.
+;-------------------------------
+DIV16_BY_8:
+    PUSH BC
+    LD   A,0
+    LD   B,0
+.dlp:
+    OR   A                ; clear carry for SBC
+    SBC  HL,BC            ; subtract (0,C)
+    JR   C,.done
+    INC  A
+    JR   NZ,.dlp
+    ; if A rolled over (shouldn't with our ranges), clamp
+    LD   A,255
+    JR   .done_plus
+.done:
+    ADD  HL,BC            ; restore last good
+.done_plus:
+    ; If quotient >255 clamp already handled
+    POP  BC
+    RET
+
+;-------------------------------
+; SHOW_RATE_INT: briefly show integer arcmin/s (high byte of HL) on the display
+;-------------------------------
+SHOW_RATE_INT:
+    LD   A,H
+    ; Display as 000A (integer arcmin/s in rightmost digit)
+    XOR  B
+    LD   (NUMBUF+0),B     ; 0
+    LD   (NUMBUF+1),B     ; 0
+    LD   (NUMBUF+2),B     ; 0
+    AND  0x0F
+    LD   (NUMBUF+3),A
+    CALL DISP_4BUF
+    RET
+```
+
+> **Tip:** If you measured **degrees** moved instead, multiply by **60** to get arcminutes first; or I can add a “degrees + seconds” calibration variant.
+> Example: moved **3.0° in 30 s** → **180 arcmin / 30 s = 6.0 arcmin/s** → Q8.8 = **0x0600**.
+
+---
+
+## 6) Using it (workflow)
+
+1. Run a quick motor test (you choose how—jog or brief run).
+2. Press **E** (ALT) or **F** (AZ).
+3. Enter **arcminutes moved** (0000–9999) → **ENTER**.
+4. Enter **seconds** (01–99) → **ENTER**.
+5. The program computes and stores the new **Q8.8** in **`ALT_RATE_RAM`** or **`AZ_RATE_RAM`**, and briefly shows the **integer arcmin/s**.
+6. Next time you press **A** or **B**, the program loads that saved rate automatically.
+
+---
+
+## 7) (Optional) also update the active rate
+
+If you want the new rate to take effect **immediately** (without re-selecting the axis), just uncomment the two lines marked:
+
+```asm
+; LD (RATE_Q8_8),HL
+```
+
+inside `CALIB_ALT_BY_MEASURE` / `CALIB_AZ_BY_MEASURE`.
+
+---
+
+If you want me to bundle all of the above into a **single, clean file** (with the small fractional subtract fix in the slewing loop), say the word and I’ll post the full updated 0x0900 source so you can paste/assemble in one go.
