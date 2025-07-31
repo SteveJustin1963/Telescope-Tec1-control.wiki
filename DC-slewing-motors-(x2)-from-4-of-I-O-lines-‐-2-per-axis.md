@@ -1,310 +1,121 @@
-# can i do it with just 4 io lines? no pio no ctc no encoders ?
+# wiring 
 
-Short answer: **Yes**—you can run two DC slewing motors from **4 I/O lines total** (2 per axis) with **no PIO, no CTC, no encoders**. You’ll get **manual slewing** and **coarse fixed/variable speed** via *software PWM*. You will **not** get precise goto or reliable sidereal tracking (open-loop will drift). For first motion tests and rough slews, it works fine.
-
----
-
-## Minimal hardware (2 lines per motor)
-
-Use an H-bridge that accepts two logic inputs per motor and lets you PWM either input (e.g., **TB6612FNG** or **DRV8833**).
-
-**Per motor truth table (sign-magnitude):**
-
-| DIR | IN1 | IN2 | Effect                                  |
-| --- | --- | --- | --------------------------------------- |
-| FWD | PWM | 0   | Forward, speed ∝ duty                   |
-| REV | 0   | PWM | Reverse, speed ∝ duty                   |
-| –   | 0   | 0   | Coast (off)                             |
-| –   | 1   | 1   | Brake (don’t hold long unless intended) |
-
-So with **4 bits** you drive **two motors**:
-
-* AZ: `AZ_IN1`, `AZ_IN2`
-* ALT: `ALT_IN1`, `ALT_IN2`
-
-**Power notes**
-
-* VM (motor) 12 V (or your motor V), VCC 5 V logic, **common ground** with TEC-1.
-* Bulk cap near driver (e.g., 470–1000 µF) + 100 nF ceramic.
-* Keep encoder wires… well, you don’t have encoders—so skip—but do route motor leads away from logic.
-* Add a **kill switch** and ideally **limit switches** in the motor power path.
+Below is a **clean, minimal wiring** for your TEC-1 → **L298N dual H-bridge** using **four I/O ports** (0x0A..0x0D) as we coded. It assumes each port’s **D0** bit is the line you’re toggling (we always output 0x00 or 0x01).
 
 ---
 
-## Practical limits (so expectations are right)
+## Port → L298N mapping (one data bit per port)
 
-* **Slewing:** Good. Pick one or two duty presets (e.g., 30% slow, 80% fast).
-* **Tracking:** Open-loop PWM speed depends on load, supply, temperature, gear friction. You can “trim” duty by watching star drift, but expect **drift over minutes**.
-* **CPU time:** With no CTC/interrupts, your PWM is a **busy-wait loop**. You can still poll keys once per PWM frame, but not much else.
+| TEC-1 I/O port | Use in code    | Connect to L298N    | Meaning when `A=1`              | Meaning when `A=0` |
+| -------------- | -------------- | ------------------- | ------------------------------- | ------------------ |
+| **0x0A**       | `AZ_IN1_PORT`  | **IN1** (Channel A) | AZ forward (paired with IN2=0)  | AZ brake/off       |
+| **0x0B**       | `AZ_IN2_PORT`  | **IN2** (Channel A) | AZ reverse (paired with IN1=0)  | AZ brake/off       |
+| **0x0C**       | `ALT_IN1_PORT` | **IN3** (Channel B) | ALT forward (paired with IN4=0) | ALT brake/off      |
+| **0x0D**       | `ALT_IN2_PORT` | **IN4** (Channel B) | ALT reverse (paired with IN3=0) | ALT brake/off      |
+
+> **Enable pins:** Leave **ENA** and **ENB** **enabled** the simple way (jumpers ON to 5 V).
+> With only 4 control lines, we do **direction + on/off** on IN pins (brake-PWM style when you later add PWM).
 
 ---
 
-## Wiring (ASCII)
+## Power & common ground
+
+* **Motor supply** (VM): your **12 V** (or whatever your motors need) → L298N **+12V**.
+* **Logic 5 V** → L298N **+5V** (see two options below).
+* **Grounds common:** TEC-1 **GND** ↔ L298N **GND** ↔ Motor supply **–** (star/short run).
+
+**Two safe ways to feed the L298N’s +5V logic rail:**
+
+1. **Use L298N’s onboard 5 V regulator** (if your module has “5V\_EN”/“+5V EN” link):
+
+   * Install the **5V\_EN jumper**.
+   * Feed **12 V** to L298N; it makes its own +5 V for logic.
+   * **Do not** connect TEC-1 +5 V to the L298N +5 V.
+   * Still **tie GNDs** together.
+
+2. **Use TEC-1 +5 V** (recommended if your module lacks 5V\_EN or you prefer one 5 V rail):
+
+   * **Remove** the 5V\_EN jumper (so the onboard regulator is isolated).
+   * Connect **TEC-1 +5 V → L298N +5V**.
+   * **Tie GNDs** together.
+   * Ensure the TEC-1 5 V regulator can spare \~20–40 mA for the L298N logic.
+
+Add a **470–1000 µF** electrolytic across L298N **+12V–GND** near the board, plus a **100 nF** ceramic.
+
+---
+
+## ASCII wiring diagram (one channel per axis)
 
 ```
-TEC-1 4 output bits  ─────────┐
-                              │
-b0 → AZ_IN1  (TB6612 AIN1)    │
-b1 → AZ_IN2  (TB6612 AIN2)    │
-b2 → ALT_IN1 (TB6612 BIN1)    │
-b3 → ALT_IN2 (TB6612 BIN2)    │
-                              │
-TB6612 STBY → VCC (enable)    │
-TB6612 VM  → +12V  (motor)    │
-TB6612 VCC → +5V   (logic)    │
-GND (TEC-1, driver, 12V) common
-Motor A terminals → AZ motor
-Motor B terminals → ALT motor
+             TEC-1 (Z80 I/O)                               L298N Module                        Motors
+        ┌────────────────────────┐                    ┌───────────────────────┐         ┌──────────────┐
+ D0 of  │  OUT (0x0A)  ──────────┼───────────────────►│ IN1   (Ch.A, AZ)      │         │   AZ Motor   │
+ port   │  OUT (0x0B)  ──────────┼───────────────────►│ IN2   (Ch.A, AZ)      │         │  OUT1  OUT2  │
+ 0x0A   │  OUT (0x0C)  ──────────┼───────────────────►│ IN3   (Ch.B, ALT)     │         └───┬────┬─────┘
+  …     │  OUT (0x0D)  ──────────┼───────────────────►│ IN4   (Ch.B, ALT)     │             │    │
+        │                        │                   │ ENA ───(JUMPER to 5V) │             │    │
+        │  +5V ─────────────┬────┼──────────────────►│ +5V (logic)           │             │    │
+        │  GND ─────────────┼────┼──────────────────►│ GND                   │             │    │
+        └────────────────────┘    │                   │ +12V (motor supply)   │         ┌──┴────┴───┐
+                                  │                   │ OUT1/OUT2 → AZ Motor  │         │ ALT Motor │
+                                  │                   │ OUT3/OUT4 → ALT Motor │         │ OUT3 OUT4 │
+                                  │                   │ ENB ───(JUMPER to 5V) │         └───────────┘
+                                  │                   └───────────────────────┘
+                                  │
+                                  └── 12V motor PSU + → L298N +12V (with 470–1000µF cap to GND)
 ```
 
-(If you use DRV8833, map IN1/IN2 similarly.)
+**Notes:**
+
+* Each “OUT (0x0X)” line is just the **D0** bit of that port driven high(1) or low(0).
+  If your hardware breaks out **all 8 bits** of each port, keep the other bits at **0** (our code writes `00` or `01` only).
+* Optional: insert **330 Ω–1 kΩ** series resistors in each IN line for noise immunity (not required, just nice).
 
 ---
 
-## Z80 **software PWM** (no PIO/CTC) — 2 motors, 64-level duty
+## Direction & stop truth table (what the code does)
 
-* Port **`PORTMOT`** has your 4 bits (adjust to your TEC-1 port).
-* **64 steps @ \~150–300 Hz** is feasible on a 4 MHz Z80 with a tight loop.
-* We run one PWM frame, **slot = 0..63**; each slot we set/clear outputs based on `duty > slot`.
+**AZ axis (Channel A)**
 
-```asm
-;-------------------------------------------
-; Two-motor software PWM on 4 bits total
-;  - 64-level duty (0..63)
-;  - No CTC, no interrupts
-;  - Example port mapping:
-;      b0 = AZ_IN1, b1 = AZ_IN2, b2 = ALT_IN1, b3 = ALT_IN2
-;-------------------------------------------
+* **Forward:** IN1=1, IN2=0 → motor turns one way
+* **Reverse:** IN1=0, IN2=1 → motor turns the other way
+* **Stop/Brake:** IN1=0, IN2=0
 
-PORTMOT         EQU     20h        ; <<< change to your output port
+**ALT axis (Channel B)** is identical with IN3/IN4.
 
-; RAM vars
-                ORG     8000h
-AZ_DIR          DEFB    0          ; 0=FWD, 1=REV (change as needed)
-ALT_DIR         DEFB    0
-AZ_DUTY         DEFB    0          ; 0..63
-ALT_DUTY        DEFB    0
-PORT_SHADOW     DEFB    0
-
-                ORG     0100h
-START:
-                DI
-                XOR     A
-                LD      (PORT_SHADOW), A
-                OUT     (PORTMOT), A
-                EI
-
-                ; Example presets: fast slew on AZ, stop ALT
-                LD      A, 0        ; FWD
-                LD      (AZ_DIR), A
-                LD      A, 48       ; ~75% duty (fast)
-                LD      (AZ_DUTY), A
-
-                LD      A, 0        ; FWD
-                LD      (ALT_DIR), A
-                LD      A, 0        ; stopped
-                LD      (ALT_DUTY), A
-
-MAIN:
-                CALL    PWM_FRAME_64
-                ; Optional: poll keypad or update duties once per frame here
-                JR      MAIN
-
-;-------------------------------------------
-; PWM_FRAME_64: runs one full 64-slot PWM period
-;   Uses PORT_SHADOW to avoid read-modify glitches
-;   Assumes constant-time slot delay (coarse)
-;-------------------------------------------
-PWM_FRAME_64:
-                LD      B, 64         ; slot counter
-
-.SLOT_LOOP:
-                ; --- Build output byte for this slot ---
-                LD      A, 0
-                ; AZ
-                LD      H, 0
-                LD      L, A          ; (HL unused, just keeping pattern)
-                LD      A, (AZ_DUTY)
-                LD      C, A          ; C = AZ duty
-                LD      A, B
-                DEC     A             ; A = slot index (0..63) => (B-1)
-                CP      C
-                JR      C, .AZ_OFF
-                ; ON for this slot:
-                LD      A, (AZ_DIR)
-                OR      A
-                JR      NZ, .AZ_REV
-                ; FWD: IN1 = 1, IN2 = 0
-                LD      A, (PORT_SHADOW)
-                SET     0, A          ; b0=1
-                RES     1, A          ; b1=0
-                LD      (PORT_SHADOW), A
-                JR      .AZ_DONE
-.AZ_REV:
-                ; REV: IN1 = 0, IN2 = 1
-                LD      A, (PORT_SHADOW)
-                RES     0, A
-                SET     1, A
-                LD      (PORT_SHADOW), A
-                JR      .AZ_DONE
-.AZ_OFF:
-                ; OFF (coast): IN1=0, IN2=0
-                LD      A, (PORT_SHADOW)
-                RES     0, A
-                RES     1, A
-                LD      (PORT_SHADOW), A
-.AZ_DONE:
-
-                ; ALT (same pattern)
-                LD      A, (ALT_DUTY)
-                LD      C, A
-                LD      A, B
-                DEC     A
-                CP      C
-                JR      C, .ALT_OFF
-                LD      A, (ALT_DIR)
-                OR      A
-                JR      NZ, .ALT_REV
-                ; FWD
-                LD      A, (PORT_SHADOW)
-                SET     2, A
-                RES     3, A
-                LD      (PORT_SHADOW), A
-                JR      .ALT_DONE
-.ALT_REV:
-                LD      A, (PORT_SHADOW)
-                RES     2, A
-                SET     3, A
-                LD      (PORT_SHADOW), A
-                JR      .ALT_DONE
-.ALT_OFF:
-                LD      A, (PORT_SHADOW)
-                RES     2, A
-                RES     3, A
-                LD      (PORT_SHADOW), A
-.ALT_DONE:
-
-                ; Output the composed bits
-                LD      A, (PORT_SHADOW)
-                OUT     (PORTMOT), A
-
-                ; --- slot delay (tune for ~150–300 Hz frame rate) ---
-                ; Each slot should consume roughly the same cycles.
-                ; Start simple and tune by ear/scope:
-                LD      C, 40         ; adjust this constant to set frequency
-.SLOT_DELAY:    DEC     C
-                JP      NZ, .SLOT_DELAY
-
-                DJNZ    .SLOT_LOOP
-                RET
-```
-
-**How to use**
-
-* Change `AZ_DIR` / `ALT_DIR` (0 = forward, 1 = reverse).
-* Change `AZ_DUTY` / `ALT_DUTY` (0..63) for speed.
-* The loop runs continuously; add keypad reads between frames to jog duty/dir.
+> We use **brake-off** (0,0). If you ever want **coast-off** you must PWM/drive ENA/ENB instead, which needs **two extra lines**.
 
 ---
 
-## If you want the simplest possible first test
+## Safety & practicality
 
-1. Hard-wire **coast** (both inputs low).
-2. Set **AZ\_DIR=FWD** and `AZ_DUTY=48` in code.
-3. Power up with the tube **unloaded** (or on the bench). Confirm the motor spins.
-4. Add **ALT** similarly.
-5. Then add **two speeds** (e.g., `AZ_DUTY=16` for fine, `48` for fast) switchable by a key.
-
----
-
-## When you’ll want to upgrade
-
-* Add **2 inputs** for **limit switches** (or wire them in series with motor power).
-* Add a **555** per motor to generate PWM in hardware → then you only drive **DIR** from the TEC-1 (even fewer CPU cycles).
-* Add an **encoder** later for real tracking (same 4 lines can remain; just bring 2 extra inputs).
+* Put a **kill switch** in the **12 V** motor feed.
+* Consider **limit switches** in series with each motor line (or the 12 V feed) to prevent hard stops.
+* The L298N is bipolar; expect \~**2–4 V drop** at load. It may need a **heatsink** above \~1 A/channel.
+* Keep **motor leads twisted** and **away from keypad/display** lines.
 
 ---
 
-If you tell me **which port and bits** you actually have available on your TEC-1, I’ll remap the code exactly and tune the slot timing so you get a clean \~200 Hz PWM frame on a 4 MHz Z80.
+## Quick test checklist
 
-
-# will this simple code work with ln298n H-bridge Dual Motor Controller Module 2A?
-
-**Short answer:** Yes—your 4-line software-PWM scheme will drive a **L298N dual H-bridge**. Just wire your four Z80 outputs to **IN1..IN4**, leave **ENA/ENB** jumpered **HIGH** (so they’re always enabled), and run PWM on the IN pins. You’ll be using **“brake PWM”** (fast decay), which is fine for slewing.
-
-Below are the key points and a tiny code tweak checklist.
-
----
-
-## What changes vs TB6612/DRV8833
-
-**L298N truth table (per channel, EN=1):**
-
-* `IN1=1, IN2=0` → **Forward**
-* `IN1=0, IN2=1` → **Reverse**
-* `IN1=0, IN2=0` or `1,1` → **Brake** (both outputs tied together)
-* **Coast (Hi-Z)** only when **EN=0**.
-
-Because you’re limited to **4 lines total**, you’ll keep **ENA/ENB tied HIGH** with the module jumpers. That means your PWM “OFF” state cannot be Hi-Z; it will be **brake**. That’s OK—brake PWM gives stronger low-speed torque and crisp starts; it just draws a bit more current and can run warmer.
+1. Power off. Verify wiring.
+2. If using onboard 5 V: install **5V\_EN** jumper; connect **12 V** to L298N.
+   If using TEC-1 5 V: **remove** 5V\_EN; wire TEC-1 **+5 V → L298N +5V**.
+3. Tie grounds.
+4. Load the program at **0x0900**, **GO**.
+5. **A** (ALT) → enter small value (e.g., 0010 arcmin) → **ENTER** → press **+**.
+6. Observe motor direction; **RESET** to abort if needed.
+7. Repeat with **B** (AZ) and with **–** to verify reverse.
 
 ---
 
-## Wiring (4 lines total)
-
-```
-Z80 OUT b0 → L298N IN1 (Channel A)   ; AZ_IN1
-Z80 OUT b1 → L298N IN2 (Channel A)   ; AZ_IN2
-Z80 OUT b2 → L298N IN3 (Channel B)   ; ALT_IN1
-Z80 OUT b3 → L298N IN4 (Channel B)   ; ALT_IN2
-
-L298N ENA → 5V (jumper ON)
-L298N ENB → 5V (jumper ON)
-L298N +12V → motor supply
-L298N 5V (logic) ↔ TEC-1 5V (or supply 5V to TEC-1—pick one stable source)
-GND common between TEC-1, L298N, and motor supply
-Motor A → AZ motor, Motor B → ALT motor
-(On most L298N boards, flyback diodes are already fitted)
-```
-
----
-
-## Your software-PWM code: what to keep / adjust
-
-Your earlier 4-bit code already sets **OFF = 0,0** (which is **BRAKE** on L298N). That’s exactly what you want here. You do **ON** by setting `(1,0)` or `(0,1)` based on direction, and **OFF** by clearing both bits.
-
-**No change is required to the ON/OFF patterns**. Just update the comments to say **BRAKE** instead of “coast.”
-
-**PWM frequency:** Your \~150–300 Hz frame is OK for L298N. It will be **audible** (whine); that’s normal. If you later raise frequency (e.g., \~1 kHz), the L298N still works, but pure software PWM on a 4 MHz Z80 gets tight.
-
----
-
-## If you ever want “coast PWM”
-
-You’d need **2 extra lines** to control **ENA/ENB** and put your PWM there, with IN pins holding direction. With only 4 lines, stick to brake-PWM on IN pins.
-
----
-
-## Practical tips for L298N
-
-* **Voltage drop & heat:** L298N is bipolar; expect **\~2–4 V total drop** across the bridge at load. Size your motor voltage accordingly and **heatsink** the chip. Real continuous current is often **≤1–1.5 A per channel** without strong cooling, despite “2 A” marketing.
-* **Power decoupling:** Put a **470–1000 µF** electrolytic across the 12 V motor rails at the module and a **100 nF** ceramic close by.
-* **Grounding:** Star-ground the TEC-1 and driver; keep motor leads twisted and away from logic lines.
-* **Limits/kill:** Consider inline limit switches or a physical **kill** switch on the motor supply.
-
----
-
-## Quick test procedure
-
-1. Leave **ENA/ENB jumpers ON**.
-2. Set `AZ_DIR=FWD`, `AZ_DUTY≈48/63` in your code; `ALT_DUTY=0`.
-3. Power 12 V motor rail, verify spin and direction.
-4. Try `AZ_DUTY=16` (slow) and `48` (fast).
-5. Add the ALT channel.
-
-If you tell me which **port address** those 4 bits are on in your TEC-1, I’ll drop in the exact `PORTMOT` value and cycle-count the slot delay for a stable frame rate.
+If you tell me exactly **how ports 0x0A..0x0D are exposed** on your TEC-1 (which connector/pins), I’ll annotate this with **pin numbers** and (if you like) include **limit switch** wiring and a **kill relay** in the same diagram.
 
 
-# menu driven from hex padGot it — we’ll treat the **4-digit number as minutes of angle (arcminutes)**, not time.
+
+# menu driven from hex pad
+
+Got it — we’ll treat the **4-digit number as minutes of angle (arcminutes)**, not time.
 
 Because you’re running **open-loop DC motors with no encoders**, the only way to “count down arcminutes” is to **calibrate each axis’ angular rate** (arcmin/second) at your chosen drive (here: full ON through the L298N). The program below:
 
