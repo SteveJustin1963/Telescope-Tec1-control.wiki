@@ -1,4 +1,76 @@
-# wiring 
+# Gearing
+
+Short answer: with **only 10:1 reduction**, a typical 12 V DC motor will move the axis **an absurd amount** in 30 s at full ON—**dozens to hundreds of full turns**. That’s far beyond telescope-slew territory and will likely slam into hard-stops unless you add much higher overall reduction.
+
+---
+
+## Why it explodes in angle
+
+A handy identity:
+
+* **deg/s = 6 × (motor RPM / total\_gear\_ratio)**
+* Therefore for **30 s** at full ON:
+  **degrees moved = 180 × (motor RPM / total\_gear\_ratio)**
+
+With **10:1** total reduction, that simplifies to:
+
+> **degrees in 30 s ≈ 18 × (motor RPM)**
+
+### Example expectations (10:1 total)
+
+| Motor RPM (under load) | Deg in 30 s | Revolutions of the axis |
+| ---------------------: | ----------: | ----------------------: |
+|                500 rpm |      9,000° |                25 turns |
+|              1,500 rpm |     27,000° |                75 turns |
+|              3,000 rpm |     54,000° |               150 turns |
+
+Even a “slow” 500 rpm motor would spin the axis \~**25 full turns** in 30 s. That’s why 10:1 alone isn’t usable for a telescope axis.
+
+---
+
+## What you actually want (slew vs. track)
+
+* **Tracking:** \~**0.004178°/s** (15 arcsec/s)
+* **Slewing:** typically **2–5°/s**
+
+Given a motor speed **M** (RPM), the **required total reduction** for a desired slewing rate **ω (deg/s)** is:
+
+> **gear\_ratio ≈ (6 × M) / ω**
+
+Examples:
+
+* M = **3000 rpm**, target **ω = 4°/s** → gear ≈ **(6×3000)/4 = 4500:1**
+* M = **1500 rpm**, target **ω = 3°/s** → gear ≈ **(6×1500)/3 = 3000:1**
+* M = **600 rpm**,  **ω = 3°/s** → gear ≈ **1200:1**
+
+This is why telescope drives commonly stack reductions (e.g., **motor gearbox \~10–50:1**, **belt \~3:1**, **worm \~144:1**) for a **few thousand to ten-thousand:1 total**.
+
+> Example architecture: **10:1 gearbox × 3:1 belt × 144:1 worm ⇒ 4320:1 total**
+> With **3000 rpm** motor: deg/s ≈ 6×3000/4320 ≈ **4.17°/s** (great for slewing).
+> You’d then PWM way down (or use closed loop) for tracking.
+
+---
+
+## For your calibration step in the program
+
+If you *do* a “30 s at full ON” test to seed the `*_RATE_Q8_8` constants:
+
+1. **Start with lots more reduction** (or limit the command to a tiny test duration like **0.5–1 s**) so you don’t over-rotate.
+2. Measure actual **degrees moved** in that window.
+3. Compute **arcmin/s = (degrees × 60) / seconds**, then set `*_RATE_Q8_8 = round(arcmin/s × 256)`.
+
+Until you have sufficient reduction (or encoders), open-loop “arcminutes of angle” will be very coarse and drift with load/voltage/temperature.
+
+---
+
+## Next steps (practical)
+
+* Tell me your motor’s **loaded RPM** and any **belt/worm** you already have.
+* We’ll pick a **target total ratio** (e.g., 3000–6000:1), then update the code’s **rate constants** and (optionally) add a **fast/slow PWM** so you can jog safely before you build out the full reduction.
+* If you must test with 10:1 right now, cap the run to **<0.5 s** and be ready on the kill switch. That’ll still be \~**(deg ≈ 3 × motor RPM)** in half a second—e.g., 1500 rpm → \~**4500°** (12.5 turns). Use a **very small duty** (few %) instead of full ON if you try this.
+
+
+# Wiring 
 
 Below is a **clean, minimal wiring** for your TEC-1 → **L298N dual H-bridge** using **four I/O ports** (0x0A..0x0D) as we coded. It assumes each port’s **D0** bit is the line you’re toggling (we always output 0x00 or 0x01).
 
