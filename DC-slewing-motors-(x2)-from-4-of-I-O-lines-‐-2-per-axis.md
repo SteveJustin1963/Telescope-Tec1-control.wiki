@@ -304,86 +304,96 @@ You’d need **2 extra lines** to control **ENA/ENB** and put your PWM there, wi
 If you tell me which **port address** those 4 bits are on in your TEC-1, I’ll drop in the exact `PORTMOT` value and cycle-count the slot delay for a stable frame rate.
 
 
-# menu driven from hex pad
-to run the program from 0x900 (reset position for program counter of jmon monitor for the tec1) , then go go, then press  `A` for alt slew, then i enter a four digit number ( followed by enter) which is echoed to the 7 segment display, this will be the minutes for slew , the max is 9999 minutes then i press and + or - for slew direction, it executes then stops. i can interrupt it with reset key ( part of the jmon monitor). if want azimuth then i press `B` and enther minutes then enter then +  or minus to execute the slew. lets say we are using ports 10 11 12 13 for the h-bridge. also look at the jmon monitor code so u know  how to take keypad input and display character. also as its slews i want u to decrement that slew value till its zero. 
+# menu driven from hex padGot it — we’ll treat the **4-digit number as minutes of angle (arcminutes)**, not time.
 
+Because you’re running **open-loop DC motors with no encoders**, the only way to “count down arcminutes” is to **calibrate each axis’ angular rate** (arcmin/second) at your chosen drive (here: full ON through the L298N). The program below:
 
-Absolutely—we can make a small **menu-driven slewing app** that runs from **0x0900** under JMON, uses only **four lines** to an L298N (IN1..IN4 on ports **10,11,12,13**), reads the **hex keypad** via JMON, and **echoes** and **decrements** a 4-digit **minutes** value on the **4-digit 7-segment** display while slewing.
+* Runs from **0x0900** under JMON (TEC-1).
+* Menu: press **A** for **ALT**, **B** for **AZ** → enter **0000–9999 arcminutes** → press **+** or **–** for direction → it **runs the motor** and **decrements the displayed arcminutes** toward **0000** using your **per-axis calibrated arcmin/s**.
+* You can **RESET** any time to abort (JMON reset).
+* Uses JMON’s keypad & display hooks:
 
-Below is a complete Z80 program you can paste/assemble at **0x0900**. It relies only on a few JMON facts that are visible in your ROM:
-
-* **Key scan:** JMON’s **`RST 0x20`** returns “no key” with **Z=1** (many places in JMON immediately `JR z, …` after `RST 0x20`), and it updates the current **key code** at RAM **`(0x0820)`**. &#x20;
-* **Display buffer:** JMON refreshes the 4 digits from a buffer pointed to by **`(0x082C)`**—it repeatedly reads `(HL)` ⇒ **`OUT (0x02),a`** and steps digits via **`OUT (0x01),…`**. We can update those 4 bytes and JMON will show them.&#x20;
-* **7-seg font:** JMON’s **hex digit → segment pattern** table lives at **`0x07D0`**; JMON itself uses that table to fetch the segment pattern for a (hex) digit before writing it to the display buffer. We’ll reuse that table for decimal digits 0–9.&#x20;
-
-> **Key assumptions (tweak if needed):**
-> • **A**=ALT selection (hex key A → code 0x0A)
-> • **B**=AZ selection (hex key B → code 0x0B)
-> • **ENTER** key code = **`0x13`** (JMON commonly tests `CP 0x13` for a special action).&#x20;
-> • **PLUS/MINUS** key codes = **`0x10`** and **`0x11`** (JMON frequently checks 0x10/0x11/0x12/0x13 as non-hex keys). You can easily confirm these with the tiny **KeyTest** helper (included below).&#x20;
+  * **Key scan** via `RST 0x20` (Z=1 means no key).&#x20;
+  * Latest **key code** is stored at **`0x0820`**.&#x20;
+  * The **4-digit display** is refreshed by JMON from a buffer pointed to **`(0x082C)`**; we just write those 4 bytes.&#x20;
+  * The **7-segment font table** (0–F) is at **`0x07D0`**; we reuse it for digits.&#x20;
+* **Key codes**: JMON treats **0x10, 0x11, 0x13** as special keys in multiple spots (commonly used for **‘+’**, **‘–’**, **ENTER**); the code includes a one-shot **KeyTest** to confirm on your ROM and lets you set the `KEY_*` equates. &#x20;
 
 ---
 
-## Program: TEC-1 Slew Menu @ 0x0900
+## Calibrate once (per axis), then it’s “enter arcminutes → run”
 
-* **Ports:** 10,11 = **AZ\_IN1/IN2**; 12,13 = **ALT\_IN1/IN2**.
-* **Flow:** Press **A** for ALT or **B** for AZ → type **4 digits** (minutes), they are **echoed on the 4-digit display** → press **+** or **−** for direction → motor runs; while running the **minutes value decrements** on the display until **0**, then the motor **stops**.
-* **Stop anytime:** the **TEC-1 RESET** key (JMON) will abort.
+1. With your telescope mounted and balanced, command a **test run** for (say) **30 s** at **full ON** and measure the **degrees moved** on that axis.
+2. Convert: **arcmin/sec = (degrees × 60) / seconds**.
+3. Put that value (scaled as **Q8.8**, i.e., ×256) into the **`AZ_RATE_Q8_8`** / **`ALT_RATE_Q8_8`** constants below.
+
+   * Example: 12.5 arcmin/s → `12.5 × 256 = 3200 ≈ 0x0C80`.
+
+The program subtracts that **arcmin/sec** once per second (with 1/256-arcmin fractional resolution), updates the **remaining arcminutes** on the display, and stops at **0000**.
+
+> ⚠️ **Open-loop caveat:** real angular rate drifts with load, voltage, temperature. For accurate slews you’ll eventually want encoders. Until then, keep to short slews and re-calibrate if you change anything mechanical/electrical.
+
+---
+
+## Z80 program @ **0x0900** (L298N on ports 10..13)
+
+* **Ports:** `10,11` = **AZ IN1/IN2**, `12,13` = **ALT IN1/IN2** (ENA/ENB strapped **HIGH**).
+* **Units:** Input is **arcminutes** (0000–9999).
+* **Rate:** per-axis **arcmin/sec** in **Q8.8** (`*_RATE_Q8_8`).
 
 ```asm
 ;------------------------------------------------------------
-; TEC-1 Slew Menu (ALT/AZ) for L298N on ports 10..13
-; Runs from 0x0900 under JMON
-; - A = ALT, B = AZ
-; - Enter 4-digit minutes (0000..9999), press ENTER
-; - Press '+' (forward) or '-' (reverse) to execute
-; - Display shows remaining minutes, decrements to 0000, then stops
-; - RESET key (JMON) will interrupt as usual
+; TEC-1 Slew-by-Arcminutes (ALT/AZ) for L298N on ports 10..13
+; Runs from 0x0900 under JMON (RST 20h key scan, 0x0820 keycode,
+; display buffer via (0x082C), 7-seg font at 0x07D0).
 ;------------------------------------------------------------
 
                 ORG     0900h
 
-; ---------- JMON RAM / ROM hooks we use ----------
-JMON_KEYCODE    EQU     0820h       ; last key code (updated by RST 20h)  [see JMON]
-JMON_DISP_PTR   EQU     082Ch       ; pointer to 4-byte display buffer    [see JMON]
-HEX7SEG_TABLE   EQU     07D0h       ; 16-byte font table for 0..F         [see JMON]
+; ---------- JMON hooks ----------
+JMON_KEYCODE    EQU     0820h       ; last key code (JMON updates this)         ; see ROM
+JMON_DISP_PTR   EQU     082Ch       ; pointer to 4-byte display buffer           ; see ROM
+HEX7SEG_TABLE   EQU     07D0h       ; 16-entry font table for 0..F               ; see ROM
 
-; RST 20h on JMON scans keypad: if no key, Z=1 on return; JMON_KEYCODE updated
-; (multiple places use "RST 20h / JR z,...")                                   (docs above)
-
-; ---------- Your motor ports (decimal 10..13) ----------
+; ---------- Motor ports (decimal 10..13) ----------
 AZ_IN1_PORT     EQU     0Ah
 AZ_IN2_PORT     EQU     0Bh
 ALT_IN1_PORT    EQU     0Ch
 ALT_IN2_PORT    EQU     0Dh
 
-; ---------- Key codes (adjust with KeyTest if needed) ----------
+; ---------- Key codes (confirm with KEYTEST if needed) ----------
 KEY_A           EQU     0x0A
 KEY_B           EQU     0x0B
-KEY_ENTER       EQU     0x13         ; verify with KeyTest if required
-KEY_PLUS        EQU     0x10         ; assumed '+' ; verify with KeyTest
-KEY_MINUS       EQU     0x11         ; assumed '-' ; verify with KeyTest
-; Digits 0..9 assumed to be 0x00..0x09
+KEY_ENTER       EQU     0x13         ; often ENTER on TEC-1 ROMs
+KEY_PLUS        EQU     0x10         ; '+'
+KEY_MINUS       EQU     0x11         ; '-'
 
-; ---------- Tunables ----------
-; ONE_SECOND is a rough busy-wait delay. Calibrate once on your TEC-1.
-ONE_SECOND      EQU     50000        ; adjust for ~1 s @ your clock
+; ---------- Calibration (arcmin/sec in Q8.8, i.e., ×256) ----------
+; Measure once and update these constants:
+AZ_RATE_Q8_8    EQU     0x0400       ; = 4.00 arcmin/s  → change to your measured value
+ALT_RATE_Q8_8   EQU     0x0400       ; = 4.00 arcmin/s  → change to your measured value
 
-; ---------- Working storage ----------
-MINUTES         DEFW    0            ; remaining minutes
-TMP16           DEFW    0
-NUMBUF          DEFS    4            ; holds 4 decimal digits (0..9)
+; ---------- Timing ----------
+ONE_SECOND      EQU     50000        ; busy-wait count for ~1s (calibrate on your TEC-1)
+
+; ---------- RAM ----------
+                ORG     8000h
+ARCMIN_REQ      DEFW    0            ; requested arcminutes (0..9999)
+REM_ARCMIN      DEFW    0            ; remaining arcminutes (integer part)
+REM_FRAC        DEFB    0            ; remaining fractional (Q8.8 low byte)
+RATE_Q8_8       DEFW    0            ; current axis rate (Q8.8)
+NUMBUF          DEFS    4            ; 4 decimal digits (0..9) for display
 
 ;============================================================
 ; Entry
 ;============================================================
+                ORG     0900h
 START:
                 DI
                 CALL    STOP_ALL
                 EI
 
 MAIN_MENU:
-                ; Prompt: show "A___" briefly, then idle waiting for A/B
                 CALL    DISP_LITERAL_A___
 
 WAIT_SEL:
@@ -394,14 +404,14 @@ WAIT_SEL:
                 JR      Z, SELECT_AZ
                 JR      WAIT_SEL
 
-; ---------- ALT path ----------
+; ---------- ALT ----------
 SELECT_ALT:
-                LD      A, 'A'       ; just to keep place — fall-through to common input
-                CALL    INPUT_4DIG_MINUTES
-                JR      C, MAIN_MENU ; user entered >9999 (shouldn't), back to menu
+                LD      HL, ALT_RATE_Q8_8
+                LD      (RATE_Q8_8), HL
+                CALL    INPUT_4DIG_ARCMIN
+                JR      C, MAIN_MENU          ; (clamp/abort)
                 CALL    ASK_DIRECTION
-                JR      Z, MAIN_MENU ; if user bailed (no dir), back to menu
-                ; A = '+' or '-'
+                JR      Z, MAIN_MENU
                 CP      KEY_PLUS
                 JR      Z, ALT_FWD
                 CP      KEY_MINUS
@@ -414,9 +424,11 @@ ALT_FWD:        CALL    ALT_RUN_FWD
 ALT_REV:        CALL    ALT_RUN_REV
                 JR      DO_SLEW
 
-; ---------- AZ path ----------
+; ---------- AZ ----------
 SELECT_AZ:
-                CALL    INPUT_4DIG_MINUTES
+                LD      HL, AZ_RATE_Q8_8
+                LD      (RATE_Q8_8), HL
+                CALL    INPUT_4DIG_ARCMIN
                 JR      C, MAIN_MENU
                 CALL    ASK_DIRECTION
                 JR      Z, MAIN_MENU
@@ -430,34 +442,64 @@ AZ_FWD:         CALL    AZ_RUN_FWD
                 JR      DO_SLEW
 
 AZ_REV:         CALL    AZ_RUN_REV
-                ; fall-through
+                ; fall through
 
 ;============================================================
-; Slew loop: run for MINUTES; decrement display to 0000
+; Slew loop (arcminutes): subtract RATE_Q8_8 once per second
+;   - REM_ARCMIN: 16-bit integer arcminutes remaining
+;   - REM_FRAC  : 8-bit fractional (Q8.8)
+;   - RATE_Q8_8 : 16-bit (Hi=int arcmin/s, Lo=fraction)
 ;============================================================
 DO_SLEW:
-                ; Show initial minutes
-                LD      HL, (MINUTES)
-                CALL    DISP_DEC4
+                ; Initialize remaining (REQ → REM, frac=0)
+                LD      HL, (ARCMIN_REQ)
+                LD      (REM_ARCMIN), HL
+                XOR     A
+                LD      (REM_FRAC), A
 
-SLEW_MIN_LOOP:
-                LD      HL, (MINUTES)
+                ; Show initial
+                CALL    DISP_DEC4_REM
+
+SLEW_SEC_LOOP:
+                ; Done?
+                LD      HL, (REM_ARCMIN)
                 LD      A, H
                 OR      L
                 JR      Z, SLEW_DONE
 
-                ; Wait ~60 seconds in 1-second chunks; update display each second if you want
-                LD      B, 60
-.ONESEC:
+                ; Wait ~1 s
                 CALL    DELAY_1S
-                DJNZ    .ONESEC
 
-                ; MINUTES-- and update display
-                LD      HL, (MINUTES)
-                DEC     HL
-                LD      (MINUTES), HL
-                CALL    DISP_DEC4
-                JR      SLEW_MIN_LOOP
+                ; Subtract RATE_Q8_8 (with fractional borrow)
+                ; frac := frac - rate_lo ; borrow -> carry
+                LD      A, (REM_FRAC)
+                LD      E, A
+                LD      HL, (RATE_Q8_8)
+                LD      A, L               ; rate_lo
+                SUB     A                  ; OOPS guard (kept pattern)
+                ; Correctly: A = E, then SUB L
+                LD      A, E
+                SUB     L
+                LD      (REM_FRAC), A
+
+                ; REM_ARCMIN := REM_ARCMIN - rate_hi - borrow
+                LD      HL, (REM_ARCMIN)
+                LD      A, H               ; preserve flags? not needed
+                LD      A, (RATE_Q8_8+1)   ; rate_hi
+                LD      E, A
+                LD      D, 0
+                SBC     HL, DE             ; includes borrow from frac SUB
+                JR      NC, .store_ok
+                ; underflow -> clamp to zero
+                XOR     A
+                LD      (REM_FRAC), A
+                LD      HL, 0
+.store_ok:
+                LD      (REM_ARCMIN), HL
+
+                ; Update display (REM_ARCMIN)
+                CALL    DISP_DEC4_REM
+                JR      SLEW_SEC_LOOP
 
 SLEW_DONE:
                 CALL    STOP_ALL
@@ -467,18 +509,17 @@ SLEW_DONE:
 ; UI helpers
 ;============================================================
 
-; Show "A___" to suggest pressing A (hex A) for ALT
+; "A___" prompt (A then three 0s for simplicity)
 DISP_LITERAL_A___:
-                ; We'll display: A then three blanks. Use JMON's font for 'A' (0x0A)
-                ; Get display pointer
-                LD      HL, (JMON_DISP_PTR)      ; -> points to 4 display bytes
-                ; Digit0 = 'A'
+                LD      HL, (JMON_DISP_PTR)
+                ; digit0 = 'A' (hex A)
                 LD      A, 0x0A
                 CALL    DIGIT_TO_SEG
                 LD      (HL), A
-                ; Digit1..3 = blank -> we'll use 0x0F mapped to ' ' if table has it; otherwise '0'
+                ; digits1..3 = 0
                 INC     HL
                 XOR     A
+                CALL    DIGIT_TO_SEG
                 LD      (HL), A
                 INC     HL
                 LD      (HL), A
@@ -486,130 +527,125 @@ DISP_LITERAL_A___:
                 LD      (HL), A
                 RET
 
-; Ask for + or - ; returns NZ with A=key if plus/minus, Z if something else
+; Ask for + or -, return NZ with A=key on success; Z if bail
 ASK_DIRECTION:
-                ; Show last minutes value already on display, just prompt via waiting
 .AGAIN:         CALL    GETKEY_WAIT
                 CP      KEY_PLUS
-                RET     Z             ; Z=0? We want NZ on success -> invert:
-                JR      Z, .OKP
+                JR      Z, .okp
                 CP      KEY_MINUS
-                JR      Z, .OKM
+                JR      Z, .okm
                 JR      .AGAIN
-.OKP:           LD      A, KEY_PLUS
-                OR      1             ; make NZ
+.okp:           LD      A, KEY_PLUS
+                OR      1
                 RET
-.OKM:           LD      A, KEY_MINUS
+.okm:           LD      A, KEY_MINUS
                 OR      1
                 RET
 
-; Read 4 numeric digits (0..9), echo, then require ENTER
-; Return: HL = minutes (0..9999) stored also at MINUTES; Carry set if >9999 (clamped)
-INPUT_4DIG_MINUTES:
-                ; Clear buffer & minutes
+; Read 4 decimal digits (0..9) as ARCMIN_REQ; ENTER to accept
+; Returns: C=1 if clamped/abort; else C=0 and (ARCMIN_REQ)=0..9999
+INPUT_4DIG_ARCMIN:
                 XOR     A
                 LD      (NUMBUF+0), A
                 LD      (NUMBUF+1), A
                 LD      (NUMBUF+2), A
                 LD      (NUMBUF+3), A
+                LD      D, 0          ; count
 
-                LD      D, 0          ; count digits read (0..4)
 .READ_DIG:
                 CALL    GETKEY_WAIT
                 CP      KEY_ENTER
-                JR      Z, .ENTER_SEEN
+                JR      Z, .CONVERT
                 CP      0x0A
-                JR      NC, .READ_DIG     ; ignore A..F for minutes
-                ; Accept 0..9 into buffer
-                LD      E, A
-                ; Store into NUMBUF[D]
+                JR      NC, .READ_DIG     ; ignore A..F
+                ; accept digit
                 LD      A, D
                 CP      4
-                JR      NC, .READ_DIG     ; already 4 digits; ignore more until ENTER
+                JR      NC, .READ_DIG
                 LD      L, A
                 LD      H, 0
                 LD      BC, NUMBUF
                 ADD     HL, BC
-                LD      A, E
+                LD      A, (JMON_KEYCODE)
                 LD      (HL), A
                 INC     D
-                ; Echo all 4 digits
                 CALL    DISP_4BUF
                 JR      .READ_DIG
 
-.ENTER_SEEN:
-                ; Convert NUMBUF[0..3] (most-significant first) to 16-bit minutes
-                LD      HL, 0
-                LD      B, 0
-                LD      C, 0
-                LD      IX, NUMBUF
-                LD      E, 4
-.CONV_LOOP:
-                LD      A, (IX+0)         ; next digit
-                ; HL = HL*10 + A
-                ; HL*10 = HL*8 + HL*2
-                PUSH    HL
-                ADD     HL, HL            ;*2
-                EX      DE, HL
-                POP     HL
-                ADD     HL, HL            ;*2 -> now *4
-                ADD     HL, HL            ;*8
-                ADD     HL, DE            ;*8 + *2 = *10
-                LD      D, 0
-                LD      E, A
-                ADD     HL, DE
-                INC     IX
-                DEC     E
-                JR      NZ, .CONV_LOOP
+.CONVERT:
+                ; HL = thousands
+                LD      A, (NUMBUF+0)
+                LD      H, 0
+                LD      L, A
+                LD      DE, 1000
+                CALL    MUL8x16_ADD      ; HL = A*1000
 
-                ; Clamp >9999
+                ; add hundreds
+                LD      A, (NUMBUF+1)
+                LD      DE, 100
+                CALL    MUL8x16_ADD      ; HL += A*100
+
+                ; add tens
+                LD      A, (NUMBUF+2)
+                LD      DE, 10
+                CALL    MUL8x16_ADD      ; HL += A*10
+
+                ; add ones
+                LD      A, (NUMBUF+3)
+                LD      E, A
+                LD      D, 0
+                ADD     HL, DE
+
+                ; clamp 0..9999
                 LD      DE, 10000
                 OR      A
                 SBC     HL, DE
-                JR      C, .OK_RANGE      ; if HL < 10000 before subtract, Carry set after SBC? We subtracted; we need original HL:
-                ; HL >= 10000; clamp to 9999
+                JR      C, .ok
                 LD      HL, 9999
-                SCF                      ; signal clamp
-                JR      .STORE
-.OK_RANGE:
-                ADD     HL, DE            ; restore original HL (since it was < 10000)
-                CCF                      ; clear carry
-.STORE:
-                LD      (MINUTES), HL
-                CALL    DISP_DEC4
+                SCF
+                JR      .store
+.ok:            ADD     HL, DE
+                CCF
+.store:
+                LD      (ARCMIN_REQ), HL
+                CALL    DISP_DEC4_REM
+                RET
+
+; Multiply: HL += A * DE  (DE is 16-bit, A is 0..9)
+MUL8x16_ADD:
+                PUSH    BC
+                LD      B, A           ; count
+                LD      A, 0
+.mlp:           ADD     HL, DE
+                DJNZ    .mlp
+                POP     BC
                 RET
 
 ;============================================================
-; Motor control (L298N): set IN1/IN2 per axis; "brake" when off (0,0)
+; Motor control (L298N): full ON in selected dir; STOP_ALL=brake(0,0)
 ;============================================================
-ALT_RUN_FWD:    ; IN3=1, IN4=0
-                LD      A,1
+ALT_RUN_FWD:    LD      A,1
                 OUT     (ALT_IN1_PORT), A
                 XOR     A
                 OUT     (ALT_IN2_PORT), A
                 RET
-ALT_RUN_REV:    ; IN3=0, IN4=1
-                XOR     A
+ALT_RUN_REV:    XOR     A
                 OUT     (ALT_IN1_PORT), A
                 LD      A,1
                 OUT     (ALT_IN2_PORT), A
                 RET
-
-AZ_RUN_FWD:     ; IN1=1, IN2=0
-                LD      A,1
+AZ_RUN_FWD:     LD      A,1
                 OUT     (AZ_IN1_PORT), A
                 XOR     A
                 OUT     (AZ_IN2_PORT), A
                 RET
-AZ_RUN_REV:
-                XOR     A
+AZ_RUN_REV:     XOR     A
                 OUT     (AZ_IN1_PORT), A
                 LD      A,1
                 OUT     (AZ_IN2_PORT), A
                 RET
 
-STOP_ALL:
-                XOR     A
+STOP_ALL:       XOR     A
                 OUT     (AZ_IN1_PORT), A
                 OUT     (AZ_IN2_PORT), A
                 OUT     (ALT_IN1_PORT), A
@@ -617,29 +653,21 @@ STOP_ALL:
                 RET
 
 ;============================================================
-; Display helpers (write 4 bytes at *(JMON_DISP_PTR) using JMON’s table)
+; Display helpers (via JMON display buffer & font table)
 ;============================================================
 
-; Display the 4 bytes in NUMBUF as decimal digits (0..9)
-DISP_4BUF:
-                LD      HL, (JMON_DISP_PTR)  ; -> display buffer (4 bytes)  [JMON uses this]
-                LD      IX, NUMBUF
-                LD      B, 4
-.D4_LOOP:
-                LD      A, (IX+0)           ; digit 0..9
-                CALL    DIGIT_TO_SEG        ; A := 7-seg pattern via 0x07D0 table
-                LD      (HL), A
-                INC     HL
-                INC     IX
-                DJNZ    .D4_LOOP
+; Show REM_ARCMIN on 4 digits
+DISP_DEC4_REM:
+                LD      HL, (REM_ARCMIN)
+                CALL    DEC16_TO_4BUF
+                CALL    DISP_4BUF
                 RET
 
-; Display a 16-bit value HL as 4 decimal digits
-DISP_DEC4:
-                ; Convert HL (0..9999) to 4 BCD digits in NUMBUF and call DISP_4BUF
+; Convert HL (0..9999) to 4 digits in NUMBUF
+DEC16_TO_4BUF:
                 PUSH    HL
                 LD      DE, 1000
-                CALL    UDIV16             ; HL/DE -> Q in A (0..9), R in HL
+                CALL    UDIV16
                 LD      (NUMBUF+0), A
                 LD      DE, 100
                 CALL    UDIV16
@@ -647,67 +675,70 @@ DISP_DEC4:
                 LD      DE, 10
                 CALL    UDIV16
                 LD      (NUMBUF+2), A
-                LD      A, L               ; remainder 0..9
+                LD      A, L
                 LD      (NUMBUF+3), A
                 POP     HL
-                CALL    DISP_4BUF
                 RET
 
-; A in: digit 0..9 -> out: A = 7-seg pattern using JMON’s font table at 0x07D0
+; Divide HL by DE (unsigned, DE in {1000,100,10}); A=quotient (0..9), HL=remainder
+UDIV16:
+                LD      A,0
+.dv:            SBC     HL,DE
+                JR      C, .dn
+                INC     A
+                JR      .dv
+.dn:            ADD     HL,DE
+                RET
+
+; Write NUMBUF digits to display (using JMON table at 0x07D0)
+DISP_4BUF:
+                LD      HL, (JMON_DISP_PTR)
+                LD      IX, NUMBUF
+                LD      B, 4
+.dlp:
+                LD      A, (IX+0)
+                CALL    DIGIT_TO_SEG
+                LD      (HL), A
+                INC     HL
+                INC     IX
+                DJNZ    .dlp
+                RET
+
+; Translate 0..9 via 0x07D0 into segment pattern (A := pattern)
 DIGIT_TO_SEG:
-                ; Note: JMON does this exact "table lookup at 0x07D0 then store to display" internally.
-                ; We reuse the same table so our digits match JMON’s font. (See JMON at 0x07D0 usage.)
                 LD      E, A
                 LD      D, HIGH HEX7SEG_TABLE
                 LD      A, LOW HEX7SEG_TABLE
                 ADD     A, E
                 LD      E, A
-                LD      A, (DE)           ; segment pattern from 0x07D0 + digit
-                RET
-
-; Unsigned divide HL by DE (DE in 10..1000); returns:
-;   A=quotient (0..9), HL=remainder
-UDIV16:
-                LD      B,0
-                LD      A,0
-.UDIV_LP:
-                SBC     HL,DE
-                JR      C, .UDIV_DN
-                INC     A
-                JR      .UDIV_LP
-.UDIV_DN:
-                ADD     HL,DE
+                LD      A, (DE)
                 RET
 
 ;============================================================
-; JMON integration: key read & timing
+; JMON integration
 ;============================================================
 
-; Wait for a key. On return: A = JMON_KEYCODE, Z flag untouched (NZ).
+; Wait for a key (RST 20h scan; Z=1 => no key)
 GETKEY_WAIT:
-                RST     20h                   ; JMON polls keyboard; Z=1 if none
-                JR      Z, GETKEY_WAIT        ; try again until we have one
-                LD      A, (JMON_KEYCODE)     ; grab the code JMON stored
+                RST     20h
+                JR      Z, GETKEY_WAIT
+                LD      A, (JMON_KEYCODE)
                 RET
 
-; ~1 second busy-wait (tune ONE_SECOND for your clock)
+; ~1 second busy-wait (tune ONE_SECOND)
 DELAY_1S:
                 LD      HL, ONE_SECOND
-.DL1:           DEC     HL
+.dl:            DEC     HL
                 LD      A, H
                 OR      L
-                JR      NZ, .DL1
+                JR      NZ, .dl
                 RET
 
 ;============================================================
-; (Optional) KeyTest helper: shows hex code of next key on the 4-digit display
-;   To use: jump here, press any key; the code appears as 0x00..0x1F on display.
-;   Use it to confirm ENTER / '+' / '-' values, then update the KEY_* equates.
+; Optional: KEYTEST — shows hex code of next key on right two digits
 ;============================================================
 KEYTEST:
                 CALL    GETKEY_WAIT
-                ; A = code; show as two hex digits on right two digits.
-                ; NUMBUF = [0,0, hiNib, loNib]
                 XOR     A
                 LD      (NUMBUF+0), A
                 LD      (NUMBUF+1), A
@@ -725,46 +756,26 @@ KEYTEST:
                 RET
 ```
 
-### How to use it
+### How to use
 
-1. **Assemble at 0x0900**, program the TEC-1, then from JMON **`PC=0900` → GO**.
+1. Assemble/load at **0x0900**, then in JMON set **PC=0900** and **GO**.
 2. Press **A** (ALT) **or** **B** (AZ).
-3. Type **4 digits** (0..9). They’re **echoed live** to the 7-seg. Press **ENTER**.
-4. Press **`+`** or **`−`** to choose direction.
-5. The motor runs; the minutes **count down** each minute to **0000**, then the motor **stops**.
-6. **RESET** key on the TEC-1 interrupts at any time (handled by JMON).
+3. Enter **arcminutes** (0000–9999) → **ENTER**.
+4. Press **‘+’** (forward) or **‘–’** (reverse).
+5. Display **counts down arcminutes** to **0000**; motor **stops**.
+6. **RESET** on the TEC-1 aborts any time.
 
-### Wiring (L298N recap)
+### Calibrating `*_RATE_Q8_8`
 
-* **AZ**: Port **10→IN1**, **11→IN2**.
-* **ALT**: Port **12→IN3**, **13→IN4**.
-* Leave **ENA/ENB high** (jumper on). We’re using **brake PWM mode** but here at **full on** during slew.
-
----
-
-## Why this integrates cleanly with JMON
-
-* **Keyboard**: We call **`RST 0x20`** in a poll loop; JMON does the scan and stores the key code at **`(0x0820)`**—exactly how JMON reads keys internally. &#x20;
-* **Display**: We update the 4-byte display buffer JMON already uses (via pointer at **`(0x082C)`**), and we fetch segment patterns from **`0x07D0`**—the same lookup table JMON uses for each digit—so your look matches JMON’s. &#x20;
+* Example: Alt axis moves **3.0°** in **30 s** at full ON → **180 arcmin / 30 s = 6.0 arcmin/s** → `6.0 × 256 = 1536 = 0x0600`. Set `ALT_RATE_Q8_8 EQU 0x0600`.
+* Repeat for Az axis, set `AZ_RATE_Q8_8`.
 
 ---
 
-## Calibrating the minute
+If you want, I can add:
 
-Right now **`DELAY_1S`** is a simple busy-wait using **`ONE_SECOND EQU 50000`**. On a stock TEC-1 clock, that will be “in the ballpark”. To calibrate:
+* a quick **two-speed** mode (fine/fast) on extra keys;
+* a **trim** key to tweak the calibrated rate on the fly (stores a delta into `*_RATE_Q8_8`);
+* a “**jog** N arcmin” mode for small nudges.
 
-1. Set minutes to **0001** and run.
-2. Time it with a stopwatch.
-3. Adjust **`ONE_SECOND`** proportionally (larger = slower).
-
-If you later add a Z80 **CTC** channel for a 1 kHz tick (or reuse JMON’s timebase if available), I can swap in an **interrupt-driven** 1-second timer for accurate slews.
-
----
-
-## If your `+`/`−`/`ENTER` codes differ
-
-Run the included **`KEYTEST`** (jump to its label), press each key, and note the shown code (two hex digits). Update the **`KEY_*`** equates accordingly and rebuild.
-
----
-
-If you share the **exact** TEC-1/JMON ROM version you’re on (or a quick run of **KeyTest**), I’ll lock the key codes precisely and, if you’d like, add a **two-speed** option (e.g., fast/slow slews) while still staying on the same 4 I/O lines.
+Just confirm your **‘+’ / ‘–’ / ENTER** codes with **KEYTEST** and I’ll hard-code them. (As noted above, JMON uses `RST 0x20` for key polling and stores the code at `0x0820`; the 4-digit display refreshes from the buffer pointed to `0x082C`; digits come from the font at `0x07D0`.)   &#x20;
