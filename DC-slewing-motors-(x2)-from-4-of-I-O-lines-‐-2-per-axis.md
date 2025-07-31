@@ -185,7 +185,7 @@ If you tell me exactly **how ports 0x0A..0x0D are exposed** on your TEC-1 (which
 
 
 
-# menu driven from hex pad
+# Code
 
 Got it — we’ll treat the **4-digit number as minutes of angle (arcminutes)**, not time.
 
