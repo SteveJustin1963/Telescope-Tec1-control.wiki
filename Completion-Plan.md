@@ -117,3 +117,80 @@ Below is a 10-week schedule that takes you from “bench full of parts” to “
 - Convert to OnStepX (STM32) when you out-grow the TEC-1.
 
 Follow the checklist week by week and you’ll turn the pile of GitHub notes into a working, push-button Go-To telescope that runs on 1985 tech – and you’ll actually finish it.
+
+
+////
+
+
+Below is a “gap audit” against the repo as it exists today.  
+If it isn’t listed here, assume it is **completely missing** – no stub, no TODO file, no schematic, no code.
+
+---
+
+1. **Coherent top-level README**  
+   - No bill-of-materials, no wiring diagram, no “flash this first” firmware image.
+
+2. **KiCad (or EasyEDA) project**  
+   - Only PNG screenshots of partial scatters; no unified schematic, no PCB, no Gerbers.
+
+3. **Mechanical drawings / STEP files**  
+   - Motor brackets, encoder collars, worm-to-Dobson adapter plates – all absent.
+
+4. **Power budget & wiring harness**  
+   - No fuse values, no wire gauges, no connector part numbers.  
+   - No separate motor / logic ground scheme → noise gremlin guaranteed.
+
+5. **Motor driver choice & schematic**  
+   - Mentions L298N in text but no hook-up drawing, no fly-back diodes, no current-sense resistor.
+
+6. **Emergency-stop & limit-switch circuit**  
+   - Software talks about limits; no hardware interlock (relay/FET crowbar).
+
+7. **Real-time clock / calendar**  
+   - Sidereal tracking needs UTC + date; code still expects user to type it in every boot.
+
+8. **LCD / OLED status display**  
+   - Only mentions 6-digit 7-seg; no driver code, no I²C GPIO expander schematic.
+
+9. **Full LX200 command set**  
+   - Only :GR#, :GD#, :Sr#, :Sd#, :MS# listed; missing :Q# (quit slew), :CM# (sync), :RC# / :RM# (rate change), etc.
+
+10. **Coordinate transformation module**  
+    - Repo has AM9511 SPI sample but no working MINT subroutine that returns alt,az given RA,Dec,JD,lat,lon.
+
+11. **Alignment math implementation**  
+    - No 1-, 2- or 3-star matrix solver; no EEPROM storage of model coefficients.
+
+12. **Periodic-Error-Correction (PEC) buffer**  
+    - Place-holder comment only; no RAM layout, no playback interrupt routine.
+
+13. **ST-4 autoguide port hardware & ISR**  
+    - Four opto-isolators and 1 ms timer tick code are both missing.
+
+14. **Boot-loader / firmware update path**  
+    - TEC-1 has no way to field-update; no serial loader, no Intel-Hex parser.
+
+15. **Calibration & tuning procedure document**  
+    - No step-by-step for “how to measure ticks-per-degree”, “how to set cone error”, etc.
+
+16. **Safety & compliance notes**  
+    - Laser pointer >1 mW mentioned; no copy of Australian permit template, no warning label artwork.
+
+17. **Test suite / continuous-integration**  
+    - No GitHub action that assembles the Z80 code, no Python script that feeds LX200 commands to a dummy serial port and asserts replies.
+
+18. **License file**  
+    - Repo is public but has no LICENSE; legally no one can reuse the code.
+
+19. **Issue & feature templates**  
+    - Blank issue tracker; contributors don’t know whether to file bugs against hardware, firmware or math.
+
+20. **Project roadmap / Kanban board**  
+    - No milestones, no “good first issue” tags → hard for volunteers to jump in.
+
+---
+
+If you add **only the first five items** (README, KiCad, mechanicals, power plan, motor driver schematic) the project becomes reproducible; the rest can be filled in incrementively without blocking a minimal working telescope.
+
+//////
+
