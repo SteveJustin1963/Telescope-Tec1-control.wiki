@@ -107,3 +107,68 @@ Set polar axis angle = **your latitude**.
 ---
 
 *By Bill, Optics Central | For visual astronomy — precision to arcseconds is for astrophotography.*
+
+
+
+/////
+
+# Finding True South in Sydney
+
+**True south** = geographic South Pole direction  
+**Magnetic south** = where compass points (Earth’s magnetic field)
+
+In **Sydney**, **magnetic declination ≈ 12.5° east**  
+→ **True south is 12.5° east of magnetic south**
+
+---
+
+## Method 1: Using a Magnetic Compass
+
+1. **Find magnetic south**  
+   → Compass needle points to **180°**
+
+2. **Adjust for declination**  
+   → Subtract 12.5° (since declination is **east**)  
+   → **True south = 180° – 12.5° = 167.5°**
+
+3. **Align your mount**  
+   → Rotate so polar axis points to **167.5°** on compass
+
+> **Tip**: Stand north of tripod, sight over compass toward mount.
+
+---
+
+## Method 2: Shadow Stick (Solar Noon) – Most Accurate
+
+1. **Find local solar noon**  
+   → Use [timeanddate.com](https://www.timeanddate.com/sun/australia/sydney) or app  
+   → Example: ~1:00 PM AEDT (varies by date)
+
+2. **Set up stick**  
+   → Vertical stick or plumb line on flat ground  
+   → Mark center base point
+
+3. **Mark shortest shadow**  
+   → Watch shadow as noon approaches  
+   → At **exact solar noon**, mark **tip of shadow**
+
+4. **Draw the line**  
+   → Line from **base → shadow tip** = **true south**  
+   → Opposite direction = **true north**
+
+---
+
+## Why the Difference?
+
+| **True South**       | **Magnetic South**          |
+|-----------------------|-----------------------------|
+| Points to geographic South Pole | Points to Earth’s magnetic field |
+| Fixed (geographic)    | Varies by location & time   |
+| Needed for polar alignment | Compass default             |
+
+**Declination changes slowly** — check current value at:  
+[geomag.nrcan.gc.ca](https://geomag.nrcan.gc.ca/calc/mdcal-en.php)
+
+---
+
+**For equatorial mount setup**: Use **true south (167.5° in Sydney)** to align polar axis.
