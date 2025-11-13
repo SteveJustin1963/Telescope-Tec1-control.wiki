@@ -99,7 +99,6 @@ Would you like me to write you a **reusable Bash script template** that:
 
 
 
-////////////
 
 
 # Siril_Headless_MultiMachine_HOWTO
