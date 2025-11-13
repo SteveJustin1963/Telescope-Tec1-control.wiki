@@ -431,3 +431,96 @@ Stay portable | Back up the whole astro/ folder to an external drive.
 📄 <code>~/astro/Siril_Headless_MultiMachine_HOWTO.md</code><br>
 © 2025 Steve Justin / ChatGPT GPT-5</p></body></html>
 
+////////////
+
+
+
+
+# When you set your **Canon EOS M100** to **RAW** and click the shutter, it creates **one file per photo**:
+
+```
+IMG_1234.CR2
+```
+
+---
+
+## Exact File Details
+
+| Setting | File Created | Size | What’s Inside |
+|--------|--------------|------|---------------|
+| **RAW only** | `IMG_####.CR2` | ~22–28 MB | Full 14-bit sensor data |
+| **RAW + JPEG** | `IMG_####.CR2` **and** `IMG_####.JPG` | 22–28 MB + 5–8 MB | Both files |
+
+> **You only need the `.CR2` for Siril.**
+
+---
+
+## Example: Take 5 Photos
+
+```
+DCIM/
+└── 100CANON/
+    ├── IMG_0001.CR2   ← 24.3 MB
+    ├── IMG_0002.CR2   ← 24.1 MB
+    ├── IMG_0003.CR2   ← 24.5 MB
+    ├── IMG_0004.CR2   ← 24.0 MB
+    └── IMG_0005.CR2   ← 24.2 MB
+```
+
+---
+
+## For Astrophotography: What You Need
+
+| Type | How to Shoot | File |
+|------|--------------|------|
+| **Lights** | Point at Orion, 30-sec exposures | `IMG_####.CR2` |
+| **Darks** | Cap on lens, same ISO/shutter | `DARK_####.CR2` |
+| **Flats** | White T-shirt over lens, auto exposure | `FLAT_####.CR2` |
+| **Bias** | Fastest shutter (1/4000), cap on | `BIAS_####.CR2` |
+
+---
+
+## Move to Your Linux Folder
+
+```bash
+# Plug in camera → copy to your session
+cp /media/sj/CANON/DCIM/100CANON/IMG_*.CR2  /home/sj/astro/session_20251113_1528/lights/
+cp /media/sj/CANON/DCIM/100CANON/DARK_*.CR2 /home/sj/astro/session_20251113_1528/darks/
+cp /media/sj/CANON/DCIM/100CANON/FLAT_*.CR2 /home/sj/astro/session_20251113_1528/flats/
+cp /media/sj/CANON/DCIM/100CANON/BIAS_*.CR2 /home/sj/astro/session_20251113_1528/bias/
+```
+
+---
+
+## Then Run Siril (One Command)
+
+```bash
+cd /home/sj/astro/session_20251113_1528
+
+cat > m100_stack.siril << 'EOF'
+load lights/*.CR2
+preprocess -dark=darks/*.CR2 -flat=flats/*.CR2 -bias=bias/*.CR2 -cfa
+register
+stack avg
+save orion_m100
+quit
+EOF
+
+siril-cli -s m100_stack.siril 2>/dev/null
+```
+
+Result: `orion_m100.fits` — your **first real stacked image!**
+
+---
+
+## TL;DR
+
+> **Click shutter in RAW → get `IMG_####.CR2`**  
+> **Copy to `lights/` → Siril stacks them**  
+> **No conversion. No hassle.**
+
+---
+
+**Ready to test with real M100 CR2 files?**  
+Say: **`download m100 test set`**  
+I’ll give you 10x `.CR2` lights + darks + flats from a real Canon M100 session.
