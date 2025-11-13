@@ -1830,7 +1830,7 @@ Use software like:
 
 DeepSkyStacker (Windows)
 
-Siril (Linux/macOS)
+Siril (Linux/macOS) https://siril.org/
 
 PixInsight (pro)
 
@@ -1876,7 +1876,7 @@ Image stacking + processing software
 
 ## Want help 
 - picking a filter wheel 
-- or learning how to do RGB + L stacking in free software like Siril or DeepSkyStacker?
+- or learning how to do RGB + L stacking in free software like Siril (https://siril.org/) or DeepSkyStacker?
 
 
 ///////////////
@@ -2007,6 +2007,9 @@ This guide explains how to **mount a USB astronomy camera** (e.g., Arducam IMX46
 | Siril           | All OS          | Full pre/post processing               |
 | PixInsight      | All OS          | Pro-grade (paid)                       |
 
+- https://siril.org/
+
+
 #### 🌑 Planetary:
 | Software        | Platform        | Notes                                  |
 |-----------------|-----------------|----------------------------------------|
@@ -2014,6 +2017,7 @@ This guide explains how to **mount a USB astronomy camera** (e.g., Arducam IMX46
 | RegiStax        | Windows         | Adds sharpening via wavelets           |
 | Siril           | All             | Also supports planetary stacking       |
 
+- https://siril.org/
 ---
 
 ### 🧪 DeepSkyStacker Workflow:
@@ -2025,7 +2029,8 @@ This guide explains how to **mount a USB astronomy camera** (e.g., Arducam IMX46
 
 ### 🌈 Post-processing:
 Use:
-- **GIMP**, **Photoshop**, or **Siril**
+- **GIMP**, **Photoshop**, or **Siril**   
+- https://siril.org/
 - Adjust curves, levels, color balance
 
 ---
@@ -2050,6 +2055,7 @@ Use:
 | 5    | Stack using DSS, Siril, or AutoStakkert|
 | 6    | Post-process with GIMP or Siril        |
 
+- https://siril.org/
 ---
 
 Need help choosing filters, setting up Astroberry, or using INDI drivers on Pi? Just ask!
