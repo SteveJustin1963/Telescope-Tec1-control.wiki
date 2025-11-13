@@ -7,12 +7,12 @@ The Cheapest Option: Build a DIY Equatorial Platform
 An equatorial platform sits underneath your existing Dobsonian mount and slowly tilts to counteract the Earth's rotation. This allows celestial objects to stay in the field of view for extended periods, which is essential for visual observation at high magnification and basic astrophotography. 
 Estimated Cost: US$100–$150 (depending on materials and sourcing). 
 Components Needed:
-
+```
     Wood: Plywood or MDF for the platform's structure.
     Motor: A single, constant-speed stepper motor or geared motor designed for tracking.
     Electronics/Controller: An Arduino board with motor drivers (e.g., OnStep controller is a popular choice for DIY astronomy projects).
     Mechanical Parts: Gears, timing belts/pulleys, bearings, and basic hardware. 
-
+```
 Advantages:
 
     Low Cost: Uses inexpensive materials and hobbyist electronics.
