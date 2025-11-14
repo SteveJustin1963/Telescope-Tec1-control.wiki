@@ -865,7 +865,8 @@ From backyard wonder to award-winning images — **you’ve built it all in Sydn
 **Clear skies — go make the sky yours!** 🌌  
 *(Tag your images #SydneyDIYastro)*
 
-```markdown
+
+
 # Detailed Guide: Drift Test for DIY Equatorial Platform  
 **Measure Tracking Accuracy to ±1 Arcsecond — Sydney/NSW Field Protocol**
 
