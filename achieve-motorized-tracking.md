@@ -159,7 +159,7 @@ This EQ platform transforms your Sydney Dob into a tracking powerhouse, blending
 *Last Updated: November 14, 2025. Weather-dependent; check BOM for Sydney forecasts.*
 
 
-```markdown
+
 ## Polar Alignment Procedure (Southern Hemisphere – Sydney & NSW)
 
 Accurate polar alignment to the **South Celestial Pole (SCP)** is the *make-or-break* step for smooth sidereal tracking. Even a 1° error causes visible drift in ~10 minutes at 200×. This section gives **two methods**: a quick visual method for casual observing and a precise **drift alignment** for astrophotography (unguided >30 s).
@@ -292,7 +292,8 @@ Adding an EQ platform **changes the optical axis load path**. Recollimate **ever
 
 ### Quick Reference Card (Print & Laminate)
 
-```text
+
+``` 
 SYDNEY EQ PLATFORM QUICK START
 1. Level platform
 2. Set latitude: 33.87°
