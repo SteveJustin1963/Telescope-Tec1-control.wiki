@@ -293,7 +293,6 @@ Adding an EQ platform **changes the optical axis load path**. Recollimate **ever
 ### Quick Reference Card (Print & Laminate)
 
 
-``` 
 SYDNEY EQ PLATFORM QUICK START
 1. Level platform
 2. Set latitude: 33.87°
@@ -301,9 +300,8 @@ SYDNEY EQ PLATFORM QUICK START
 4. Align to SCP via Crux (4.5×)
 5. Start motor (PWM ~30%)
 6. Collimate: Cheshire → Laser → Star
-```
 
----
+
 
 **Next Clear Night**: Try the **Jewel Box Cluster (NGC 4755)**—perfect test for pinpoint stars on your new tracking platform!
 ## Advanced Drift Alignment Techniques (Sub-Arcminute Precision)
