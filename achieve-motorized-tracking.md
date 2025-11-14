@@ -306,9 +306,6 @@ SYDNEY EQ PLATFORM QUICK START
 ---
 
 **Next Clear Night**: Try the **Jewel Box Cluster (NGC 4755)**—perfect test for pinpoint stars on your new tracking platform!
-```
-
-```markdown
 ## Advanced Drift Alignment Techniques (Sub-Arcminute Precision)
 
 For **unguided astrophotography** with exposures >2 minutes on a 10–12" Dobsonian (focal length 1200–1500 mm), you need **<5 arcseconds total polar error**. Standard drift alignment gets you ~30–60 arcsec. These **advanced techniques** push accuracy to **<10 arcsec** — essential for stacking 3–5 minute subs of faint galaxies like NGC 5128 (Centaurus A) from Sydney’s outer suburbs.
@@ -374,6 +371,7 @@ Uses **two stars at same declination**, one east, one west, to isolate azimuth a
 
 ### Procedure
 
+```
 | Step | Action |
 |------|--------|
 | 1 | Choose **two stars at Dec ≈ –30°**, separated by ~90° in RA (e.g., **Canopus** and **Acrux**). |
@@ -382,14 +380,15 @@ Uses **two stars at same declination**, one east, one west, to isolate azimuth a
 | 4 | **Calculate Errors**:<br> - **Azimuth error** ∝ (East drift + West drift)<br> - **Altitude error** ∝ (East drift – West drift) |
 | 5 | Adjust platform:<br> - **Azimuth**: Nudge **opposite** to average drift.<br> - **Altitude**: Adjust **half** the difference. |
 | 6 | Repeat until both stars drift **<2 arcsec in 5 min**. |
+```
 
 **Formula (approximate)**:
+
 ```
 Azimuth correction (arcmin) = 0.5 × (Drift_E + Drift_W) × cos(Dec)
 Altitude correction (arcmin) = 0.25 × (Drift_E - Drift_W)
 ```
 
----
 
 ## Method 3: **Cone Error Elimination + Orthogonality Check**
 
@@ -425,11 +424,14 @@ Even with perfect polar alignment, **cone error** (optical axis ≠ RA axis) cau
 
 ## Real-World Performance (Sydney Suburban Test)
 
+```
 | Setup | Exposure | Guiding | Result |
 |------|----------|---------|--------|
 | 10" f/5 Dob + EQ Platform | 180s | Unguided | Round stars (FWHM ~2.8") |
 | 12" f/5 Dob + EQ Platform | 300s | Unguided | Minor elongation (FWHM ~3.5") |
 | Same + Cone Correction | 300s | Unguided | Round stars (FWHM ~2.9") |
+```
+
 
 *Tested from Penrith (Bortle 6), Nov 2025.*
 
@@ -437,51 +439,60 @@ Even with perfect polar alignment, **cone error** (optical axis ≠ RA axis) cau
 
 ## Pro Tips for NSW Conditions
 
+```
 | Challenge | Solution |
 |---------|----------|
 | **Atmospheric refraction** (low stars) | Use stars >25° altitude. Avoid <15°. |
 | **Wind gusts** (Blue Mountains) | Add **vibration suppression pads** (Sorbothane, ~$20). |
 | **Temperature drift** (motor speed) | Recalibrate PWM **after 30 min** outdoors. Use **LM35 temp sensor + Arduino** for auto-compensation (advanced). |
 | **Magnetic interference** (urban) | Move 10m from car/metal fence before compass align. |
+```
 
 ---
 
 ## Quick Reference: Drift Rate Targets
 
+
+```
 | Goal | Max Drift (5 min) | Application |
 |------|-------------------|-------------|
 | Visual | <1 field of view | High-power planetary |
 | 60s AP | <10 arcsec | Lunar/mosaic |
 | 180s AP | <5 arcsec | Bright DSOs |
 | 300s+ AP | <3 arcsec | Faint galaxies |
-
+```
 ---
 
 **Next Challenge**: Build a **temperature-compensated sidereal clock** using Arduino + DS3231 RTC for **±1 sec/day** accuracy. Perfect for multi-night imaging from Ilford or Lithgow.
 
 Clear skies — and may your stars stay **pinpoint**! 🌟
-```
 
-```markdown
+
+
 ## Arduino Sidereal Clock for EQ Platform: Temperature-Compensated Precision (±1 sec/day)
 
 This **Arduino-based sidereal clock** replaces the basic PWM + DC motor setup with **ultra-precise, temperature-compensated tracking** — ideal for **unguided 5+ minute exposures** on a 10–12" Dobsonian from dark NSW sites (e.g., Ilford, Coonabarabran). It drives your existing **4–6 RPM gear motor** at the **exact sidereal rate** (15.041 arcsec/sec), auto-adjusting for temperature drift in the crystal oscillator.
 
+```
 > **Goal**: ≤ 1 arcsecond tracking error over 10 minutes  
 > **Cost**: ~AUD 45 (Jaycar Sydney)  
 > **Build Time**: 3–4 hours  
 > **Skill Level**: Intermediate (soldering, basic Arduino)
+```
 
 ---
 
 ### Why a Sidereal Clock?
 
+
+```
 | Issue with PWM + DC Motor | Solved by Arduino Clock |
 |----------------------------|--------------------------|
 | Battery voltage sag → speed drop | Regulated 5V supply |
 | Temperature changes → motor drift | DS3231 RTC compensation |
 | Manual PWM tuning every night | Auto-calibrated sidereal rate |
 | No reset/reverse control | Push-button reset + direction |
+```
 
 ---
 
