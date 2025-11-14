@@ -1,11 +1,11 @@
 - https://www.instructables.com/Equatorial-Platform-for-the-North/
 
-<img width="325" height="360" alt="image" src="https://github.com/user-attachments/assets/5855a169-19aa-4439-acfe-6d038fe0a9a7" />
+<img width="375" height="410" alt="image" src="https://github.com/user-attachments/assets/5855a169-19aa-4439-acfe-6d038fe0a9a7" />
 
 
-<img width="831" height="554" alt="image" src="https://github.com/user-attachments/assets/5716137a-289f-44da-9085-54b1ec8c9f16" />
+<img width="631" height="354" alt="image" src="https://github.com/user-attachments/assets/5716137a-289f-44da-9085-54b1ec8c9f16" />
 
-<img width="683" height="1024" alt="image" src="https://github.com/user-attachments/assets/037fd84a-57f6-4250-a458-c351a0036b9b" />
+<img width="483" height="824" alt="image" src="https://github.com/user-attachments/assets/037fd84a-57f6-4250-a458-c351a0036b9b" />
 
 
 
