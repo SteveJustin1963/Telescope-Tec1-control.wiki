@@ -369,7 +369,7 @@ Uses **two stars at same declination**, one east, one west, to isolate azimuth a
 
 ### Procedure
 
-```
+
 | Step | Action |
 |------|--------|
 | 1 | Choose **two stars at Dec ≈ –30°**, separated by ~90° in RA (e.g., **Canopus** and **Acrux**). |
@@ -378,7 +378,8 @@ Uses **two stars at same declination**, one east, one west, to isolate azimuth a
 | 4 | **Calculate Errors**:<br> - **Azimuth error** ∝ (East drift + West drift)<br> - **Altitude error** ∝ (East drift – West drift) |
 | 5 | Adjust platform:<br> - **Azimuth**: Nudge **opposite** to average drift.<br> - **Altitude**: Adjust **half** the difference. |
 | 6 | Repeat until both stars drift **<2 arcsec in 5 min**. |
-```
+
+
 
 **Formula (approximate)**:
 
