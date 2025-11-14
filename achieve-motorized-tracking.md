@@ -423,44 +423,37 @@ Even with perfect polar alignment, **cone error** (optical axis ≠ RA axis) cau
 
 ## Real-World Performance (Sydney Suburban Test)
 
-```
+
 | Setup | Exposure | Guiding | Result |
 |------|----------|---------|--------|
 | 10" f/5 Dob + EQ Platform | 180s | Unguided | Round stars (FWHM ~2.8") |
 | 12" f/5 Dob + EQ Platform | 300s | Unguided | Minor elongation (FWHM ~3.5") |
 | Same + Cone Correction | 300s | Unguided | Round stars (FWHM ~2.9") |
-```
 
 
 *Tested from Penrith (Bortle 6), Nov 2025.*
 
----
 
 ## Pro Tips for NSW Conditions
 
-```
 | Challenge | Solution |
 |---------|----------|
 | **Atmospheric refraction** (low stars) | Use stars >25° altitude. Avoid <15°. |
 | **Wind gusts** (Blue Mountains) | Add **vibration suppression pads** (Sorbothane, ~$20). |
 | **Temperature drift** (motor speed) | Recalibrate PWM **after 30 min** outdoors. Use **LM35 temp sensor + Arduino** for auto-compensation (advanced). |
 | **Magnetic interference** (urban) | Move 10m from car/metal fence before compass align. |
-```
-
----
 
 ## Quick Reference: Drift Rate Targets
 
 
-```
 | Goal | Max Drift (5 min) | Application |
 |------|-------------------|-------------|
 | Visual | <1 field of view | High-power planetary |
 | 60s AP | <10 arcsec | Lunar/mosaic |
 | 180s AP | <5 arcsec | Bright DSOs |
 | 300s+ AP | <3 arcsec | Faint galaxies |
-```
----
+
+
 
 **Next Challenge**: Build a **temperature-compensated sidereal clock** using Arduino + DS3231 RTC for **±1 sec/day** accuracy. Perfect for multi-night imaging from Ilford or Lithgow.
 
@@ -472,28 +465,26 @@ Clear skies — and may your stars stay **pinpoint**! 🌟
 
 This **Arduino-based sidereal clock** replaces the basic PWM + DC motor setup with **ultra-precise, temperature-compensated tracking** — ideal for **unguided 5+ minute exposures** on a 10–12" Dobsonian from dark NSW sites (e.g., Ilford, Coonabarabran). It drives your existing **4–6 RPM gear motor** at the **exact sidereal rate** (15.041 arcsec/sec), auto-adjusting for temperature drift in the crystal oscillator.
 
-```
+
 > **Goal**: ≤ 1 arcsecond tracking error over 10 minutes  
 > **Cost**: ~AUD 45 (Jaycar Sydney)  
 > **Build Time**: 3–4 hours  
 > **Skill Level**: Intermediate (soldering, basic Arduino)
 ```
 
----
+
 
 ### Why a Sidereal Clock?
 
 
-```
+ 
 | Issue with PWM + DC Motor | Solved by Arduino Clock |
 |----------------------------|--------------------------|
 | Battery voltage sag → speed drop | Regulated 5V supply |
 | Temperature changes → motor drift | DS3231 RTC compensation |
 | Manual PWM tuning every night | Auto-calibrated sidereal rate |
 | No reset/reverse control | Push-button reset + direction |
-```
-
----
+ 
 
 ## Parts List (Sydney/NSW Sourcing)
 
