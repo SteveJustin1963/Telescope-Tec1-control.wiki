@@ -17,6 +17,7 @@
 - Can be difficult to use in heavily light-polluted skies where fewer stars are visible.
 - Not useful for fainter targets since it doesn’t magnify.
 - Battery-dependent.
+- bend your neck
 
 ### **9x50 Angled Finder Scope**
 ✅ **Pros:**
