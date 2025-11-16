@@ -44,7 +44,7 @@ Which telescope are you mounting it on?
 - 
 - https://www.surfacemountprocess.com/smd-component-packages.html
 - https://www.otelescope.com/store/category/2-backyardeos/
-- https://www.google.com.au/sky/
+- https://www.google.com/maps/@0,151.0820734,22963938m/data=!3m1!1e3?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D
 - https://edu.kde.org/kstars/
 - https://www.indilib.org/
 - https://www.tiesncuffs.com.au/pages/custom-embroidered-patches?gclid=Cj0KCQjw-daUBhCIARIsALbkjSZYO9V_ij_ypJlVEb1Inib6CAAIR20-39V1JrN4Nm-13fe0FwE5aqgaAheQEALw_wcB
