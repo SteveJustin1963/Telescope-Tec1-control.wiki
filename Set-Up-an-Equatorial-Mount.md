@@ -172,3 +172,32 @@ In **Sydney**, **magnetic declination ≈ 12.5° east**
 ---
 
 **For equatorial mount setup**: Use **true south (167.5° in Sydney)** to align polar axis.
+
+
+
+# Drift alignment
+When you see arcing in a 30-second exposure with an equatorial mount, it means your
+polar axis is not perfectly aligned with the North/South Celestial Pole (NCP/SCP). The direction of the star trails in your image (specifically their drift in Declination, or North-South) can be used to determine exactly which way to adjust your mount's altitude and azimuth. 
+
+This fine-tuning process is often referred to as drift alignment, which can be done visually with an eyepiece reticle, or more precisely with a camera and guiding software.
+
+## Using Star Arcs to Fine-Tune Alignment (Drift Alignment Method)
+
+The goal is to adjust your mount so that a star placed on the celestial equator does not drift north or south in your camera's field of view over several minutes.
+
+### Step 1: Set Up for Measurement
+
+Target Star: Point your telescope at a moderately bright star located near the celestial equator (Declination around 0°) and close to the meridian (the North-South line passing directly overhead).
+
+Camera View: With your camera connected, take 30-second exposures and examine the resulting star arcs or streaks. Ensure your mount's tracking is on. 
+
+### Step 2: Correct Azimuth (East/West Error)
+Observe the direction the star is drifting in Declination (up/North or down/South) across successive exposures:
+
+If the star drifts South (in the Northern Hemisphere): Your polar axis is pointing too far East. Adjust the mount's azimuth (horizontal) control to move it slightly West.
+
+If the star drifts North (in the Northern Hemisphere): Your polar axis is pointing too far West. Adjust the mount's azimuth control to move it slightly East.
+
+(For Southern Hemisphere users, reverse the North/South and East/West directions for these steps). 
+
+Make small adjustments and repeat the exposure process, checking if the drift has lessened. Continue adjusting until there is no perceptible North-South drift for several minutes. 
