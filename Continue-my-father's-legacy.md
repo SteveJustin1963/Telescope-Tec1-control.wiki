@@ -13,7 +13,7 @@ with IO, MINT 2021 (small Forth), ASM code and Stellarium
 ![60212439_2391077854458919_7335695268442013696_n](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/1376284a-9fca-407f-83e0-e4c59396604d)
 
 
-# And what I experiment and hack with now...all $35 worth of it
+# What I hack with now...all $35 worth of it
 <img width="233" height="579" alt="image" src="https://github.com/user-attachments/assets/8f0c53aa-e3c4-4a1b-a409-f55a3f9e81aa" />
 
 
