@@ -1,6 +1,5 @@
-2025, now, 43 years later, I hope to continue my father's legacy and keep the interest in astronomy, 
-
-and 
+# I hope to continue my father's legacy and keep the interest in astronomy
+ 
 
 #  1983 TEC-1 Z80 
 with IO, MINT 2021 (small Forth), ASM code and Stellarium 
