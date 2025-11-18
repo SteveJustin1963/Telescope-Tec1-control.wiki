@@ -14,7 +14,11 @@ with IO, MINT 2021 (small Forth), ASM code and Stellarium
 
 
 # What I hack with now...all $35 worth of it
+
 <img width="233" height="579" alt="image" src="https://github.com/user-attachments/assets/8f0c53aa-e3c4-4a1b-a409-f55a3f9e81aa" />
 
+![IMG_B6C6EE61-1BB2-47BD-928E-6EDC6657A931](https://github.com/user-attachments/assets/b71cd5bb-1dc5-4a49-898d-0b54843bd2e4)
 
+![IMG_32D3D650-848C-4FE1-A310-FAABA94D5E6C](https://github.com/user-attachments/assets/7b07c8d6-f0fd-4b8e-a984-5fa1a766cc18)
 
+![IMG_82812863-F80A-4990-AF36-CBD3FA3B5AA4](https://github.com/user-attachments/assets/ae3d5324-8038-404a-8da4-61f7d3b47150)
