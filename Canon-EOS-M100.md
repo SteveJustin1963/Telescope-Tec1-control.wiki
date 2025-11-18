@@ -1,20 +1,7 @@
-```markdown
 # Astrophotography with Canon EOS M100 & Linux (Lubuntu) — Full CLI Guide  
 **Date:** November 14, 2025  
 **User:** `sj@sj-4177cto`  
 **Goal:** Shoot 2 hours of 30-second exposures → **calibrate + stack** in **Siril** using `.CR2` files  
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 ---
@@ -44,7 +31,7 @@
 
 ## 3. Folder Structure
 
-```bash
+```
 /home/sj/astro/session_20251113_1528/
 ├── lights/     ← Your sky photos (.CR2)
 ├── darks/      ← Sensor noise (lens cap on)
@@ -53,10 +40,9 @@
 └── processed/  ← Siril output
 ```
 
----
 
 ## 4. **CALIBRATION FRAMES GUIDE** — Why & How
-
+```
 | Frame | Purpose | How to Shoot | Quantity | Time |
 |-------|--------|--------------|----------|------|
 | **Darks** | Remove hot pixels & thermal noise | **Lens cap on**, same **ISO, shutter, temp** as lights | 10–20 | 10 × 30s = 5 min |
@@ -65,12 +51,12 @@
 
 > **Only lights contribute to the image. Calibration removes defects.**
 
----
+```
 
 ### Step-by-Step: Shoot Calibration Frames
 
 #### **1. Darks (After Lights — Same Temp!)**
-```text
+```
 1. Finish lights (2 hours)
 2. Leave camera in same spot (same temp)
 3. Put lens cap on
@@ -101,8 +87,9 @@
 
 ### Copy to Folders (CLI)
 
-```bash
+
 # After plugging camera
+```
 cp /media/sj/CANON/DCIM/100CANON/IMG_*.CR2  /home/sj/astro/session_20251113_1528/lights/
 cp /media/sj/CANON/DCIM/100CANON/DARK_*.CR2 /home/sj/astro/session_20251113_1528/darks/
 cp /media/sj/CANON/DCIM/100CANON/FLAT_*.CR2 /home/sj/astro/session_20251113_1528/flats/
@@ -114,19 +101,22 @@ cp /media/sj/CANON/DCIM/100CANON/BIAS_*.CR2 /home/sj/astro/session_20251113_1528
 ## 5. USB Tethering with `gphoto2` (Recommended)
 
 ### Install
-```bash
+```
 sudo apt install -y gphoto2
 ```
 
 ### Test Detection
-```bash
+
+```
 gphoto2 --auto-detect
+
 # → Canon EOS M100 (normal mode)   usb:001,002
+
 ```
 
 ### 2-Hour Shoot Script (240 × 30s)
 
-```bash
+```
 cat > ~/m100_usb_2hr.sh << 'EOF'
 #!/bin/bash
 set -e
@@ -154,7 +144,8 @@ chmod +x ~/m100_usb_2hr.sh
 ```
 
 ### Run
-```bash
+
+```
 ~/m100_usb_2hr.sh
 ```
 
@@ -162,7 +153,7 @@ chmod +x ~/m100_usb_2hr.sh
 
 ## 6. **FULL CALIBRATION + STACK in Siril (CLI)**
 
-```bash
+```
 cd /home/sj/astro/session_20251113_1528
 
 cat > m100_orion.siril << 'EOF'
