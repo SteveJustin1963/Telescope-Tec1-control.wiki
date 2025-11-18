@@ -2,7 +2,8 @@
 
 and 
 
-#  add 1983 TEC-1 Z80 single board computer using IO, MINT 2021 (small Forth), ASM code and Stellarium 
+#  1983 TEC-1 Z80 
+with IO, MINT 2021 (small Forth), ASM code and Stellarium 
  
 ![22-3](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/920a5156-6dc5-4e77-be38-949ffc51d8f4)
 
