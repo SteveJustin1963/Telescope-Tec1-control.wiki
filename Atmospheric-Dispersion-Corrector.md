@@ -2,7 +2,7 @@
 
 <img width="924" height="576" alt="image" src="https://github.com/user-attachments/assets/8226bb1b-39a1-4d00-8b49-84932868034b" />
 
-Here’s a clear, **idiot-proof explanation** of what an Atmospheric Dispersion Corrector (ADC) actually does and why you’d use one for planets:
+# Explanation of what an Atmospheric Dispersion Corrector (ADC) actually does and why you’d use one for planets:
 
 ---
 
