@@ -6,8 +6,6 @@ with IO, MINT 2021 (small Forth), ASM code and Stellarium
  
 ![22-3](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/920a5156-6dc5-4e77-be38-949ffc51d8f4)
 
-# Napkin plans
-
 ![plan2](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/f43cb773-5f38-41a6-9564-097b82b14c88)
 
 ![393254191_7383482941666064_8302807179601390219_n](https://github.com/SteveJustin1963/tec-SCOPE/assets/58069246/42e19063-9a10-482e-b1eb-1a4edcbba8ee)
