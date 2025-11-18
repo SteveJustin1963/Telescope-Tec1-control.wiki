@@ -345,4 +345,148 @@ If you want, next step I can:
 [13]: https://www.univers-astro.fr/en/adc/391-adc-atmospheric-dispersion-corrector-mark-ii-.html?utm_source=chatgpt.com "ADC Atmospheric Dispersion Corrector Mark II"
 
 
+///
+
+Short answer: **No — stacking does NOT eliminate atmospheric dispersion. In fact, dispersion survives stacking almost perfectly.**
+Here’s the deep explanation in a way that makes complete sense.
+
+---
+
+# 🌈 What Stacking *Can* Remove vs What It *Cannot*
+
+### ✔ Stacking CAN remove:
+
+* Random noise
+* Grain
+* Seeing-induced blur (to some extent)
+* Photon shot noise
+* Frame-to-frame turbulence wiggles
+
+### ❌ Stacking CANNOT remove:
+
+* **Systematic, permanent offsets in the image**
+* This includes:
+
+  * Coma
+  * Chromatic aberration
+  * Astigmatism
+  * Misalignment
+  * Tilt
+  * **Atmospheric dispersion**
+
+**Why:**
+Stacking only works on noise-like or variable distortions.
+Dispersion is a **fixed, directional, wavelength-dependent shift**. It is *not random*.
+Stacking reinforces fixed structures.
+
+---
+
+# 🔍 Why Dispersion Survives Stacking
+
+Atmospheric dispersion means:
+
+* Red light from Jupiter is shifted X pixels down.
+* Blue light is shifted X pixels up.
+* Green is somewhere in the middle.
+
+This offset **doesn’t change from frame to frame** (for the duration of your capture), so stacking software:
+
+### → Aligns the frames
+
+### → But keeps the R/G/B separation exactly as it is
+
+### → Produces a “sharper but permanently rainbow-edged” result
+
+In fact, because stacking reduces noise dramatically, **the red/blue fringes become *more visible*** afterward.
+
+---
+
+# 🧪 Example (Real Imaging Behaviour)
+
+Imagers who capture:
+
+* 15 second bursts
+* 30 second bursts
+* 90–120 second bursts (Jupiter)
+* Even 5–10 minute derotated captures (WinJUPOS)
+
+ALL report this:
+
+> “If I shoot without an ADC, the stacked result always has obvious red/blue fringing along the planetary limb.”
+
+This is why **ADC use is essentially standard** in modern planetary imaging.
+
+---
+
+# 📸 What About Color Alignment in Software?
+
+You can use:
+
+* **AutoStakkert RGB Align**
+* **RegiStax RGB Align**
+* **WinJUPOS RGB Derotation**
+
+These tools can **shift the red and blue channels** to line up the colours.
+
+BUT:
+
+### ⚠ You need to understand what they *can* and *cannot* fix.
+
+### They CAN fix:
+
+* A small amount of dispersion
+* Residual misalignment
+* Minor fringing
+
+### They CANNOT fix:
+
+* Large dispersion where the R/B displacement changes across the disk
+* Vertical smear caused by extreme dispersion
+* Loss of fine detail that was smeared *before* stacking
+
+In other words:
+
+> Software can move the colours back together,
+> **but it cannot restore the detail lost because those colours were already smeared inside the frames.**
+
+Once smeared → the resolution is lost permanently.
+
+---
+
+# 🧠 Critical Point: Dispersion = *lost detail*, not just colour
+
+Atmospheric dispersion is not just a colour shift — it is a **resolution-killer**.
+
+* Blue photons land slightly above the true location.
+* Red photons land slightly below.
+* Fine features on Jupiter’s belts become washed out internally.
+
+You cannot unsmear fine detail after the fact.
+
+An ADC corrects the light *before* it touches the camera sensor, so the full detail from each wavelength reaches the correct spot.
+
+Software cannot do that retroactively.
+
+---
+
+# 🔬 Final Verdict (for your 10–30 second exposures)
+
+### ❌ Stacking will NOT eliminate dispersion.
+
+### ❌ Software alignment will NOT fully restore lost detail.
+
+### ✔ If planets are below ~50–60°, an ADC is **worth it** every time.
+
+### ✔ Your 10–30 second captures will be **sharper, cleaner, and far more detailed** with an ADC.
+
+If you want, tell me your exact telescope + Barlow + camera (or planned camera) and I’ll tell you:
+
+* How much dispersion you will see at Sydney latitudes
+* Whether software-only correction is “acceptable” or “not enough”
+* The exact improvement you’ll get with an ADC
+* Whether your imaging train needs modifying to take one
+
+Just tell me what gear you’re using.
+
+
 
