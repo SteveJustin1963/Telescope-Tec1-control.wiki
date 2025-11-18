@@ -172,6 +172,7 @@ save orion_m100_calibrated
 
 quit
 EOF
+```
 
 # Run stacking with calibration
 ```
