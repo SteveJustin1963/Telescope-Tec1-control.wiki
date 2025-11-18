@@ -4,6 +4,19 @@
 **User:** `sj@sj-4177cto`  
 **Goal:** Shoot 2 hours of 30-second exposures → **calibrate + stack** in **Siril** using `.CR2` files  
 
+
+
+
+
+
+
+
+
+
+
+
+
+
 ---
 
 ## 1. Overview: What You Need
