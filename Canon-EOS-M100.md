@@ -1,10 +1,9 @@
 # Astrophotography with Canon EOS M100 & Linux (Lubuntu) — Full CLI Guide  
-**Date:** November 14, 2025  
-**User:** `sj@sj-4177cto`  
+
 **Goal:** Shoot 2 hours of 30-second exposures → **calibrate + stack** in **Siril** using `.CR2` files  
 
 
----
+ 
 
 ## 1. Overview: What You Need
 
@@ -16,7 +15,7 @@
 | **Laptop (Lubuntu/Ubuntu)** | CLI control + Siril stacking |
 | **Optional:** DR-E12 dummy battery + power bank | 2+ hour shoots |
 
----
+ 
 
 ## 2. File Formats & Siril
 
@@ -27,7 +26,7 @@
 
 > **Never convert `.CR2` → `.fits` unless using other tools.**
 
----
+ 
 
 ## 3. Folder Structure
 
@@ -66,7 +65,8 @@
 ```
 
 #### **2. Flats (Same Session, Same Focus)**
-```text
+
+```
 1. Keep lens on, same focus
 2. Point at **even white surface** (T-shirt, sky at dusk, white wall)
 3. Mode: **AV (Aperture Priority)** → f/5.6 → ISO 1600
@@ -76,7 +76,7 @@
 ```
 
 #### **3. Bias (Any Time)**
-```text
+```
 1. Lens cap on
 2. Manual → ISO 1600 → **1/4000 sec**
 3. Take 20–50 shots
@@ -87,8 +87,8 @@
 
 ### Copy to Folders (CLI)
 
-
 # After plugging camera
+
 ```
 cp /media/sj/CANON/DCIM/100CANON/IMG_*.CR2  /home/sj/astro/session_20251113_1528/lights/
 cp /media/sj/CANON/DCIM/100CANON/DARK_*.CR2 /home/sj/astro/session_20251113_1528/darks/
@@ -96,7 +96,7 @@ cp /media/sj/CANON/DCIM/100CANON/FLAT_*.CR2 /home/sj/astro/session_20251113_1528
 cp /media/sj/CANON/DCIM/100CANON/BIAS_*.CR2 /home/sj/astro/session_20251113_1528/bias/
 ```
 
----
+ 
 
 ## 5. USB Tethering with `gphoto2` (Recommended)
 
@@ -109,9 +109,7 @@ sudo apt install -y gphoto2
 
 ```
 gphoto2 --auto-detect
-
 # → Canon EOS M100 (normal mode)   usb:001,002
-
 ```
 
 ### 2-Hour Shoot Script (240 × 30s)
@@ -149,7 +147,7 @@ chmod +x ~/m100_usb_2hr.sh
 ~/m100_usb_2hr.sh
 ```
 
----
+
 
 ## 6. **FULL CALIBRATION + STACK in Siril (CLI)**
 
@@ -180,15 +178,15 @@ siril-cli -s m100_orion.siril 2>/dev/null
 ```
 
 ### View Result
-```bash
+```
 siril orion_m100_calibrated.fits
 # Press Ctrl+A → Auto Stretch
 ```
 
----
+
 
 ## 7. SD Card & Write Speed
-
+```
 | Shoot | Size |
 |-------|------|
 | 240 × 30s | ~6 GB |
@@ -196,15 +194,14 @@ siril orion_m100_calibrated.fits
 
 > **Write time:** ~0.7s per 25MB → **no gap** between 30s shots
 
----
+```
 
 ## 8. Power for 2+ Hours
 
 - **Stock battery:** ~1 hour with WiFi/USB  
 - **Solution:**  
-  - **DR-E12 dummy battery** + **USB 5V→8V step-up cable** + **10,000 mAh power bank**
+- **DR-E12 dummy battery** + **USB 5V→8V step-up cable** + **10,000 mAh power bank**
 
----
 
 ## 9. WiFi Alternative (Not Recommended)
 
@@ -212,11 +209,10 @@ siril orion_m100_calibrated.fits
 - **gPhoto2 over USB is faster, more reliable**  
 - Avoid WiFi: slow, drains battery, drops connection
 
----
 
 ## 10. Test with Sample FITS (Already Downloaded)
 
-```bash
+```
 cd /home/sj/astro/session_20251113_1528
 
 cat > test_stack.siril << 'EOF'
@@ -231,22 +227,21 @@ siril-cli -s test_stack.siril 2>/dev/null
 siril hubble_test_stack.fits
 ```
 
----
+
 
 ## 11. Troubleshooting
-
+```
 | Issue | Fix |
 |------|-----|
 | `nmcli: command not found` | `sudo apt install network-manager` |
 | `gphoto2: no camera` | Replug USB, try `gphoto2 --reset` |
 | `Broken pipe` in Siril | Harmless — ignore or add `2>/dev/null` |
 | `404` on qDslrDashboard | Use **USB gPhoto2** instead |
+```
 
----
 
 ## 12. Final Commands Summary
 
-```bash
 # 1. Test camera
 gphoto2 --auto-detect
 
@@ -258,18 +253,15 @@ siril-cli -s m100_orion.siril 2>/dev/null
 
 # 4. View
 siril orion_m100_calibrated.fits
-```
 
----
 
 **You're now a CLI astrophotographer with full calibration.**  
 Next: Add `add shutdown` or `email alert` — just ask!
-```
 
 
-```markdown
+
 ## 13. Deep Sky Object Targets — Best for M100 + 30s Exposures
-
+```
 | Target | Name | Best Season | Difficulty | Notes |
 |-------|------|-------------|------------|-------|
 | **M42** | Orion Nebula | Winter | Easy | Bright, large, perfect for beginners |
@@ -282,39 +274,36 @@ Next: Add `add shutdown` or `email alert` — just ask!
 | **M13** | Hercules Cluster | Summer | Medium | Globular cluster, tight stars |
 | **M8/M20** | Lagoon + Trifid | Summer | Easy | Colorful nebulae, wide field |
 | **NGC 7000** | North America Nebula | Summer | Medium | Large, needs Hα filter later |
-
----
+```
 
 ### Recommended First Targets (30s × 240)
-
+```
 | Target | ISO | Aperture | Total Time | Result |
 |-------|-----|----------|------------|--------|
 | **M42** | 1600 | f/2.8 | 2 hours | Bright core + faint wings |
 | **M31** | 800–1600 | f/4 | 2 hours | Core + dust lanes |
 | **M45** | 800 | f/3.5 | 1.5 hours | Blue reflection + stars |
-
+```
 > **Tip:** Use **Stellarium** (`sudo apt install stellarium`) to find & center targets.
 
----
+
 
 ### Framing Guide (M100 + Kit Lens 15–45mm)
-
+```
 | Target | Focal Length | Field of View |
 |--------|--------------|----------------|
 | **M42** | 15mm | 10° × 7° (fits whole nebula) |
 | **M31** | 24mm | 6° × 4° (core + halo) |
 | **M51** | 45mm | 3° × 2° (tight, but detailed) |
-
+```
 > **Use live view + 10x zoom** to center.
 
----
+
 
 **Start with M42 — it’s forgiving and stunning in 2 hours.**
-```
 
-```markdown
 ## 13. Deep Sky Object Targets — Best for M100 + 30s Exposures
-
+```
 | Target | Name | Best Season | Difficulty | Notes |
 |-------|------|-------------|------------|-------|
 | **M42** | Orion Nebula | Winter | Easy | Bright, large, perfect for beginners |
@@ -327,36 +316,36 @@ Next: Add `add shutdown` or `email alert` — just ask!
 | **M13** | Hercules Cluster | Summer | Medium | Globular cluster, tight stars |
 | **M8/M20** | Lagoon + Trifid | Summer | Easy | Colorful nebulae, wide field |
 | **NGC 7000** | North America Nebula | Summer | Medium | Large, needs Hα filter later |
+```
 
----
 
 ### Recommended First Targets (30s × 240)
-
+```
 | Target | ISO | Aperture | Total Time | Result |
 |-------|-----|----------|------------|--------|
 | **M42** | 1600 | f/2.8 | 2 hours | Bright core + faint wings |
 | **M31** | 800–1600 | f/4 | 2 hours | Core + dust lanes |
 | **M45** | 800 | f/3.5 | 1.5 hours | Blue reflection + stars |
-
+```
 > **Tip:** Use **Stellarium** (`sudo apt install stellarium`) to find & center targets.
 
----
+
 
 ### Framing Guide (M100 + Kit Lens 15–45mm)
-
+```
 | Target | Focal Length | Field of View |
 |--------|--------------|----------------|
 | **M42** | 15mm | 10° × 7° (fits whole nebula) |
 | **M31** | 24mm | 6° × 4° (core + halo) |
 | **M51** | 45mm | 3° × 2° (tight, but detailed) |
-
+```
 > **Use live view + 10x zoom** to center.
 
----
+
 
 **Start with M42 — it’s forgiving and stunning in 2 hours.**
 
----
+
 
 ## 14. M42 (Orion Nebula) — Full Add-On Guide
 
@@ -365,10 +354,9 @@ Next: Add `add shutdown` or `email alert` — just ask!
 - **Huge** — fits perfectly in M100’s wide field  
 - **Forgiving** — shows detail in just 1–2 hours
 
----
 
 ### Camera Settings (M100)
-
+```
 | Setting | Value |
 |--------|-------|
 | **Mode** | Manual (M) |
@@ -379,12 +367,11 @@ Next: Add `add shutdown` or `email alert` — just ask!
 | **Drive** | Remote (USB or app) |
 | **Image Format** | RAW (.CR2) |
 | **Lens** | 15–45mm @ **15mm** |
+```
 
----
 
 ### Step-by-Step Shoot Plan
-
-```text
+```
 1. Find Orion’s Belt → Look down → M42 is the "sword"
 2. Use Stellarium: Search "M42" → Center → Match view
 3. Frame: Trapezium stars in center, nebula filling frame
@@ -394,20 +381,18 @@ Next: Add `add shutdown` or `email alert` — just ask!
 6. After: Shoot calibration frames (darks/flats/bias)
 ```
 
----
+
 
 ### Expected Result (2 Hours)
-
+```
 | Stack | What You’ll See |
 |------|-----------------|
 | **No calibration** | Bright core, some glow |
 | **With calibration** | **Pink/purple wings, dark dust lanes, Trapezium stars sharp** |
-
----
+```
 
 ### Siril Script for M42 (Calibrated)
-
-```bash
+```
 cat > ~/m42_orion.siril << 'EOF'
 load lights/*.CR2
 preprocess -dark=darks/*.CR2 -flat=flats/*.CR2 -bias=bias/*.CR2 -cfa
@@ -421,15 +406,14 @@ siril-cli -s ~/m42_orion.siril 2>/dev/null
 siril m42_calibrated.fits
 ```
 
----
 
 ### Pro Tips for M42
 - **Light pollution?** Still works — core punches through  
 - **Moon out?** Avoid full moon  
 - **Add later:** Hα clip filter = deeper red  
 
----
 
 **M42 = Your first “wow” image. Shoot it tonight.**
-```
+
+
 
