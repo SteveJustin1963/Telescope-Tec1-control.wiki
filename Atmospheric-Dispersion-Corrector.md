@@ -7,11 +7,9 @@
 
 <img width="924" height="576" alt="image" src="https://github.com/user-attachments/assets/8226bb1b-39a1-4d00-8b49-84932868034b" />
 
-# Explanation of what an Atmospheric Dispersion Corrector (ADC) actually does and why you’d use one for planets:
+ 
 
----
-
-# 🌈 **What an ADC (Atmospheric Dispersion Corrector) Does — Explained Simply**
+# 🌈 **What an ADC (Atmospheric Dispersion Corrector) Does  **
 
 When you look at planets **low in the sky** (anything below ~60° altitude), Earth’s atmosphere acts like a **giant prism**.
 Just like a prism splits white light into colors, the atmosphere **bends different colors by different amounts**.
