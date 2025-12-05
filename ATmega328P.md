@@ -86,11 +86,7 @@
 ---
 
 These projects transform the theoretical knowledge of astronomy into hands-on engineering challenges.
-```
-
-
-
-```markdown
+ 
 ### Automated Focuser (Autofocuser)
 
 An **autofocuser** uses a small motor, controlled by the ATmega328P, to move your telescope’s focuser in tiny, repeatable steps. Instead of touching the focuser knob by hand (and shaking the image), the microcontroller drives the motor while a focusing routine or your own judgement decides which position gives the sharpest stars.
@@ -201,6 +197,7 @@ A typical autofocuser sketch for the ATmega328P will include:
 ---
 
 In short: an ATmega328P-based autofocuser is just a **smart motorized knob**. With a stepper, driver, bracket, limit switch, and some firmware, you get repeatable, hands-off focusing that can be driven by you or your imaging software—critical for sharp, consistent astrophotography sessions.
-```
+
+
 
 
