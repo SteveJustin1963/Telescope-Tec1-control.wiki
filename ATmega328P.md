@@ -1,8 +1,4 @@
-```markdown
-The [ATmega328P](https://www.google.com/search?ibp=oshop&prds=pvt:hg,pvo:29,imageDocid:13078343525112034297,headlineOfferDocid:17812392656316346700,productDocid:17812392656316346700&q=product&sa=X&ved=2ahUKEwidmbLfx6WRAxXYSmwGHfarDDAQxa4PegYIAQgCEAI)
-is the brain for many exciting DIY astronomy projects, from basic automated helpers to full robotic control systems.
-
----
+ 
 
 ## Example DIY Astronomy / Space Projects
 
