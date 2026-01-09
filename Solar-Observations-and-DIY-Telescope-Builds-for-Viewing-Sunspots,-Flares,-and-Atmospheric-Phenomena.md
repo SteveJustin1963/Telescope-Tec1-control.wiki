@@ -1,5 +1,7 @@
 # Manual: Replicating Solar Observations and DIY Telescope Builds for Viewing Sunspots, Flares, and Atmospheric Phenomena
 
+https://www.youtube.com/watch?v=dexo9rpVjKA
+
 This manual is based on the technical details extracted from the video "Our Star Has Woken Up (And She’s Angry)" by AstroBiscuit. It provides step-by-step guidance to replicate the solar observation techniques, telescope constructions, and data processing methods demonstrated. The focus is on safely observing the Sun's surface and atmosphere, including sunspots, magnetic rivers, prominences, flares, and plasma events. Replication involves building custom solar telescopes using affordable or scavenged materials and processing observations to analyze solar activity.
 
 **Note:** This manual assumes basic knowledge of optics, safety protocols, and access to tools like 3D printers or basic machining. Always prioritize safety—never view the Sun directly without proper filters, as it can cause permanent eye damage or equipment failure.
